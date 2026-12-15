@@ -9,7 +9,7 @@ import { getSiteInfo } from "@/lib/settings";
 export async function generateMetadata(): Promise<Metadata> {
   const locale = await getLocale();
   const t = await getDictionary(locale);
-  return pageMetadata({ locale, path: "/contact", title: t.nav.contact, description: t.contact.subtitle });
+  return pageMetadata({ locale, path: "/contact", title: t.seo.contact.title, description: t.seo.contact.description });
 }
 
 export default async function ContactPage() {

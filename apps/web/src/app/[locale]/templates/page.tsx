@@ -14,8 +14,8 @@ export async function generateMetadata(): Promise<Metadata> {
   return pageMetadata({
     locale,
     path: "/templates",
-    title: t.templatesPage.title,
-    description: t.templatesPage.subtitle,
+    title: t.seo.templates.title,
+    description: t.seo.templates.description,
   });
 }
 

@@ -7,7 +7,7 @@ import { CtaBand } from "@/components/sections/cta-band";
 import { getDictionary, getLocale } from "@/i18n";
 import { format, localePath } from "@/i18n/utils";
 import { formatDate, getPost, getPublishedSlugs } from "@/lib/blog";
-import { jsonLd, pageMetadata } from "@/lib/metadata";
+import { brandTitle, jsonLd, pageMetadata } from "@/lib/metadata";
 import { mediaUrl } from "@/lib/settings/schema";
 import { siteConfig } from "@/lib/site";
 
@@ -26,7 +26,8 @@ export async function generateMetadata({ params }: PageProps<"/[locale]/blog/[sl
   return pageMetadata({
     locale,
     path: `/blog/${slug}`,
-    title: post.title,
+    title: brandTitle(post.title),
+    imageTitle: post.title,
     description: post.description,
     type: "article",
     image: post.cover ?? undefined,

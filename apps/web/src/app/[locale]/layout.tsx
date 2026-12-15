@@ -17,8 +17,9 @@ export async function generateMetadata(): Promise<Metadata> {
   const t = await getDictionary(locale);
   return {
     metadataBase: new URL(siteConfig.url),
-    title: { default: t.meta.title, template: "%s · AppAmora" },
-    ...(await pageMetadata({ locale, path: "/", description: t.meta.description, imageTitle: t.meta.title })),
+    ...(await pageMetadata({ locale, path: "/", title: t.meta.title, description: t.meta.description, imageTitle: t.meta.title })),
+    // After the spread: pages that set a plain title (e.g. login) get "| AppAmora" added.
+    title: { default: t.meta.title, template: "%s | AppAmora" },
   };
 }
 

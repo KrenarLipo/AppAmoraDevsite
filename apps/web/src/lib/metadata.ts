@@ -9,12 +9,13 @@ type PageMeta = {
   locale: Locale;
   /** Path without the locale prefix, e.g. "/pricing". */
   path: string;
+  /** The complete title as shown in search results, e.g. "… | AppAmora" (50–60 characters). */
   title?: string;
   description: string;
   type?: "website" | "article";
   /** Preview image for shared links; defaults to the social image set in the admin. */
   image?: ImageRef;
-  /** Headline for the generated preview image when there is no social image; defaults to `title`. */
+  /** Headline for the generated preview image when there is no social image; defaults to `title` without "| AppAmora". */
   imageTitle?: string;
 };
 
@@ -26,10 +27,10 @@ export async function pageMetadata({ locale, path, title, description, type = "w
   const preview = image ?? (await getSiteImages()).social;
   const images = preview
     ? [{ url: mediaUrl(preview), width: preview.width, height: preview.height }]
-    : [{ url: generatedImageUrl(imageTitle ?? title ?? siteConfig.name, description), width: 1200, height: 630 }];
+    : [{ url: generatedImageUrl(imageTitle ?? withoutBrand(title ?? siteConfig.name), description), width: 1200, height: 630 }];
 
   return {
-    ...(title && { title }),
+    ...(title && { title: { absolute: title } }),
     description,
     alternates: { canonical: localePath(locale, path), languages },
     openGraph: {
@@ -43,6 +44,16 @@ export async function pageMetadata({ locale, path, title, description, type = "w
     },
     twitter: { card: "summary_large_image", images: images.map((i) => i.url) },
   };
+}
+
+/** Adds the brand to a title that does not have it yet (blog posts, client-written titles). */
+export function brandTitle(title: string) {
+  return title.includes(siteConfig.name) ? title : `${title} | ${siteConfig.name}`;
+}
+
+/** "AI Agent Development | AppAmora" → "AI Agent Development", for the preview image. */
+function withoutBrand(title: string) {
+  return title.replace(new RegExp(`\\s*[|·–-]\\s*${siteConfig.name}$`), "") || title;
 }
 
 /** The branded preview image drawn by app/og/route.tsx. */

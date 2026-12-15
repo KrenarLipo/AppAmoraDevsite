@@ -7,7 +7,7 @@ import { pageMetadata } from "@/lib/metadata";
 export async function generateMetadata(): Promise<Metadata> {
   const locale = await getLocale();
   const t = await getDictionary(locale);
-  return pageMetadata({ locale, path: "/services", title: t.nav.services, description: t.services.title });
+  return pageMetadata({ locale, path: "/services", title: t.seo.services.title, description: t.seo.services.description });
 }
 
 export default function ServicesPage() {
