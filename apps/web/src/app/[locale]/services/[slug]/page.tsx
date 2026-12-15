@@ -19,7 +19,7 @@ export async function generateMetadata({ params }: PageProps<"/[locale]/services
   if (!isServiceSlug(slug)) return {};
   const locale = await getLocale();
   const service = (await getDictionary(locale)).services.items[slug];
-  return pageMetadata({ locale, path: `/services/${slug}`, title: service.name, description: service.summary });
+  return pageMetadata({ locale, path: `/services/${slug}`, title: service.seoTitle, description: service.seoDescription });
 }
 
 export default async function ServicePage({ params }: PageProps<"/[locale]/services/[slug]">) {
@@ -32,14 +32,37 @@ export default async function ServicePage({ params }: PageProps<"/[locale]/servi
   const Icon = serviceIcons[slug];
   const contactHref = localePath(locale, "/contact");
 
+  const pageUrl = `${siteConfig.url}${localePath(locale, `/services/${slug}`)}`;
   const schema = {
     "@context": "https://schema.org",
-    "@type": "Service",
-    name: service.name,
-    description: service.description,
-    provider: { "@type": "Organization", name: siteConfig.name, url: siteConfig.url },
-    areaServed: "Europe",
-    availableLanguage: ["en", "it", "sq", "de", "fr"],
+    "@graph": [
+      {
+        "@type": "Service",
+        name: service.seoTitle,
+        serviceType: service.name,
+        description: service.description,
+        url: pageUrl,
+        provider: { "@type": "Organization", name: siteConfig.name, url: siteConfig.url },
+        areaServed: "Europe",
+        availableLanguage: ["en", "it", "sq", "de", "fr"],
+      },
+      {
+        "@type": "FAQPage",
+        mainEntity: service.faq.map(({ q, a }) => ({
+          "@type": "Question",
+          name: q,
+          acceptedAnswer: { "@type": "Answer", text: a },
+        })),
+      },
+      {
+        "@type": "BreadcrumbList",
+        itemListElement: [
+          { "@type": "ListItem", position: 1, name: siteConfig.name, item: `${siteConfig.url}${localePath(locale, "/")}` },
+          { "@type": "ListItem", position: 2, name: t.nav.services, item: `${siteConfig.url}${localePath(locale, "/services")}` },
+          { "@type": "ListItem", position: 3, name: service.name, item: pageUrl },
+        ],
+      },
+    ],
   };
 
   return (
@@ -53,8 +76,9 @@ export default async function ServicePage({ params }: PageProps<"/[locale]/servi
           <span className="flex size-16 items-center justify-center rounded-2xl bg-ink text-paper">
             <Icon size={32} />
           </span>
-          <h1 className="font-display text-[clamp(2.5rem,6vw,4rem)] leading-[1.03] font-bold tracking-[-0.035em]">
-            {service.name}
+          <p className="eyebrow text-muted">{service.name}</p>
+          <h1 className="font-display text-[clamp(2.25rem,5.5vw,3.75rem)] leading-[1.05] font-bold tracking-[-0.035em] text-balance">
+            {service.headline}
           </h1>
           <p className="text-xl leading-relaxed text-ink">{service.summary}</p>
           <p className="text-[17px] leading-[1.75] text-muted">{service.description}</p>
@@ -73,6 +97,36 @@ export default async function ServicePage({ params }: PageProps<"/[locale]/servi
             ))}
           </ul>
         </aside>
+      </section>
+
+      <section className="container-page pb-24">
+        <h2 className="mb-8 font-display text-3xl font-bold tracking-tight">{t.services.howItWorks}</h2>
+        <ol className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+          {service.process.map((step, i) => (
+            <li key={step.title} className="flex flex-col gap-3 rounded-2xl border border-line bg-white p-6">
+              <span className="font-mono text-sm font-medium text-amora">{String(i + 1).padStart(2, "0")}</span>
+              <h3 className="font-display text-xl font-semibold tracking-tight">{step.title}</h3>
+              <p className="leading-relaxed text-muted">{step.body}</p>
+            </li>
+          ))}
+        </ol>
+      </section>
+
+      <section className="container-page pb-24">
+        <h2 className="mb-8 font-display text-3xl font-bold tracking-tight">{t.services.faqTitle}</h2>
+        <div className="flex max-w-3xl flex-col divide-y divide-line border-y border-line">
+          {service.faq.map(({ q, a }) => (
+            <details key={q} className="group py-5">
+              <summary className="flex cursor-pointer list-none items-start justify-between gap-6 font-display text-lg font-semibold [&::-webkit-details-marker]:hidden">
+                {q}
+                <span aria-hidden="true" className="mt-0.5 shrink-0 text-amora transition-transform group-open:rotate-45">
+                  +
+                </span>
+              </summary>
+              <p className="pt-3 leading-[1.75] text-muted">{a}</p>
+            </details>
+          ))}
+        </div>
       </section>
 
       <section className="container-page pb-24">

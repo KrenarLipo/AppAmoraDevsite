@@ -18,7 +18,7 @@ export async function generateMetadata(): Promise<Metadata> {
   return {
     metadataBase: new URL(siteConfig.url),
     title: { default: t.meta.title, template: "%s · AppAmora" },
-    ...(await pageMetadata({ locale, path: "/", description: t.meta.description })),
+    ...(await pageMetadata({ locale, path: "/", description: t.meta.description, imageTitle: t.meta.title })),
   };
 }
 

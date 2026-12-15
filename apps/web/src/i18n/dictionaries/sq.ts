@@ -2,7 +2,7 @@ import type { Dictionary } from "../types";
 
 const sq: Dictionary = {
   meta: {
-    title: "AppAmora — Agjentë AI, Vibe Coding dhe AI SEO për biznese të vogla",
+    title: "AppAmora — Zhvillim agjentësh AI, Vibe Coding dhe AI SEO",
     description:
       "AppAmora ndërton agjentë AI, aplikacione web të shpejta sipas porosisë dhe SEO gati për AI — si dhe një platformë të thjeshtë faqesh që çdo biznes e ndryshon pa kod.",
   },
@@ -49,6 +49,8 @@ const sq: Dictionary = {
     ctaTitle: "Le të flasim për projektin tënd",
     ctaBody: "Na trego çfarë të duhet dhe do të të kthejmë përgjigje me një plan dhe një ofertë.",
     ctaButton: "Na kontakto",
+    howItWorks: "Si funksionon",
+    faqTitle: "Pyetje të shpeshta",
     items: {
       "ai-agents": {
         name: "Agjentë AI",
@@ -57,6 +59,11 @@ const sq: Dictionary = {
         bullets: ["Asistentë për faqen dhe chat-in", "Mbledhje dhe kualifikim kontaktesh", "Automatizim i proceseve"],
         description:
           "Një agjent AI është një asistent dixhital i trajnuar për biznesin tënd: shërbimet, çmimet, oraret dhe mënyrën si flet me klientët. U përgjigjet pyetjeve në faqen tënde ose në rrjetet sociale, mbledh kontaktet e personave të interesuar dhe ta kalon bisedën kur nevojitet një njeri. Në prapaskenë, agjentët mund të kujdesen edhe për detyra të përsëritura si renditja e email-eve, përditësimi i tabelave ose dërgimi i mesazheve vijuese.",
+        seoTitle: "Zhvillim agjentësh AI për biznese",
+        seoDescription: "Zhvillim agjentësh AI sipas nevojës: asistentë chat, mbledhje kontaktesh dhe automatizim i punës, të trajnuar për biznesin tënd. Ofertë fikse, gati brenda pak javësh.",
+        headline: "Zhvillim agjentësh AI për biznesin tënd",
+        process: [{"title": "Telefonatë njohëse", "body": "Shohim pyetjet, detyrat dhe mjetet me të cilat punon ekipi yt çdo ditë dhe zgjedhim çfarë duhet të marrë përsipër fillimisht agjenti AI."}, {"title": "Ndërtimi dhe trajnimi", "body": "E ndërtojmë agjentin mbi një model gjuhësor modern dhe e trajnojmë me shërbimet, çmimet, dokumentet dhe tonin e biznesit tënd."}, {"title": "Lidhja", "body": "Agjenti del live në faqen tënde, në WhatsApp ose me email dhe lidhet me kalendarin, CRM-në ose tabelat e tua."}, {"title": "Nisja dhe përmirësimi", "body": "Ndjekim bisedat reale, plotësojmë mangësitë dhe shtojmë aftësi të reja ndërsa biznesi yt rritet."}],
+        faq: [{"q": "Çfarë është një agjent AI?", "a": "Një agjent AI është një softuer që kupton kërkesat në gjuhë të zakonshme dhe vepron sipas tyre: u përgjigjet pyetjeve, cakton takime, vlerëson kontaktet ose përditëson sistemet e tua. Ndryshe nga një chatbot i thjeshtë me përgjigje të gatshme, ai punon me informacionin e biznesit tënd dhe mund të përdorë mjete."}, {"q": "Sa kohë zgjat zhvillimi i një agjenti AI?", "a": "Një agjent i fokusuar, si një asistent në faqe që u përgjigjet pyetjeve të shpeshta dhe mbledh kontakte, zakonisht del live për dy deri në katër javë. Agjentët që lidhen me disa sisteme të brendshme kërkojnë më shumë kohë; afatin e qartë e merr bashkë me ofertën."}, {"q": "Sa kushton një agjent AI sipas nevojës?", "a": "Varet nga çfarë bën agjenti dhe me cilat mjete lidhet. Pas një telefonate falas të dërgojmë një ofertë fikse, që ta dish koston para se të nisë puna."}, {"q": "A janë të sigurta të dhënat e klientëve të mi?", "a": "Po. Agjenti sheh vetëm informacionin që i nevojitet, puna ndjek GDPR-në dhe ti vendos çfarë mund të shohë dhe të bëjë."}, {"q": "A flet agjenti shqip dhe italisht?", "a": "Po. Agjentët tanë punojnë në anglisht, italisht, shqip, gjermanisht dhe frëngjisht dhe përgjigjen në gjuhën në të cilën shkruan klienti."}],
         deliverables: [
           "Një asistent chat në faqen tënde, i trajnuar me përmbajtjen tënde",
           "Mbledhje kontaktesh që t'i dërgon klientët e kualifikuar direkt ty",
@@ -72,6 +79,11 @@ const sq: Dictionary = {
         bullets: ["MVP dhe mjete të brendshme", "Faqe prezantuese dhe aplikacione web", "Integrime dhe API"],
         description:
           "Vibe coding do të thotë të ndërtosh softuer së bashku me AI-në: ne përshkruajmë çfarë duhet të bëjë produkti, AI shkruan një pjesë të madhe të kodit dhe zhvillues me përvojë e rishikojnë, e përsosin dhe e publikojnë. Rezultati është softuer i vërtetë dhe i mirëmbajtshëm — i dorëzuar shumë më shpejt dhe me një pjesë të vogël të kostos së zakonshme. Ideal për të testuar një ide, për të zëvendësuar një tabelë të çrregullt ose për të nisur në kohë faqen e një fushate.",
+        seoTitle: "Vibe coding: zhvillim softueri me AI",
+        seoDescription: "Shërbime vibe coding: aplikacione web, MVP dhe mjete të brendshme të ndërtuara me ndihmën e AI-së dhe të rishikuara nga zhvillues me përvojë. Gati për ditë, jo muaj.",
+        headline: "Vibe coding: softuer i ndërtuar me AI, i dorëzuar shpejt",
+        process: [{"title": "Përshkruaj idenë", "body": "Na trego çfarë duhet të bëjë softueri, kush do ta përdorë dhe si duket suksesi. Nuk të duhet asnjë dokument teknik."}, {"title": "Prototip për pak ditë", "body": "Me mjete zhvillimi me AI ndërtojmë shpejt një version të parë që mund ta klikosh dhe ta provosh me përdorues të vërtetë."}, {"title": "Rishikimi dhe forcimi", "body": "Zhvillues me përvojë rishikojnë çdo rresht, shtojnë teste, siguri dhe një databazë të qëndrueshme dhe e bëjnë gati për përdorim real."}, {"title": "Nisja dhe dorëzimi", "body": "E publikojmë aplikacionin, të dorëzojmë kodin dhe dokumentacionin dhe mbetemi në dispozicion për ndryshime."}],
+        faq: [{"q": "Çfarë është vibe coding?", "a": "Vibe coding është një mënyrë zhvillimi softueri ku zhvilluesit përshkruajnë çfarë duan dhe mjetet e AI-së shkruajnë një pjesë të madhe të kodit. Te AppAmora, zhvillues me përvojë pastaj e rishikojnë, e testojnë dhe e përmirësojnë atë kod, kështu që merr shpejtësinë e AI-së me cilësinë e një zhvillimi profesional."}, {"q": "A është i sigurt për përdorim real softueri i bërë me vibe coding?", "a": "Po, kur rishikohet si duhet. Çdo aplikacion që dorëzojmë kalon rishikim kodi, testime dhe kontrolle sigurie para nisjes. AI-ja e shpejton shkrimin, por nuk e zëvendëson gjykimin e inxhinierit."}, {"q": "Çfarë mund të ndërtohet me vibe coding?", "a": "MVP për ide të reja produktesh, mjete të brendshme që zëvendësojnë tabelat Excel, portale klientësh, sisteme rezervimi, panele me të dhëna, faqe promovuese dhe lidhje mes shërbimeve që përdor tashmë."}, {"q": "Sa i shpejtë është zhvillimi me AI?", "a": "Një prototip që klikohet shpesh merr ditë në vend të javëve, dhe një version i parë për përdorim real disa javë. Afati i saktë varet nga projekti dhe jepet në ofertë."}, {"q": "Kujt i përket kodi?", "a": "Ty. Kodi, repository-ja dhe dokumentacioni të përkasin ty dhe çdo zhvillues mund të vazhdojë punën mbi to."}],
         deliverables: [
           "Një prototip që mund ta provosh, shpejt",
           "Aplikacione web dhe mjete të brendshme gati për përdorim",
@@ -86,6 +98,11 @@ const sq: Dictionary = {
         bullets: ["Auditim teknik SEO", "Përmbajtje e strukturuar për kërkimin me AI", "SEO lokale dhe shumëgjuhëshe"],
         description:
           "Gjithnjë e më shumë njerëz pyesin asistentët AI në vend që të shfletojnë rezultatet e kërkimit. AI SEO siguron që biznesi yt të shfaqet në të dyja vendet: rregullojmë bazat teknike, e strukturojmë përmbajtjen që motorët e kërkimit dhe modelet AI ta kuptojnë, dhe ndërtojmë dukshmërinë tënde në çdo gjuhë ku shet.",
+        seoTitle: "AI SEO: renditu në Google dhe në përgjigjet e AI-së",
+        seoDescription: "Shërbime AI SEO: SEO teknike, të dhëna të strukturuara dhe përmbajtje që të gjejnë në Google, ChatGPT, Gemini dhe Perplexity, në çdo gjuhë ku shet.",
+        headline: "AI SEO: dil në Google dhe në përgjigjet e AI-së",
+        process: [{"title": "Auditimi", "body": "Analizojmë faqen, fjalët kyçe dhe konkurrentët dhe të japim një listë ndërhyrjesh sipas prioritetit."}, {"title": "Bazat teknike", "body": "Rregullojmë shpejtësinë, indeksimin, të dhënat e strukturuara dhe versionet në gjuhë të ndryshme, që motorët e kërkimit ta kuptojnë çdo faqe."}, {"title": "Përmbajtje për njerëzit dhe AI-në", "body": "Shkruajmë faqe dhe artikuj të qartë që u përgjigjen pyetjeve të klientëve dhe që asistentët e AI-së mund t'i citojnë."}, {"title": "Matja dhe rritja", "body": "Ndjekim renditjen, vizitat dhe kontaktet në Google Search Console dhe vendosim bashkë hapat e radhës."}],
+        faq: [{"q": "Çfarë është AI SEO?", "a": "AI SEO është optimizimi për motorët e kërkimit në një kohë kur njerëzit pyesin edhe asistentët e AI-së, jo vetëm Google-in. Ai bashkon SEO-në klasike me të dhëna të strukturuara dhe përmbajtje të qartë që mund të citohet, që ChatGPT, Gemini dhe Perplexity ta kuptojnë dhe ta rekomandojnë biznesin tënd."}, {"q": "A ka ende rëndësi SEO-ja klasike?", "a": "Po. Asistentët e AI-së mbështeten shumë te faqet që renditen tashmë mirë dhe janë teknikisht të shëndosha. AI SEO ndërtohet mbi një bazë të fortë SEO, nuk e zëvendëson atë."}, {"q": "Kur do të shoh rezultate?", "a": "Rregullimet teknike merren parasysh brenda ditësh ose javësh. Renditja për fjalë kyçe me konkurrencë zakonisht rritet gjatë tre deri në gjashtë muajve punë të vazhdueshme."}, {"q": "A bëni SEO në shqip dhe italisht?", "a": "Po. Fjalët kyçe i kërkojmë dhe përmbajtjen e shkruajmë veçmas për çdo gjuhë, në vend që ta përkthejmë fjalë për fjalë, dhe i konfigurojmë sinjalet teknike që Google t'i tregojë çdo vizitori gjuhën e duhur."}],
         deliverables: [
           "Një auditim teknik me një listë të qartë prioritetesh",
           "Të dhëna të strukturuara që motorët e kërkimit ta kuptojnë biznesin tënd",

@@ -14,15 +14,19 @@ type PageMeta = {
   type?: "website" | "article";
   /** Preview image for shared links; defaults to the social image set in the admin. */
   image?: ImageRef;
+  /** Headline for the generated preview image when there is no social image; defaults to `title`. */
+  imageTitle?: string;
 };
 
 /** Canonical URL, hreflang alternates and Open Graph for one localized page. */
-export async function pageMetadata({ locale, path, title, description, type = "website", image }: PageMeta): Promise<Metadata> {
+export async function pageMetadata({ locale, path, title, description, type = "website", image, imageTitle }: PageMeta): Promise<Metadata> {
   const languages: Record<string, string> = Object.fromEntries(locales.map((l) => [l, localePath(l, path)]));
   languages["x-default"] = localePath(defaultLocale, path);
 
   const preview = image ?? (await getSiteImages()).social;
-  const images = preview ? [{ url: mediaUrl(preview), width: preview.width, height: preview.height }] : undefined;
+  const images = preview
+    ? [{ url: mediaUrl(preview), width: preview.width, height: preview.height }]
+    : [{ url: generatedImageUrl(imageTitle ?? title ?? siteConfig.name, description), width: 1200, height: 630 }];
 
   return {
     ...(title && { title }),
@@ -35,10 +39,15 @@ export async function pageMetadata({ locale, path, title, description, type = "w
       url: localePath(locale, path),
       ...(title && { title }),
       description,
-      ...(images && { images }),
+      images,
     },
-    ...(images && { twitter: { card: "summary_large_image", images: images.map((i) => i.url) } }),
+    twitter: { card: "summary_large_image", images: images.map((i) => i.url) },
   };
+}
+
+/** The branded preview image drawn by app/og/route.tsx. */
+function generatedImageUrl(title: string, description: string) {
+  return `/og?${new URLSearchParams({ title, description })}`;
 }
 
 /** Renders a JSON-LD block for search engines and AI crawlers. */
