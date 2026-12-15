@@ -324,6 +324,12 @@ const it: Dictionary = {
     follow: "Seguici",
   },
   contact: {
+    phoneLabel: "Telefono",
+    emailLabel: "Email",
+    areaLabel: "Dove lavoriamo",
+    area: "Siamo a Tirana, in Albania. Lavoriamo con aziende in Albania, in Italia e in tutta Europa, in italiano, inglese e albanese.",
+    nextTitle: "Cosa succede dopo che ci scrivi",
+    nextSteps: ["Leggiamo il tuo messaggio e ti rispondiamo con eventuali domande.", "Fissiamo una call gratuita per capire la tua attività e di cosa hai bisogno.", "Ricevi un piano scritto con preventivo fisso e tempi. Senza impegno."],
     eyebrow: "Contatti",
     title: "Raccontaci il tuo progetto",
     subtitle: "Di solito rispondiamo entro un giorno lavorativo.",

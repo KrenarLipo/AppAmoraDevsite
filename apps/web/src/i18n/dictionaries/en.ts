@@ -322,6 +322,12 @@ const en = {
     follow: "Follow us",
   },
   contact: {
+    phoneLabel: "Phone",
+    emailLabel: "Email",
+    areaLabel: "Where we work",
+    area: "Based in Tirana, Albania. We work with businesses in Albania, Italy and across Europe, in English, Italian and Albanian.",
+    nextTitle: "What happens after you write",
+    nextSteps: ["We read your message and reply with any questions we have.", "We set up a free call to understand your business and what you need.", "You get a written plan with a fixed quote and a timeline. No obligation."],
     eyebrow: "Contact",
     title: "Tell us about your project",
     subtitle: "We usually reply within one business day.",

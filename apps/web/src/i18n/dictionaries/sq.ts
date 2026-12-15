@@ -324,6 +324,12 @@ const sq: Dictionary = {
     follow: "Na ndiq",
   },
   contact: {
+    phoneLabel: "Telefoni",
+    emailLabel: "Email",
+    areaLabel: "Ku punojmë",
+    area: "Jemi në Tiranë, Shqipëri. Punojmë me biznese në Shqipëri, Itali dhe në gjithë Evropën, në shqip, italisht dhe anglisht.",
+    nextTitle: "Çfarë ndodh pasi na shkruan",
+    nextSteps: ["E lexojmë mesazhin tënd dhe të kthejmë përgjigje me pyetjet që kemi.", "Caktojmë një telefonatë falas për të kuptuar biznesin tënd dhe çfarë të duhet.", "Merr një plan me shkrim me ofertë fikse dhe afate. Pa asnjë detyrim."],
     eyebrow: "Kontakt",
     title: "Na trego për projektin tënd",
     subtitle: "Zakonisht përgjigjemi brenda një dite pune.",

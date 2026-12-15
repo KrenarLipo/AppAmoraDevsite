@@ -26,13 +26,32 @@ export default async function ContactPage() {
             {t.contact.title}
           </h1>
           <p className="text-lg text-muted">{t.contact.subtitle}</p>
-          <p className="mt-auto flex flex-wrap items-center gap-2 pt-6 text-muted">
-            <MailIcon size={20} className="text-ink" />
-            {t.contact.emailUs}
-            <a href={`mailto:${info.contact.email}`} className="font-semibold text-ink underline decoration-amora decoration-2 underline-offset-4">
-              {info.contact.email}
-            </a>
-          </p>
+          <dl className="mt-auto flex flex-col gap-4 pt-6">
+            <div className="flex flex-col gap-1">
+              <dt className="eyebrow flex items-center gap-2 text-muted">
+                <MailIcon size={16} className="text-ink" /> {t.contact.emailLabel}
+              </dt>
+              <dd>
+                <a href={`mailto:${info.contact.email}`} className={linkClass}>
+                  {info.contact.email}
+                </a>
+              </dd>
+            </div>
+            {info.contact.phone && (
+              <div className="flex flex-col gap-1">
+                <dt className="eyebrow text-muted">{t.contact.phoneLabel}</dt>
+                <dd>
+                  <a href={`tel:${info.contact.phone.replace(/\s/g, "")}`} className={linkClass}>
+                    {info.contact.phone}
+                  </a>
+                </dd>
+              </div>
+            )}
+            <div className="flex flex-col gap-1">
+              <dt className="eyebrow text-muted">{t.contact.areaLabel}</dt>
+              <dd className="leading-relaxed text-muted">{t.contact.area}</dd>
+            </div>
+          </dl>
         </div>
         <div className="relative min-w-0 flex-[1_1_400px]">
           {/* The query string is only known in the browser, so the prerendered form starts without it. */}
@@ -41,6 +60,20 @@ export default async function ContactPage() {
           </Suspense>
         </div>
       </div>
+
+      <div className="mt-16 flex flex-col gap-8">
+        <h2 className="font-display text-3xl font-bold tracking-tight">{t.contact.nextTitle}</h2>
+        <ol className="grid gap-5 md:grid-cols-3">
+          {t.contact.nextSteps.map((step, i) => (
+            <li key={step} className="flex flex-col gap-3 rounded-2xl border border-line bg-white p-6">
+              <span className="font-mono text-sm font-medium text-amora">{String(i + 1).padStart(2, "0")}</span>
+              <p className="leading-relaxed">{step}</p>
+            </li>
+          ))}
+        </ol>
+      </div>
     </section>
   );
 }
+
+const linkClass = "font-semibold text-ink underline decoration-amora decoration-2 underline-offset-4";
