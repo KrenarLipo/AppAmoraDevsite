@@ -8,6 +8,9 @@ export function proxy(request: NextRequest) {
   // Clients' websites have their own languages in the path.
   if (pathname === "/s" || pathname.startsWith("/s/")) return;
 
+  // Generated preview images for shared links (app/og/route.tsx).
+  if (pathname === "/og") return;
+
   if (pathname === "/dashboard" || pathname.startsWith("/dashboard/")) {
     if (!getSessionCookie(request)) {
       return NextResponse.redirect(new URL(`/${pickLocale(request)}/login`, request.url));

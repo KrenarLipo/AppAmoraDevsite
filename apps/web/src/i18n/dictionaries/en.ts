@@ -1,6 +1,6 @@
 const en = {
   meta: {
-    title: "AppAmora — AI Agents, Vibe Coding & AI SEO for small businesses",
+    title: "AppAmora — AI Agent Development, Vibe Coding & AI SEO",
     description:
       "AppAmora builds AI agents, fast custom web apps and AI-ready SEO — plus a simple website platform any business can edit without code.",
   },
@@ -47,6 +47,8 @@ const en = {
     ctaTitle: "Let's talk about your project",
     ctaBody: "Tell us what you need and we'll get back to you with a plan and a quote.",
     ctaButton: "Get in touch",
+    howItWorks: "How it works",
+    faqTitle: "Frequently asked questions",
     items: {
       "ai-agents": {
         name: "AI Agents",
@@ -55,6 +57,11 @@ const en = {
         bullets: ["Website & chat assistants", "Lead capture & qualification", "Workflow automation"],
         description:
           "An AI agent is a digital assistant trained on your business: your services, prices, opening hours and the way you talk to customers. It answers questions on your website or social channels, collects contact details from interested people and hands over to you when a human is needed. Behind the scenes, agents can also take care of repetitive tasks like sorting emails, updating spreadsheets or sending follow-ups.",
+        seoTitle: "AI Agent Development for Businesses",
+        seoDescription: "Custom AI agent development: chat assistants, lead capture and workflow automation trained on your business. A fixed quote and launch in weeks.",
+        headline: "AI agent development for your business",
+        process: [{"title": "Discovery call", "body": "We map the questions, tasks and tools your team deals with every day and pick the ones an AI agent should take over first."}, {"title": "Build & train", "body": "We build the agent on a modern language model and train it on your services, prices, documents and tone of voice."}, {"title": "Connect", "body": "The agent goes live on your website, WhatsApp or email and connects to your calendar, CRM or spreadsheets."}, {"title": "Launch & improve", "body": "We monitor real conversations, fill the gaps and add new skills as your business grows."}],
+        faq: [{"q": "What is an AI agent?", "a": "An AI agent is software that understands requests in plain language and acts on them: it answers questions, books appointments, qualifies leads or updates your systems. Unlike a simple chatbot with fixed answers, it works from your own business information and can use tools."}, {"q": "How long does AI agent development take?", "a": "A focused agent, such as a website assistant that answers common questions and collects leads, is usually live in two to four weeks. Agents that connect to several internal systems take longer; you get a clear timeline with the quote."}, {"q": "How much does a custom AI agent cost?", "a": "It depends on what the agent does and which tools it connects to. After a free call we send a fixed quote, so you know the cost before any work starts."}, {"q": "Is my customers' data safe?", "a": "Yes. The agent only sees the information it needs, the work follows GDPR, and you decide what the agent can see and do."}, {"q": "Can the agent speak Italian and Albanian?", "a": "Yes. Our agents work in English, Italian, Albanian, German and French, and reply in the language your customer writes in."}],
         deliverables: [
           "A chat assistant on your website, trained on your content",
           "Lead capture that sends qualified contacts straight to you",
@@ -70,6 +77,11 @@ const en = {
         bullets: ["MVPs & internal tools", "Landing pages & web apps", "Integrations & APIs"],
         description:
           "Vibe coding means building software together with AI: we describe what the product should do, AI writes much of the code, and experienced developers review, shape and ship it. The result is real, maintainable software — delivered much faster and for a fraction of the usual cost. Ideal for testing an idea, replacing a messy spreadsheet or launching a campaign page on time.",
+        seoTitle: "Vibe Coding: AI-Assisted Software Development",
+        seoDescription: "Vibe coding services: web apps, MVPs and internal tools built with AI-assisted development and reviewed by experienced developers. Shipped in days, not months.",
+        headline: "Vibe coding: software built with AI, shipped fast",
+        process: [{"title": "Describe the idea", "body": "Tell us what the software should do, who uses it and what success looks like. No technical brief needed."}, {"title": "Prototype in days", "body": "We use AI coding tools to build a clickable first version quickly, so you can test it with real users."}, {"title": "Review & harden", "body": "Experienced developers review every line and add tests, security and a proper database to make it ready for production."}, {"title": "Launch & hand over", "body": "We deploy your app, hand over the code and documentation, and stay available for changes."}],
+        faq: [{"q": "What is vibe coding?", "a": "Vibe coding is a way of building software where developers describe what they want and AI tools write much of the code. At AppAmora, experienced developers then review, test and refine that code, so you get the speed of AI with the quality of professional software development."}, {"q": "Is vibe-coded software safe to use in production?", "a": "Yes, when it is reviewed properly. Every app we ship goes through code review, testing and security checks before launch. AI speeds up the writing; it does not replace engineering judgement."}, {"q": "What can you build with vibe coding?", "a": "MVPs for new product ideas, internal tools that replace spreadsheets, customer portals, booking systems, dashboards, landing pages and integrations between the services you already use."}, {"q": "How fast is AI-assisted development?", "a": "A clickable prototype often takes days instead of weeks, and a first production version a few weeks. The exact timeline depends on the scope and is part of your quote."}, {"q": "Who owns the code?", "a": "You do. The code, the repository and the documentation belong to you, and any developer can continue working on it."}],
         deliverables: [
           "A working prototype you can click through, fast",
           "Production-ready web apps and internal tools",
@@ -84,6 +96,11 @@ const en = {
         bullets: ["Technical SEO audit", "Content structured for AI search", "Local & multilingual SEO"],
         description:
           "More and more people ask AI assistants instead of scrolling search results. AI SEO makes sure your business shows up in both places: we fix the technical basics, structure your content so search engines and AI models understand it, and build your visibility in every language you sell in.",
+        seoTitle: "AI SEO: Rank on Google and in AI Answers",
+        seoDescription: "AI SEO services: technical SEO, structured data and content that get your business found on Google, ChatGPT, Gemini and Perplexity, in every language you sell in.",
+        headline: "AI SEO: get found on Google and in AI answers",
+        process: [{"title": "Audit", "body": "We review your site, keywords and competitors and give you a prioritised list of fixes."}, {"title": "Fix the foundations", "body": "We fix speed, indexing, structured data and language versions so search engines understand every page."}, {"title": "Content for people and AI", "body": "We write clear pages and articles that answer your customers' questions and that AI assistants can quote."}, {"title": "Measure & grow", "body": "We track rankings, traffic and leads in Google Search Console and agree the next steps with you."}],
+        faq: [{"q": "What is AI SEO?", "a": "AI SEO is search engine optimisation for a world where people ask AI assistants as well as Google. It combines classic SEO with structured data and clear, quotable content, so that ChatGPT, Gemini and Perplexity can understand and recommend your business."}, {"q": "Does regular SEO still matter?", "a": "Yes. AI assistants rely heavily on pages that already rank well and are technically sound. AI SEO builds on a strong SEO foundation rather than replacing it."}, {"q": "How long until I see results?", "a": "Technical fixes are picked up within days or weeks. Rankings for competitive keywords usually build over three to six months of steady work."}, {"q": "Do you do SEO in Italian and Albanian?", "a": "Yes. We research keywords and write content for each language separately instead of translating word for word, and we set up the technical signals so Google shows each visitor the right language."}],
         deliverables: [
           "A technical audit with a clear, prioritised to-do list",
           "Structured data so search engines understand your business",

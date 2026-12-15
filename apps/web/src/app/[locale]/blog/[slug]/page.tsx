@@ -102,7 +102,7 @@ async function PostContent({ params }: Pick<PageProps<"/[locale]/blog/[slug]">, 
         {cover && (
           <Image
             src={mediaUrl(cover)}
-            alt=""
+            alt={post.title}
             width={cover.width}
             height={cover.height}
             sizes="(min-width: 800px) 712px, 100vw"
