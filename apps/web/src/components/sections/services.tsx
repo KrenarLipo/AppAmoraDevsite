@@ -15,6 +15,7 @@ export const serviceIcons: Record<ServiceSlug, ComponentType<{ size?: number }>>
 export async function ServicesSection({ headingAs = "h2" }: { headingAs?: "h1" | "h2" }) {
   const locale = await getLocale();
   const t = await getDictionary(locale);
+  const CardHeading = headingAs === "h1" ? "h2" : "h3";
 
   return (
     <section id="services" className="container-page flex flex-col gap-12 py-24">
@@ -50,7 +51,7 @@ export async function ServicesSection({ headingAs = "h2" }: { headingAs?: "h1" |
                 </span>
                 <span className={`font-mono text-[13px] ${dark ? "text-mist" : "text-muted"}`}>0{i + 1}</span>
               </div>
-              <h3 className="font-display text-[28px] font-bold tracking-[-0.02em]">{service.name}</h3>
+              <CardHeading className="font-display text-[28px] font-bold tracking-[-0.02em]">{service.name}</CardHeading>
               <p className={`leading-relaxed ${dark ? "text-mist" : "text-muted"}`}>{service.summary}</p>
               <ul className="flex flex-col gap-2.5 text-[15px]">
                 {service.bullets.map((bullet) => (

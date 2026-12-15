@@ -8,8 +8,8 @@ import { pageMetadata } from "@/lib/metadata";
 
 export async function legalMetadata(doc: LegalDoc): Promise<Metadata> {
   const locale = await getLocale();
-  const page = await getLegalPage(locale, doc);
-  return pageMetadata({ locale, path: `/${doc}`, title: page.title, description: page.description });
+  const t = await getDictionary(locale);
+  return pageMetadata({ locale, path: `/${doc}`, title: t.seo[doc].title, description: t.seo[doc].description });
 }
 
 /** Privacy Policy and Terms: markdown from content/legal, with a switch between the two. */

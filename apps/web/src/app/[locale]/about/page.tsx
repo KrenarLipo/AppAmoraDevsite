@@ -11,7 +11,7 @@ import { localizedText, mediaUrl } from "@/lib/settings/schema";
 export async function generateMetadata(): Promise<Metadata> {
   const locale = await getLocale();
   const t = await getDictionary(locale);
-  return pageMetadata({ locale, path: "/about", title: t.nav.about, description: t.about.body });
+  return pageMetadata({ locale, path: "/about", title: t.seo.about.title, description: t.seo.about.description });
 }
 
 export default async function AboutPage() {

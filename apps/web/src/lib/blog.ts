@@ -16,6 +16,8 @@ export type PostMeta = {
   description: string;
   /** ISO date, e.g. "2026-11-03". */
   date: string;
+  /** ISO date of the last edit. */
+  updated: string;
   tag: string;
   readingMinutes: number;
   /** Locale the post is actually written in (differs from the page locale on fallback). */
@@ -28,6 +30,7 @@ export type Post = PostMeta & { html: string };
 type Row = {
   slug: string;
   publishedAt: Date;
+  updatedAt: Date;
   tag: string;
   cover: unknown;
   translations: { locale: string; title: string; description: string; body: string }[];
@@ -43,6 +46,8 @@ function toMeta(row: Row, locale: Locale): (PostMeta & { body: string }) | null 
     title: text.title,
     description: text.description,
     date: row.publishedAt.toISOString().slice(0, 10),
+    // An edit before the publishing date (e.g. a scheduled post) still counts as the publishing date.
+    updated: (row.updatedAt > row.publishedAt ? row.updatedAt : row.publishedAt).toISOString().slice(0, 10),
     tag: row.tag,
     readingMinutes: readingMinutes(text.body),
     locale: text.locale,
@@ -54,6 +59,7 @@ function toMeta(row: Row, locale: Locale): (PostMeta & { body: string }) | null 
 const rowSelect = {
   slug: true,
   publishedAt: true,
+  updatedAt: true,
   tag: true,
   cover: true,
   translations: { select: { locale: true, title: true, description: true, body: true } },

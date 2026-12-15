@@ -8,8 +8,9 @@ import { priceValues } from "@/lib/settings/site-info";
 
 export async function generateMetadata(): Promise<Metadata> {
   const locale = await getLocale();
-  const t = await getDictionary(locale);
-  return pageMetadata({ locale, path: "/pricing", title: t.nav.pricing, description: t.pricing.subtitle });
+  const [t, info] = await Promise.all([getDictionary(locale), getSiteInfo()]);
+  const description = format(t.seo.pricing.description, priceValues(info, locale));
+  return pageMetadata({ locale, path: "/pricing", title: t.seo.pricing.title, description });
 }
 
 export default async function PricingPage() {

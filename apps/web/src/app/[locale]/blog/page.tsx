@@ -9,7 +9,7 @@ import { pageMetadata } from "@/lib/metadata";
 export async function generateMetadata(): Promise<Metadata> {
   const locale = await getLocale();
   const t = await getDictionary(locale);
-  return pageMetadata({ locale, path: "/blog", title: t.nav.blog, description: t.blog.title });
+  return pageMetadata({ locale, path: "/blog", title: t.seo.blog.title, description: t.seo.blog.description });
 }
 
 export default async function BlogPage() {
@@ -29,6 +29,7 @@ export default async function BlogPage() {
               post={post}
               index={i}
               cover={post.cover}
+              headingAs="h2"
               locale={locale}
               href={localePath(locale, `/blog/${post.slug}`)}
               readingTime={format(t.blog.readingTime, { minutes: post.readingMinutes })}

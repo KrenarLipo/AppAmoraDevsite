@@ -14,8 +14,8 @@ export async function generateMetadata(): Promise<Metadata> {
   return pageMetadata({
     locale,
     path: "/templates",
-    title: t.templatesPage.title,
-    description: t.templatesPage.subtitle,
+    title: t.seo.templates.title,
+    description: t.seo.templates.description,
   });
 }
 
@@ -34,7 +34,7 @@ export default async function TemplatesPage() {
             title={t.templatesPage.title}
             body={t.templatesPage.subtitle}
           />
-          <TemplateGrid names={t.templates} defaultBadge={t.builder.defaultBadge} />
+          <TemplateGrid names={t.templates} defaultBadge={t.builder.defaultBadge} altPattern={t.builder.templateAlt} headingAs="h2" />
           <div className="flex flex-wrap items-center justify-between gap-5 rounded-2xl border border-panel-line p-6">
             <p className="text-mist">{t.templatesPage.comingSoon}</p>
             <ButtonLink href={localePath(locale, trialPath)}>{t.templatesPage.waitlist}</ButtonLink>

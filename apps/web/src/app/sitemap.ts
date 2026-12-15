@@ -3,25 +3,41 @@ import { defaultLocale, locales } from "@/i18n/config";
 import { localePath } from "@/i18n/utils";
 import { getPosts } from "@/lib/blog";
 import { serviceSlugs } from "@/lib/catalog";
+import { getLegalPage } from "@/lib/legal";
 import { siteConfig } from "@/lib/site";
 
-const staticPaths = ["/", "/services", "/templates", "/pricing", "/blog", "/about", "/contact", "/privacy", "/terms"];
+/**
+ * When the text of the marketing pages last changed. Bump this date when you edit
+ * page copy in the dictionaries, so Google knows to read the pages again.
+ */
+const pagesUpdated = "2026-12-15";
+
+const staticPaths = ["/services", "/templates", "/pricing", "/about", "/contact"];
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
-  const posts = await getPosts("en");
-  // The blog index changes whenever a post is published.
-  const newestPost = posts.map((post) => post.date).sort().at(-1);
+  const [posts, privacy, terms] = await Promise.all([
+    getPosts("en"),
+    getLegalPage("en", "privacy"),
+    getLegalPage("en", "terms"),
+  ]);
+  // The home page and the blog index list the latest posts, so they change when a post does.
+  const newestPost = posts.map((post) => post.updated).sort().at(-1) ?? pagesUpdated;
+  const latest = (a: string, b: string) => (a > b ? a : b);
 
-  const paths: { path: string; lastModified?: string }[] = [
-    ...staticPaths.map((path) => ({ path, ...(path === "/blog" && newestPost && { lastModified: newestPost }) })),
-    ...serviceSlugs.map((slug) => ({ path: `/services/${slug}` })),
-    ...posts.map((post) => ({ path: `/blog/${post.slug}`, lastModified: post.date })),
+  const paths: { path: string; lastModified: string }[] = [
+    { path: "/", lastModified: latest(pagesUpdated, newestPost) },
+    { path: "/blog", lastModified: latest(pagesUpdated, newestPost) },
+    ...staticPaths.map((path) => ({ path, lastModified: pagesUpdated })),
+    ...serviceSlugs.map((slug) => ({ path: `/services/${slug}`, lastModified: pagesUpdated })),
+    { path: "/privacy", lastModified: privacy.updated },
+    { path: "/terms", lastModified: terms.updated },
+    ...posts.map((post) => ({ path: `/blog/${post.slug}`, lastModified: post.updated })),
   ];
 
   return paths.flatMap(({ path, lastModified }) =>
     locales.map((locale) => ({
       url: `${siteConfig.url}${localePath(locale, path)}`,
-      ...(lastModified && { lastModified }),
+      lastModified,
       alternates: {
         languages: {
           ...Object.fromEntries(locales.map((l) => [l, `${siteConfig.url}${localePath(l, path)}`])),

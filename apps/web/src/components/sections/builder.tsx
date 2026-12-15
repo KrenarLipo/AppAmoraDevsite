@@ -1,6 +1,6 @@
 import { ButtonLink } from "@/components/button-link";
 import { getDictionary, getLocale } from "@/i18n";
-import { localePath } from "@/i18n/utils";
+import { format, localePath } from "@/i18n/utils";
 import { templates } from "@/lib/catalog";
 import { SectionHeading } from "./section-heading";
 import { TemplateCard } from "./template-card";
@@ -24,7 +24,7 @@ export async function BuilderSection() {
             </ButtonLink>
           }
         />
-        <TemplateGrid defaultBadge={t.builder.defaultBadge} names={t.templates} />
+        <TemplateGrid defaultBadge={t.builder.defaultBadge} names={t.templates} altPattern={t.builder.templateAlt} />
         <FeatureStrip features={t.builder.features} />
       </div>
     </section>
@@ -34,9 +34,15 @@ export async function BuilderSection() {
 export function TemplateGrid({
   names,
   defaultBadge,
+  altPattern,
+  headingAs,
 }: {
   names: Record<(typeof templates)[number]["id"], { name: string; description: string }>;
   defaultBadge: string;
+  /** Image description, e.g. "{name} website template: {description}". */
+  altPattern: string;
+  /** Card titles: h2 when the grid sits under the page's h1. */
+  headingAs?: "h2" | "h3";
 }) {
   return (
     <div className="flex flex-wrap gap-5">
@@ -46,6 +52,8 @@ export function TemplateGrid({
           template={template}
           name={names[template.id].name}
           description={names[template.id].description}
+          alt={format(altPattern, names[template.id])}
+          headingAs={headingAs}
           defaultBadge={defaultBadge}
         />
       ))}
