@@ -162,6 +162,7 @@ const sq: Dictionary = {
     subtitle:
       "Zgjidh një nga gjashtë dizajnet e gatshme, ndrysho slideshow-n dhe faqet, ndërro gjuhët dhe mblidh abonentë — gjithçka nga një panel i thjeshtë.",
     cta: "Shiko të gjitha shabllonet",
+    templateAlt: "Shabllon faqeje web {name}: {description}",
     defaultBadge: "Parazgjedhur",
     preview: "Shiko",
     features: [

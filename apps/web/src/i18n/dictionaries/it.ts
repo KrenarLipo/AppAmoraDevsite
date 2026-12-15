@@ -162,6 +162,7 @@ const it: Dictionary = {
     subtitle:
       "Scegli uno dei sei design pronti, modifica slideshow e pagine, cambia lingua e raccogli iscritti — tutto da un'unica dashboard semplice.",
     cta: "Vedi tutti i template",
+    templateAlt: "Template di sito web {name}: {description}",
     defaultBadge: "Predefinito",
     preview: "Anteprima",
     features: [

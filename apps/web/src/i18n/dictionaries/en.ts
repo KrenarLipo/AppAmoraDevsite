@@ -160,6 +160,7 @@ const en = {
     subtitle:
       "Choose one of six ready-made designs, edit your slideshow and pages, switch languages and collect subscribers — all from one simple dashboard.",
     cta: "See all templates",
+    templateAlt: "{name} website template: {description}",
     defaultBadge: "Default",
     preview: "Preview",
     features: [
