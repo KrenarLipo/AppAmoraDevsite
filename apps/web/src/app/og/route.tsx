@@ -8,6 +8,11 @@ import type { NextRequest } from "next/server";
 const size = { width: 1200, height: 630 };
 const colors = { ink: "#0E1116", red: "#D7381F", paper: "#F6F5F1", mist: "#A9B0BC" };
 
+// The AppAmora mark (app/icon.svg), on a paper tile so it stands out on the ink background.
+const logo = `data:image/svg+xml;utf8,${encodeURIComponent(
+  '<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32"><rect width="32" height="32" rx="8" fill="#F6F5F1"/><path d="M9 23 L16 8 L23 23" fill="none" stroke="#0E1116" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="16" cy="19" r="3" fill="#D7381F"/></svg>',
+)}`;
+
 /** Fetches a Google font subset with just the characters we draw; null if it fails (the default font is used). */
 async function loadFont(family: string, weight: number, text: string): Promise<ArrayBuffer | null> {
   try {
@@ -50,7 +55,8 @@ export async function GET(request: NextRequest) {
         }}
       >
         <div style={{ display: "flex", alignItems: "center", gap: 16 }}>
-          <div style={{ width: 20, height: 20, borderRadius: 6, background: colors.red }} />
+          {/* eslint-disable-next-line @next/next/no-img-element -- ImageResponse only draws plain <img> */}
+          <img src={logo} width={52} height={52} alt="" />
           <div style={{ fontFamily: "Space Grotesk", fontSize: 34, fontWeight: 700, letterSpacing: -0.5 }}>AppAmora</div>
         </div>
         <div style={{ display: "flex", flexDirection: "column", gap: 24 }}>
