@@ -29,6 +29,7 @@ export default async function BlogPage() {
               post={post}
               index={i}
               cover={post.cover}
+              headingAs="h2"
               locale={locale}
               href={localePath(locale, `/blog/${post.slug}`)}
               readingTime={format(t.blog.readingTime, { minutes: post.readingMinutes })}

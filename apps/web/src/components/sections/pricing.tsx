@@ -20,6 +20,8 @@ export async function PricingSection({ withFaq = false, headingAs = "h2" }: { wi
     custom: localePath(locale, "/contact"),
   };
 
+  const PlanHeading = headingAs === "h1" ? "h2" : "h3";
+
   return (
     <section id="pricing" className="bg-sand">
       <div className="container-page flex flex-col gap-12 py-24">
@@ -46,7 +48,7 @@ export async function PricingSection({ withFaq = false, headingAs = "h2" }: { wi
                   </span>
                 )}
                 <div className="flex flex-col gap-1.5">
-                  <h3 className="font-display text-[22px] font-bold">{copy.name}</h3>
+                  <PlanHeading className="font-display text-[22px] font-bold">{copy.name}</PlanHeading>
                   <p className={`text-[15px] ${dark ? "text-mist" : "text-muted"}`}>{copy.tagline}</p>
                 </div>
                 {prices[id] !== null ? (

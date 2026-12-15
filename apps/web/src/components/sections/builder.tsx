@@ -35,11 +35,14 @@ export function TemplateGrid({
   names,
   defaultBadge,
   altPattern,
+  headingAs,
 }: {
   names: Record<(typeof templates)[number]["id"], { name: string; description: string }>;
   defaultBadge: string;
   /** Image description, e.g. "{name} website template: {description}". */
   altPattern: string;
+  /** Card titles: h2 when the grid sits under the page's h1. */
+  headingAs?: "h2" | "h3";
 }) {
   return (
     <div className="flex flex-wrap gap-5">
@@ -50,6 +53,7 @@ export function TemplateGrid({
           name={names[template.id].name}
           description={names[template.id].description}
           alt={format(altPattern, names[template.id])}
+          headingAs={headingAs}
           defaultBadge={defaultBadge}
         />
       ))}
