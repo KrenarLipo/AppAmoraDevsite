@@ -4,6 +4,13 @@
 export const serviceSlugs = ["ai-agents", "vibe-coding", "ai-seo"] as const;
 export type ServiceSlug = (typeof serviceSlugs)[number];
 
+/** The blog post each service page links to (skipped if it is not published). */
+export const serviceBlogPosts: Record<ServiceSlug, string> = {
+  "ai-agents": "tasks-for-an-ai-agent",
+  "vibe-coding": "vibe-coding-weekend-web-app",
+  "ai-seo": "what-is-ai-seo",
+};
+
 export function isServiceSlug(value: string): value is ServiceSlug {
   return (serviceSlugs as readonly string[]).includes(value);
 }

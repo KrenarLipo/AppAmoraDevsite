@@ -5,10 +5,13 @@ import { ButtonLink } from "@/components/button-link";
 import { CheckIcon } from "@/components/icons";
 import { serviceIcons } from "@/components/sections/services";
 import { getDictionary, getLocale } from "@/i18n";
-import { localePath } from "@/i18n/utils";
-import { isServiceSlug, serviceSlugs } from "@/lib/catalog";
+import { format, localePath } from "@/i18n/utils";
+import { getPost } from "@/lib/blog";
+import { isServiceSlug, serviceBlogPosts, serviceSlugs } from "@/lib/catalog";
 import { jsonLd, pageMetadata } from "@/lib/metadata";
 import { areaServed, breadcrumbSchema, businessId } from "@/lib/schema";
+import { getSiteInfo } from "@/lib/settings";
+import { priceValues } from "@/lib/settings/site-info";
 import { siteConfig } from "@/lib/site";
 
 export function generateStaticParams() {
@@ -28,10 +31,11 @@ export default async function ServicePage({ params }: PageProps<"/[locale]/servi
   if (!isServiceSlug(slug)) notFound();
 
   const locale = await getLocale();
-  const t = await getDictionary(locale);
+  const [t, info, post] = await Promise.all([getDictionary(locale), getSiteInfo(), getPost(locale, serviceBlogPosts[slug])]);
   const service = t.services.items[slug];
   const Icon = serviceIcons[slug];
   const contactHref = localePath(locale, "/contact");
+  const otherServices = serviceSlugs.filter((other) => other !== slug);
 
   const pageUrl = `${siteConfig.url}${localePath(locale, `/services/${slug}`)}`;
   const schema = {
@@ -97,6 +101,13 @@ export default async function ServicePage({ params }: PageProps<"/[locale]/servi
       </section>
 
       <section className="container-page pb-24">
+        <div className="flex max-w-3xl flex-col gap-4">
+          <h2 className="font-display text-3xl font-bold tracking-tight">{t.services.forWhom}</h2>
+          <p className="text-lg leading-[1.75] text-muted">{service.audience}</p>
+        </div>
+      </section>
+
+      <section className="container-page pb-24">
         <h2 className="mb-8 font-display text-3xl font-bold tracking-tight">{t.services.howItWorks}</h2>
         <ol className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
           {service.process.map((step, i) => (
@@ -107,6 +118,32 @@ export default async function ServicePage({ params }: PageProps<"/[locale]/servi
             </li>
           ))}
         </ol>
+      </section>
+
+      <section className="container-page pb-24">
+        <h2 className="mb-3 font-display text-3xl font-bold tracking-tight">{t.services.examplesTitle}</h2>
+        <p className="mb-8 text-muted">{t.services.examplesIntro}</p>
+        <div className="grid gap-5 md:grid-cols-3">
+          {service.examples.map((example) => (
+            <article key={example.title} className="flex flex-col gap-3 rounded-2xl bg-ink p-7 text-paper">
+              <h3 className="font-display text-xl font-semibold tracking-tight">{example.title}</h3>
+              <p className="leading-relaxed text-mist">{example.body}</p>
+            </article>
+          ))}
+        </div>
+      </section>
+
+      <section className="container-page pb-24">
+        <div className="flex max-w-3xl flex-col items-start gap-4">
+          <h2 className="font-display text-3xl font-bold tracking-tight">{t.services.pricingTitle}</h2>
+          <p className="text-lg leading-[1.75] text-muted">{format(service.pricing, priceValues(info, locale))}</p>
+          <Link
+            href={localePath(locale, "/pricing")}
+            className="border-b-2 border-ink pb-1 font-semibold transition-colors hover:border-amora hover:text-amora"
+          >
+            {t.services.pricingLink} →
+          </Link>
+        </div>
       </section>
 
       <section className="container-page pb-24">
@@ -123,6 +160,43 @@ export default async function ServicePage({ params }: PageProps<"/[locale]/servi
               <p className="pt-3 leading-[1.75] text-muted">{a}</p>
             </details>
           ))}
+        </div>
+      </section>
+
+      <section className="container-page pb-24">
+        <h2 className="mb-8 font-display text-3xl font-bold tracking-tight">{t.services.relatedTitle}</h2>
+        <div className="grid gap-5 md:grid-cols-3">
+          {otherServices.map((other) => {
+            const OtherIcon = serviceIcons[other];
+            const item = t.services.items[other];
+            return (
+              <Link
+                key={other}
+                href={localePath(locale, `/services/${other}`)}
+                className="group flex flex-col gap-3 rounded-2xl border border-line bg-white p-6 transition-colors hover:border-ink"
+              >
+                <span className="flex size-11 items-center justify-center rounded-xl bg-ink text-paper">
+                  <OtherIcon size={22} />
+                </span>
+                <span className="font-display text-xl font-semibold tracking-tight group-hover:text-amora">{item.name} →</span>
+                <span className="leading-relaxed text-muted">{item.summary}</span>
+              </Link>
+            );
+          })}
+          {post && (
+            <Link
+              href={localePath(locale, `/blog/${post.slug}`)}
+              className="group flex flex-col gap-3 rounded-2xl bg-sand p-6"
+            >
+              <span className="eyebrow text-amora">{t.services.fromBlog}</span>
+              <span lang={post.locale} className="font-display text-xl font-semibold tracking-tight group-hover:text-amora">
+                {post.title} →
+              </span>
+              <span lang={post.locale} className="leading-relaxed text-muted">
+                {post.description}
+              </span>
+            </Link>
+          )}
         </div>
       </section>
 
