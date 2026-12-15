@@ -270,6 +270,7 @@ const en = {
     eyebrow: "Blog",
     title: "Notes on AI for business.",
     all: "All articles",
+    byline: "By {author}",
     readingTime: "{minutes} min read",
     back: "Back to blog",
     empty: "No articles yet — check back soon.",

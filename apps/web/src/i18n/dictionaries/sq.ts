@@ -272,6 +272,7 @@ const sq: Dictionary = {
     eyebrow: "Blog",
     title: "Shënime për AI-në në biznes.",
     all: "Të gjithë artikujt",
+    byline: "Nga {author}",
     readingTime: "{minutes} min lexim",
     back: "Kthehu te blogu",
     empty: "Ende nuk ka artikuj — kthehu së shpejti.",

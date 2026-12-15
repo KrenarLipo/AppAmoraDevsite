@@ -8,6 +8,7 @@ import { getDictionary, getLocale } from "@/i18n";
 import { localePath } from "@/i18n/utils";
 import { isServiceSlug, serviceSlugs } from "@/lib/catalog";
 import { jsonLd, pageMetadata } from "@/lib/metadata";
+import { areaServed, breadcrumbSchema, businessId } from "@/lib/schema";
 import { siteConfig } from "@/lib/site";
 
 export function generateStaticParams() {
@@ -42,8 +43,8 @@ export default async function ServicePage({ params }: PageProps<"/[locale]/servi
         serviceType: service.name,
         description: service.description,
         url: pageUrl,
-        provider: { "@type": "Organization", name: siteConfig.name, url: siteConfig.url },
-        areaServed: "Europe",
+        provider: { "@id": businessId },
+        areaServed,
         availableLanguage: ["en", "it", "sq", "de", "fr"],
       },
       {
@@ -54,14 +55,10 @@ export default async function ServicePage({ params }: PageProps<"/[locale]/servi
           acceptedAnswer: { "@type": "Answer", text: a },
         })),
       },
-      {
-        "@type": "BreadcrumbList",
-        itemListElement: [
-          { "@type": "ListItem", position: 1, name: siteConfig.name, item: `${siteConfig.url}${localePath(locale, "/")}` },
-          { "@type": "ListItem", position: 2, name: t.nav.services, item: `${siteConfig.url}${localePath(locale, "/services")}` },
-          { "@type": "ListItem", position: 3, name: service.name, item: pageUrl },
-        ],
-      },
+      breadcrumbSchema(locale, [
+        { name: t.nav.services, path: "/services" },
+        { name: service.name, path: `/services/${slug}` },
+      ]),
     ],
   };
 

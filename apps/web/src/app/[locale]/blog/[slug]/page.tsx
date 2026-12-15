@@ -9,6 +9,7 @@ import { format, localePath } from "@/i18n/utils";
 import { formatDate, getPost, getPublishedSlugs } from "@/lib/blog";
 import { brandTitle, jsonLd, pageMetadata } from "@/lib/metadata";
 import { mediaUrl } from "@/lib/settings/schema";
+import { breadcrumbSchema, businessId, founder } from "@/lib/schema";
 import { siteConfig } from "@/lib/site";
 
 // Posts published after the build are rendered on their first visit, then cached.
@@ -66,15 +67,30 @@ async function PostContent({ params }: Pick<PageProps<"/[locale]/blog/[slug]">, 
   const t = await getDictionary(locale);
   const cover = post.cover;
 
+  const url = `${siteConfig.url}${localePath(locale, `/blog/${slug}`)}`;
   const schema = {
     "@context": "https://schema.org",
-    "@type": "BlogPosting",
-    headline: post.title,
-    description: post.description,
-    datePublished: post.date,
-    inLanguage: post.locale,
-    url: `${siteConfig.url}${localePath(locale, `/blog/${slug}`)}`,
-    publisher: { "@type": "Organization", name: siteConfig.name, url: siteConfig.url },
+    "@graph": [
+      {
+        "@type": "BlogPosting",
+        headline: post.title,
+        description: post.description,
+        datePublished: post.date,
+        dateModified: post.updated,
+        inLanguage: post.locale,
+        url,
+        mainEntityOfPage: url,
+        image: cover
+          ? `${siteConfig.url}${mediaUrl(cover)}`
+          : `${siteConfig.url}/og?${new URLSearchParams({ title: post.title, description: post.description })}`,
+        author: founder,
+        publisher: { "@id": businessId },
+      },
+      breadcrumbSchema(locale, [
+        { name: t.nav.blog, path: "/blog" },
+        { name: post.title, path: `/blog/${slug}` },
+      ]),
+    ],
   };
 
   return (
@@ -91,6 +107,7 @@ async function PostContent({ params }: Pick<PageProps<"/[locale]/blog/[slug]">, 
           </h1>
           {post.description && <p className="text-xl leading-relaxed text-muted">{post.description}</p>}
           <p className="text-sm text-muted">
+            {format(t.blog.byline, { author: siteConfig.founder })} ·{" "}
             <time dateTime={post.date}>{formatDate(post.date, locale)}</time> ·{" "}
             {format(t.blog.readingTime, { minutes: post.readingMinutes })}
           </p>

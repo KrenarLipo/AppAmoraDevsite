@@ -4,7 +4,8 @@ import { Header } from "@/components/layout/header";
 import { locales } from "@/i18n/config";
 import { getDictionary, getLocale } from "@/i18n";
 import { fontVariables } from "@/lib/fonts";
-import { pageMetadata } from "@/lib/metadata";
+import { jsonLd, pageMetadata } from "@/lib/metadata";
+import { businessSchema } from "@/lib/schema";
 import { siteConfig } from "@/lib/site";
 import "../globals.css";
 
@@ -25,10 +26,13 @@ export async function generateMetadata(): Promise<Metadata> {
 
 export default async function LocaleLayout({ children }: LayoutProps<"/[locale]">) {
   const locale = await getLocale();
+  const t = await getDictionary(locale);
+  const business = await businessSchema(locale, t.meta.description);
 
   return (
     <html lang={locale} className={fontVariables}>
       <body className="flex min-h-screen flex-col">
+        <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(business)} />
         <Header />
         <main id="main" className="flex-1">
           {children}

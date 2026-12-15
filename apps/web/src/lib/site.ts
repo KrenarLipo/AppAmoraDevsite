@@ -6,6 +6,14 @@ export const siteConfig = {
   // The website builder (sign-up, dashboard) ships in phase 2. Until then the
   // "Start free trial" buttons lead to the contact form's builder waitlist.
   builderLive: false,
+  /** Author of the blog posts and founder, used in structured data. */
+  founder: "Krenar Lipo",
+  /** Postal address for structured data. Keep in step with the company address at /admin/settings. */
+  address: {
+    streetAddress: "Rruga Ali Visha, Nd. 69, Hyrja 23, Ap. 23",
+    addressLocality: "Tirana",
+    addressCountry: "AL",
+  },
 } as const;
 
 /** Where "Start free trial" buttons point while the builder is not live. */

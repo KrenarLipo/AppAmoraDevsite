@@ -272,6 +272,7 @@ const it: Dictionary = {
     eyebrow: "Blog",
     title: "Appunti sull'AI per le imprese.",
     all: "Tutti gli articoli",
+    byline: "Di {author}",
     readingTime: "{minutes} min di lettura",
     back: "Torna al blog",
     empty: "Ancora nessun articolo — torna a trovarci presto.",
