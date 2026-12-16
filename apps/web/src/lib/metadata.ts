@@ -15,14 +15,22 @@ type PageMeta = {
   type?: "website" | "article";
   /** Preview image for shared links; defaults to the social image set in the admin. */
   image?: ImageRef;
+  /**
+   * The page's path in each language, when it differs per language (landing pages).
+   * Only these languages get hreflang links; x-default is the English path.
+   */
+  alternatePaths?: Partial<Record<Locale, string>>;
   /** Headline for the generated preview image when there is no social image; defaults to `title` without "| AppAmora". */
   imageTitle?: string;
 };
 
 /** Canonical URL, hreflang alternates and Open Graph for one localized page. */
-export async function pageMetadata({ locale, path, title, description, type = "website", image, imageTitle }: PageMeta): Promise<Metadata> {
-  const languages: Record<string, string> = Object.fromEntries(locales.map((l) => [l, localePath(l, path)]));
-  languages["x-default"] = localePath(defaultLocale, path);
+export async function pageMetadata({ locale, path, title, description, type = "website", image, imageTitle, alternatePaths }: PageMeta): Promise<Metadata> {
+  const paths: Partial<Record<Locale, string>> = alternatePaths ?? Object.fromEntries(locales.map((l) => [l, path]));
+  const languages: Record<string, string> = Object.fromEntries(
+    Object.entries(paths).map(([l, p]) => [l, localePath(l as Locale, p)]),
+  );
+  languages["x-default"] = localePath(defaultLocale, paths[defaultLocale] ?? path);
 
   const preview = image ?? (await getSiteImages()).social;
   const images = preview
