@@ -2,9 +2,9 @@ import type { Dictionary } from "../types";
 
 const sq: Dictionary = {
   meta: {
-    title: "Zhvillim agjentësh AI dhe vibe coding për biznese | AppAmora",
+    title: "Faqe interneti për biznesin tënd, falas 2 javë | AppAmora",
     description:
-      "AppAmora zhvillon agjentë AI, aplikacione web me vibe coding dhe SEO gati për AI për biznese të vogla në Shqipëri dhe Evropë. Rezervo një telefonatë falas.",
+      "Ndërtim faqe interneti për biznese të vogla: zgjidh një shabllon, ndryshoje vetë dhe dil online. Falas për 2 javë, pa kartë. Plus agjentë AI dhe SEO.",
   },
   // Search titles (50–60 characters, complete) and descriptions (140–160) for each page.
   seo: {
@@ -49,6 +49,11 @@ const sq: Dictionary = {
         "Kushtet për përdorimin e appamora.com dhe të shërbimeve të AppAmora: paketat, prova falas, pagesat, anulimi dhe përgjegjësitë. Lexoji para se të regjistrohesh.",
     },
   },
+  // Questions on the home page (also FAQPage structured data). {starterPrice} and {proPrice} come from the settings.
+  homeFaq: {
+    title: "Pyetje për faqen tënde të internetit",
+    items: [{"q": "Sa kushton një faqe interneti?", "a": "Paketa Starter kushton {starterPrice} në muaj dhe Pro {proPrice} në muaj. Të dyja nisin me 2 javë provë falas, dhe të dhënat e pagesës i shton vetëm kur mbaron prova."}, {"q": "Sa kohë duhet për ndërtimin e faqes?", "a": "Zgjedh një shabllon, shton emrin, logon, fotot dhe kontaktet, dhe faqja është gati për t'u publikuar. Shumica e pronarëve e kanë versionin e parë po atë ditë."}, {"q": "A mund ta ndryshoj faqen vetë?", "a": "Po. Tekstet, fotot, faqet, ngjyrat dhe gjuhët i ndryshon nga një panel i thjeshtë, pa kod. Çdo ndryshim duket menjëherë në faqe."}, {"q": "A përfshihen domeni dhe hostimi?", "a": "Hostimi përfshihet. Faqja nis në një adresë falas si emrijot.appamora.com. Nëse ke domenin tënd, ta dorëzojmë faqen e përfunduar për të."}, {"q": "A është faqja e mirë për SEO?", "a": "Çdo faqe ka titullin e vet, dhe teksti i faqes kryesore bëhet përshkrimi që tregon Google. Faqet janë të shpejta, punojnë mirë në telefon dhe mund të jenë në disa gjuhë. Për më shumë dukshmëri, shërbimi ynë AI SEO merret me fjalët kyçe dhe përmbajtjen."}],
+  },
   nav: {
     services: "Shërbimet",
     templates: "Shabllonet",
@@ -65,10 +70,10 @@ const sq: Dictionary = {
     skipToContent: "Kalo te përmbajtja",
   },
   hero: {
-    titleStart: "Biznesi yt online. I ndërtuar me zgjuarsi,",
-    titleAccent: "i menaxhuar nga ti.",
+    titleStart: "Faqe interneti për biznesin tënd.",
+    titleAccent: "E ndërtuar me zgjuarsi, e menaxhuar nga ti.",
     subtitle:
-      "AppAmora ndërton agjentë AI, aplikacione web të shpejta sipas porosisë dhe SEO gati për AI — si dhe një platformë të thjeshtë faqesh që çdo biznes mund ta ndryshojë pa shkruar asnjë rresht kodi.",
+      "Ndërtim faqe interneti pa kod për biznese të vogla: zgjidh një shabllon, shto fotot dhe tekstet dhe dil online për pak minuta. Të duhet më shumë? Ndërtojmë edhe agjentë AI, aplikacione web dhe AI SEO.",
     primaryCta: "Provoje falas për 2 javë",
     secondaryCta: "Shiko shërbimet",
     perks: ["2 javë falas", "English · Italiano · Shqip", "Online për pak minuta"],

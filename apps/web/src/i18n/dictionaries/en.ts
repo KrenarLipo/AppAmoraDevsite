@@ -1,8 +1,8 @@
 const en = {
   meta: {
-    title: "AI Agent Development & Vibe Coding for Businesses | AppAmora",
+    title: "Business Website Builder – Free for 2 Weeks | AppAmora",
     description:
-      "AppAmora builds AI agents, custom web apps with vibe coding and AI-ready SEO for small businesses in Albania and Europe. Book a free call to get started.",
+      "AppAmora is the website builder for small business: pick a template, edit it yourself and go live. Free for 2 weeks. Plus AI agents and AI SEO.",
   },
   // Search titles (50–60 characters, complete) and descriptions (140–160) for each page.
   seo: {
@@ -47,6 +47,11 @@ const en = {
         "The terms for using appamora.com and AppAmora services: plans, free trial, payments, cancellation and responsibilities. Read them before you sign up.",
     },
   },
+  // Questions on the home page (also FAQPage structured data). {starterPrice} and {proPrice} come from the settings.
+  homeFaq: {
+    title: "Questions about your website",
+    items: [{"q": "How much does a website cost?", "a": "Starter is {starterPrice} a month and Pro is {proPrice} a month. Both start with a 2-week free trial, and you only add payment details when the trial ends."}, {"q": "How long does it take to build my website?", "a": "Pick a template, add your name, logo, photos and contact details, and your site is ready to publish. Most owners have a first version the same day."}, {"q": "Can I edit the website myself?", "a": "Yes. You change text, photos, pages, colours and languages from a simple dashboard, without code. Every change shows on the site straight away."}, {"q": "Are a domain and hosting included?", "a": "Hosting is included. Your site starts on a free address like yourname.appamora.com. If you have your own domain, we deliver the finished site for it."}, {"q": "Is the website good for SEO?", "a": "Every page has its own title, and your home page text becomes the description Google shows. Sites are fast, work well on phones and can be in several languages. For more visibility, our AI SEO service handles keywords and content."}],
+  },
   nav: {
     services: "Services",
     templates: "Templates",
@@ -63,10 +68,10 @@ const en = {
     skipToContent: "Skip to content",
   },
   hero: {
-    titleStart: "Your business online. Built smart,",
-    titleAccent: "edited by you.",
+    titleStart: "A website for your small business.",
+    titleAccent: "Built smart, edited by you.",
     subtitle:
-      "AppAmora builds AI agents, fast custom web apps and AI-ready SEO — plus a simple website platform any business can edit without writing a line of code.",
+      "AppAmora is a business website builder made for small businesses: pick a template, add your photos and text, and go live in minutes, without code. Need more? We also build AI agents, custom web apps and AI SEO.",
     primaryCta: "Try it free for 2 weeks",
     secondaryCta: "Explore services",
     perks: ["2 weeks free", "English · Italiano · Shqip", "Live in minutes"],

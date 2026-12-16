@@ -49,6 +49,11 @@ const it: Dictionary = {
         "Le condizioni per usare appamora.com e i servizi AppAmora: piani, prova gratuita, pagamenti, disdetta e responsabilità. Leggile prima di iscriverti.",
     },
   },
+  // Questions on the home page (also FAQPage structured data). {starterPrice} and {proPrice} come from the settings.
+  homeFaq: {
+    title: "Domande sul tuo sito web",
+    items: [{"q": "Quanto costa un sito web?", "a": "Starter costa {starterPrice} al mese e Pro {proPrice} al mese. Entrambi iniziano con 2 settimane di prova gratuita e i dati di pagamento si aggiungono solo alla fine della prova."}, {"q": "Quanto tempo serve per creare il sito?", "a": "Scegli un template, aggiungi nome, logo, foto e contatti e il sito è pronto da pubblicare. La maggior parte dei titolari ha una prima versione lo stesso giorno."}, {"q": "Posso modificare il sito da solo?", "a": "Sì. Testi, foto, pagine, colori e lingue si cambiano da una dashboard semplice, senza codice. Ogni modifica si vede subito sul sito."}, {"q": "Dominio e hosting sono inclusi?", "a": "L'hosting è incluso. Il sito parte su un indirizzo gratuito come tuonome.appamora.com. Se hai già un dominio, ti consegniamo il sito finito per quel dominio."}, {"q": "Il sito è ottimizzato per la SEO?", "a": "Ogni pagina ha il suo titolo e il testo della home diventa la descrizione mostrata da Google. I siti sono veloci, funzionano bene sui telefoni e possono essere in più lingue. Per più visibilità, il nostro servizio di AI SEO si occupa di parole chiave e contenuti."}],
+  },
   nav: {
     services: "Servizi",
     templates: "Template",
