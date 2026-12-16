@@ -14,9 +14,9 @@ type Props = {
   href?: string | null;
 };
 
-/** A template with its default photo and a hint of its colors. */
+/** A template with its default photo and its colors. */
 export function TemplateCard({ template, name, description, alt, defaultBadge, headingAs: Heading = "h3", href }: Props) {
-  const { bg, accent } = template.colors;
+  const { bg, hero, accent } = template.colors;
   return (
     <article className="relative flex flex-[1_1_340px] flex-col overflow-hidden rounded-2xl border border-panel-line bg-panel transition-colors has-[a:hover]:border-mist">
       <div className="group relative h-[200px] overflow-hidden" style={{ background: bg }}>
@@ -28,12 +28,11 @@ export function TemplateCard({ template, name, description, alt, defaultBadge, h
           className="object-cover transition-transform duration-700 group-hover:scale-105"
         />
         <div aria-hidden="true" className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/10 to-transparent" />
-        <div aria-hidden="true" className="absolute inset-x-[18px] bottom-[18px] flex items-end justify-between gap-3">
-          <span className="flex flex-col gap-1.5">
-            <span className="h-2.5 w-28 rounded bg-white" />
-            <span className="h-2 w-16 rounded bg-white/60" />
-          </span>
-          <span className="h-[22px] w-[74px] rounded-[5px]" style={{ background: accent }} />
+        {/* The template's palette; the white ring keeps dark colors visible on the photo. */}
+        <div aria-hidden="true" className="absolute bottom-[18px] left-[18px] flex -space-x-1.5">
+          {[hero, accent, bg].map((color, i) => (
+            <span key={i} className="size-6 rounded-full ring-2 ring-white/90" style={{ background: color }} />
+          ))}
         </div>
       </div>
       <div className="flex flex-1 items-start justify-between gap-3 px-5 pt-[18px] pb-5">
