@@ -3,6 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ButtonLink } from "@/components/button-link";
 import { CheckIcon } from "@/components/icons";
+import { FaqList, faqSchema } from "@/components/sections/faq";
 import { serviceIcons } from "@/components/sections/services";
 import { getDictionary, getLocale } from "@/i18n";
 import { format, localePath } from "@/i18n/utils";
@@ -31,7 +32,13 @@ export default async function ServicePage({ params }: PageProps<"/[locale]/servi
   if (!isServiceSlug(slug)) notFound();
 
   const locale = await getLocale();
-  const [t, info, post] = await Promise.all([getDictionary(locale), getSiteInfo(), getPost(locale, serviceBlogPosts[slug])]);
+  const [t, info, ...found] = await Promise.all([
+    getDictionary(locale),
+    getSiteInfo(),
+    ...serviceBlogPosts[slug].map((post) => getPost(locale, post)),
+  ]);
+  // Posts with neither a version in this language nor an English one are skipped.
+  const posts = found.filter((post) => post !== null);
   const service = t.services.items[slug];
   const Icon = serviceIcons[slug];
   const contactHref = localePath(locale, "/contact");
@@ -51,14 +58,7 @@ export default async function ServicePage({ params }: PageProps<"/[locale]/servi
         areaServed,
         availableLanguage: ["en", "it", "sq", "de", "fr"],
       },
-      {
-        "@type": "FAQPage",
-        mainEntity: service.faq.map(({ q, a }) => ({
-          "@type": "Question",
-          name: q,
-          acceptedAnswer: { "@type": "Answer", text: a },
-        })),
-      },
+      faqSchema(service.faq),
       breadcrumbSchema(locale, [
         { name: t.nav.services, path: "/services" },
         { name: service.name, path: `/services/${slug}` },
@@ -121,6 +121,13 @@ export default async function ServicePage({ params }: PageProps<"/[locale]/servi
       </section>
 
       <section className="container-page pb-24">
+        <div className="flex max-w-3xl flex-col gap-4">
+          <h2 className="font-display text-3xl font-bold tracking-tight">{t.services.timelineTitle}</h2>
+          <p className="text-lg leading-[1.75] text-muted">{service.timeline}</p>
+        </div>
+      </section>
+
+      <section className="container-page pb-24">
         <h2 className="mb-3 font-display text-3xl font-bold tracking-tight">{t.services.examplesTitle}</h2>
         <p className="mb-8 text-muted">{t.services.examplesIntro}</p>
         <div className="grid gap-5 md:grid-cols-3">
@@ -148,19 +155,7 @@ export default async function ServicePage({ params }: PageProps<"/[locale]/servi
 
       <section className="container-page pb-24">
         <h2 className="mb-8 font-display text-3xl font-bold tracking-tight">{t.services.faqTitle}</h2>
-        <div className="flex max-w-3xl flex-col divide-y divide-line border-y border-line">
-          {service.faq.map(({ q, a }) => (
-            <details key={q} className="group py-5">
-              <summary className="flex cursor-pointer list-none items-start justify-between gap-6 font-display text-lg font-semibold [&::-webkit-details-marker]:hidden">
-                {q}
-                <span aria-hidden="true" className="mt-0.5 shrink-0 text-amora transition-transform group-open:rotate-45">
-                  +
-                </span>
-              </summary>
-              <p className="pt-3 leading-[1.75] text-muted">{a}</p>
-            </details>
-          ))}
-        </div>
+        <FaqList items={service.faq} />
       </section>
 
       <section className="container-page pb-24">
@@ -183,8 +178,9 @@ export default async function ServicePage({ params }: PageProps<"/[locale]/servi
               </Link>
             );
           })}
-          {post && (
+          {posts.map((post) => (
             <Link
+              key={post.slug}
               href={localePath(locale, `/blog/${post.slug}`)}
               className="group flex flex-col gap-3 rounded-2xl bg-sand p-6"
             >
@@ -196,7 +192,7 @@ export default async function ServicePage({ params }: PageProps<"/[locale]/servi
                 {post.description}
               </span>
             </Link>
-          )}
+          ))}
         </div>
       </section>
 

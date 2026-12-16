@@ -4,11 +4,11 @@
 export const serviceSlugs = ["ai-agents", "vibe-coding", "ai-seo"] as const;
 export type ServiceSlug = (typeof serviceSlugs)[number];
 
-/** The blog post each service page links to (skipped if it is not published). */
-export const serviceBlogPosts: Record<ServiceSlug, string> = {
-  "ai-agents": "tasks-for-an-ai-agent",
-  "vibe-coding": "vibe-coding-weekend-web-app",
-  "ai-seo": "what-is-ai-seo",
+/** Blog posts each service page links to; a post without a version in the page's language is skipped. */
+export const serviceBlogPosts: Record<ServiceSlug, string[]> = {
+  "ai-agents": ["tasks-for-an-ai-agent", "chatbot-per-restorante-dhe-sallone"],
+  "vibe-coding": ["vibe-coding-weekend-web-app"],
+  "ai-seo": ["what-is-ai-seo", "seo-per-biznese-te-vogla"],
 };
 
 export function isServiceSlug(value: string): value is ServiceSlug {
