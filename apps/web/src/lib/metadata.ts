@@ -30,7 +30,9 @@ export async function pageMetadata({ locale, path, title, description, type = "w
   const languages: Record<string, string> = Object.fromEntries(
     Object.entries(paths).map(([l, p]) => [l, localePath(l as Locale, p)]),
   );
-  languages["x-default"] = localePath(defaultLocale, paths[defaultLocale] ?? path);
+  // x-default is the English page, or the first language the page has when there is no English one.
+  const fallback = (paths[defaultLocale] ? defaultLocale : (Object.keys(paths)[0] as Locale | undefined)) ?? defaultLocale;
+  languages["x-default"] = localePath(fallback, paths[fallback] ?? path);
 
   const preview = image ?? (await getSiteImages()).social;
   const images = preview

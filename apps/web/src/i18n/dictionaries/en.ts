@@ -318,7 +318,12 @@ const en = {
     readingTime: "{minutes} min read",
     back: "Back to blog",
     empty: "No articles yet — check back soon.",
-    englishOnly: "This article is currently available in English only.",
+    /** Shown when the post is not written in the page language; keyed by the language it is written in. */
+    onlyIn: {
+      en: "This article is currently available in English only.",
+      it: "This article is currently available in Italian only.",
+      sq: "This article is currently available in Albanian only.",
+    },
   },
   about: {
     eyebrow: "About AppAmora",

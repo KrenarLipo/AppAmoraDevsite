@@ -5,7 +5,8 @@ import { readingMinutes, renderMarkdown } from "./markdown";
 import { imageRefSchema, type ImageRef } from "./settings/schema";
 
 // Posts are stored in the database and edited at /admin/blog. A post that has no
-// translation for the current locale falls back to the English version.
+// translation for the current locale falls back to the English version, and a post
+// page with no English version either falls back to whichever language it has.
 
 /** Saving a post calls updateTag(BLOG_TAG), so the blog updates on the next request. */
 export const BLOG_TAG = "blog";
@@ -22,6 +23,8 @@ export type PostMeta = {
   readingMinutes: number;
   /** Locale the post is actually written in (differs from the page locale on fallback). */
   locale: Locale;
+  /** Every language the post is written in. */
+  locales: Locale[];
   cover: ImageRef;
 };
 
@@ -36,9 +39,13 @@ type Row = {
   translations: { locale: string; title: string; description: string; body: string }[];
 };
 
-function toMeta(row: Row, locale: Locale): (PostMeta & { body: string }) | null {
+// `anyLanguage`: a post page still opens when the post exists only in another language
+// (e.g. an Albanian-only post opened from the English language switcher); lists leave it out.
+function toMeta(row: Row, locale: Locale, anyLanguage = false): (PostMeta & { body: string }) | null {
   const text =
-    row.translations.find((t) => t.locale === locale) ?? row.translations.find((t) => t.locale === defaultLocale);
+    row.translations.find((t) => t.locale === locale) ??
+    row.translations.find((t) => t.locale === defaultLocale) ??
+    (anyLanguage ? row.translations.find((t) => hasLocale(t.locale)) : undefined);
   if (!text || !hasLocale(text.locale)) return null;
   const cover = imageRefSchema.safeParse(row.cover ?? null);
   return {
@@ -51,6 +58,7 @@ function toMeta(row: Row, locale: Locale): (PostMeta & { body: string }) | null 
     tag: row.tag,
     readingMinutes: readingMinutes(text.body),
     locale: text.locale,
+    locales: row.translations.map((t) => t.locale).filter(hasLocale),
     cover: cover.success ? cover.data : null,
     body: text.body,
   };
@@ -112,7 +120,7 @@ async function publishedRow(slug: string): Promise<Row | null> {
 
 export async function getPost(locale: Locale, slug: string): Promise<Post | null> {
   const row = await publishedRow(slug);
-  const post = row && toMeta(row, locale);
+  const post = row && toMeta(row, locale, true);
   if (!post) return null;
   const { body, ...meta } = post;
   return { ...meta, html: renderMarkdown(body) };
@@ -124,6 +132,17 @@ export async function getPosts(locale: Locale): Promise<PostMeta[]> {
     .map((row) => toMeta(row, locale))
     .filter((post) => post !== null)
     .map(({ body: _body, ...meta }) => meta);
+}
+
+/** Every published post with the languages it is written in, whatever the page language (sitemap). */
+export async function getAllPosts(): Promise<{ slug: string; locales: Locale[]; updated: string }[]> {
+  return (await publishedRows())
+    .map((row) => ({
+      slug: row.slug,
+      locales: row.translations.map((t) => t.locale).filter(hasLocale),
+      updated: (row.updatedAt > row.publishedAt ? row.updatedAt : row.publishedAt).toISOString().slice(0, 10),
+    }))
+    .filter((post) => post.locales.length > 0);
 }
 
 export function formatDate(date: string, locale: Locale): string {

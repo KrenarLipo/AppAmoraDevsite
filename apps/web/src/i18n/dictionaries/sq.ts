@@ -320,7 +320,12 @@ const sq: Dictionary = {
     readingTime: "{minutes} min lexim",
     back: "Kthehu te blogu",
     empty: "Ende nuk ka artikuj — kthehu së shpejti.",
-    englishOnly: "Ky artikull për momentin është i disponueshëm vetëm në anglisht.",
+    /** Shown when the post is not written in the page language; keyed by the language it is written in. */
+    onlyIn: {
+      en: "Ky artikull për momentin është i disponueshëm vetëm në anglisht.",
+      it: "Ky artikull për momentin është i disponueshëm vetëm në italisht.",
+      sq: "Ky artikull për momentin është i disponueshëm vetëm në shqip.",
+    },
   },
   about: {
     eyebrow: "Rreth AppAmora",

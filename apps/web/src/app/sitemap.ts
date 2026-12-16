@@ -1,7 +1,7 @@
 import type { MetadataRoute } from "next";
 import { defaultLocale, locales, type Locale } from "@/i18n/config";
 import { localePath } from "@/i18n/utils";
-import { getPosts } from "@/lib/blog";
+import { getAllPosts } from "@/lib/blog";
 import { serviceSlugs, templates } from "@/lib/catalog";
 import { landingAlternates, landingLocales } from "@/lib/landings";
 import { getLegalPage } from "@/lib/legal";
@@ -17,7 +17,7 @@ const staticPaths = ["/services", "/templates", "/pricing", "/about", "/contact"
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const [posts, privacy, terms] = await Promise.all([
-    getPosts("en"),
+    getAllPosts(),
     getLegalPage("en", "privacy"),
     getLegalPage("en", "terms"),
   ]);
@@ -32,7 +32,6 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     ...serviceSlugs.map((slug) => ({ path: `/services/${slug}`, lastModified: pagesUpdated })),
     { path: "/privacy", lastModified: privacy.updated },
     { path: "/terms", lastModified: terms.updated },
-    ...posts.map((post) => ({ path: `/blog/${post.slug}`, lastModified: post.updated })),
   ];
 
   // Template landing pages have their own address in each language (English and Albanian only).
@@ -49,6 +48,17 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     }));
   });
 
+  // Blog posts only in the languages they are written in.
+  const blogPosts = posts.flatMap((post) => {
+    const path = `/blog/${post.slug}`;
+    const first = post.locales.includes(defaultLocale) ? defaultLocale : post.locales[0]!;
+    const languages: Record<string, string> = {
+      ...Object.fromEntries(post.locales.map((l) => [l, `${siteConfig.url}${localePath(l, path)}`])),
+      "x-default": `${siteConfig.url}${localePath(first, path)}`,
+    };
+    return post.locales.map((locale) => ({ url: languages[locale]!, lastModified: post.updated, alternates: { languages } }));
+  });
+
   return [...paths.flatMap(({ path, lastModified }) =>
     locales.map((locale) => ({
       url: `${siteConfig.url}${localePath(locale, path)}`,
@@ -60,5 +70,5 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
         },
       },
     })),
-  ), ...landings];
+  ), ...landings, ...blogPosts];
 }

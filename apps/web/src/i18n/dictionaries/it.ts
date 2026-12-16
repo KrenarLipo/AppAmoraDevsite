@@ -320,7 +320,12 @@ const it: Dictionary = {
     readingTime: "{minutes} min di lettura",
     back: "Torna al blog",
     empty: "Ancora nessun articolo — torna a trovarci presto.",
-    englishOnly: "Questo articolo per ora è disponibile solo in inglese.",
+    /** Shown when the post is not written in the page language; keyed by the language it is written in. */
+    onlyIn: {
+      en: "Questo articolo per ora è disponibile solo in inglese.",
+      it: "Questo articolo per ora è disponibile solo in italiano.",
+      sq: "Questo articolo per ora è disponibile solo in albanese.",
+    },
   },
   about: {
     eyebrow: "Chi è AppAmora",
