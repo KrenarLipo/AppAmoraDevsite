@@ -25,8 +25,10 @@ export async function generateMetadata({ params }: PageProps<"/[locale]/blog/[sl
   const post = await getPost(locale, slug);
   if (!post) return {};
   return pageMetadata({
-    locale,
+    // A post shown in English under another language points search engines at the English page.
+    locale: post.locale,
     path: `/blog/${slug}`,
+    alternatePaths: Object.fromEntries(post.locales.map((l) => [l, `/blog/${slug}`])),
     title: brandTitle(post.title),
     imageTitle: post.title,
     description: post.description,
@@ -113,7 +115,7 @@ async function PostContent({ params }: Pick<PageProps<"/[locale]/blog/[slug]">, 
           </p>
           {post.locale !== locale && (
             <p lang={locale} className="rounded-lg bg-sand px-4 py-3 text-sm text-ink">
-              {t.blog.englishOnly}
+              {t.blog.onlyIn[post.locale]}
             </p>
           )}
         </header>

@@ -1,7 +1,9 @@
 import { ButtonLink } from "@/components/button-link";
 import { getDictionary, getLocale } from "@/i18n";
 import { format, localePath } from "@/i18n/utils";
-import { templates } from "@/lib/catalog";
+import type { Locale } from "@/i18n/config";
+import { templates, type TemplateId } from "@/lib/catalog";
+import { landingPath } from "@/lib/landings";
 import { SectionHeading } from "./section-heading";
 import { TemplateCard } from "./template-card";
 
@@ -24,7 +26,7 @@ export async function BuilderSection() {
             </ButtonLink>
           }
         />
-        <TemplateGrid defaultBadge={t.builder.defaultBadge} names={t.templates} altPattern={t.builder.templateAlt} />
+        <TemplateGrid defaultBadge={t.builder.defaultBadge} names={t.templates} altPattern={t.builder.templateAlt} locale={locale} />
         <FeatureStrip features={t.builder.features} />
       </div>
     </section>
@@ -36,6 +38,7 @@ export function TemplateGrid({
   defaultBadge,
   altPattern,
   headingAs,
+  locale,
 }: {
   names: Record<(typeof templates)[number]["id"], { name: string; description: string }>;
   defaultBadge: string;
@@ -43,6 +46,8 @@ export function TemplateGrid({
   altPattern: string;
   /** Card titles: h2 when the grid sits under the page's h1. */
   headingAs?: "h2" | "h3";
+  /** Cards link to the template's landing page in this language, when there is one. */
+  locale: Locale;
 }) {
   return (
     <div className="flex flex-wrap gap-5">
@@ -54,6 +59,7 @@ export function TemplateGrid({
           description={names[template.id].description}
           alt={format(altPattern, names[template.id])}
           headingAs={headingAs}
+          href={landingHref(template.id, locale)}
           defaultBadge={defaultBadge}
         />
       ))}
@@ -72,4 +78,9 @@ export function FeatureStrip({ features }: { features: { title: string; body: st
       ))}
     </ul>
   );
+}
+
+function landingHref(template: TemplateId, locale: Locale): string | null {
+  const path = landingPath(template, locale);
+  return path && localePath(locale, path);
 }

@@ -1,4 +1,5 @@
 import Image from "next/image";
+import Link from "next/link";
 import type { templates } from "@/lib/catalog";
 import { nicheDefaults } from "@/lib/sites/niche-defaults";
 
@@ -9,13 +10,15 @@ type Props = {
   alt: string;
   defaultBadge: string;
   headingAs?: "h2" | "h3";
+  /** The template's landing page; the whole card links there. */
+  href?: string | null;
 };
 
 /** A template with its default photo and a hint of its colors. */
-export function TemplateCard({ template, name, description, alt, defaultBadge, headingAs: Heading = "h3" }: Props) {
+export function TemplateCard({ template, name, description, alt, defaultBadge, headingAs: Heading = "h3", href }: Props) {
   const { bg, accent } = template.colors;
   return (
-    <article className="flex flex-[1_1_340px] flex-col overflow-hidden rounded-2xl border border-panel-line bg-panel">
+    <article className="relative flex flex-[1_1_340px] flex-col overflow-hidden rounded-2xl border border-panel-line bg-panel transition-colors has-[a:hover]:border-mist">
       <div className="group relative h-[200px] overflow-hidden" style={{ background: bg }}>
         <Image
           src={nicheDefaults[template.id].images[0]!.src}
@@ -35,7 +38,16 @@ export function TemplateCard({ template, name, description, alt, defaultBadge, h
       </div>
       <div className="flex flex-1 items-start justify-between gap-3 px-5 pt-[18px] pb-5">
         <div className="flex flex-col gap-1">
-          <Heading className="font-display text-xl font-semibold text-paper">{name}</Heading>
+          <Heading className="font-display text-xl font-semibold text-paper">
+            {href ? (
+              // The link covers the whole card.
+              <Link href={href} className="after:absolute after:inset-0">
+                {name} →
+              </Link>
+            ) : (
+              name
+            )}
+          </Heading>
           <p className="text-sm text-mist">{description}</p>
         </div>
         {template.isDefault && (
