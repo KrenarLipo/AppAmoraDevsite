@@ -254,7 +254,7 @@ const sq: Dictionary = {
     eyebrow: "Çmimet",
     title: "Provoje falas për 2 javë. Kalo më lart kur të rritesh.",
     subtitle: "Nuk të duhet kartë për të filluar. Të dhënat e pagesës i shton vetëm kur mbaron prova.",
-    perMonth: "/muaj",
+    perMonth: "në muaj",
     mostPopular: "Më i zgjedhuri",
     plans: {
       starter: {

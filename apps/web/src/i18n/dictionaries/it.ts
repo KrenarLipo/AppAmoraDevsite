@@ -254,7 +254,7 @@ const it: Dictionary = {
     eyebrow: "Prezzi",
     title: "Provalo gratis per 2 settimane. Passa al livello successivo quando cresci.",
     subtitle: "Nessuna carta per iniziare. Inserisci i dati di pagamento solo alla fine della prova.",
-    perMonth: "/mese",
+    perMonth: "al mese",
     mostPopular: "Il più scelto",
     plans: {
       starter: {
