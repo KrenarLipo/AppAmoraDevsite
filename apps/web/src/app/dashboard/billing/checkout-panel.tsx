@@ -108,7 +108,7 @@ export function CheckoutPanel({ prices, features, defaultPlan, paypalClientId, c
               <span className="font-display text-xl font-bold">{p === "PRO" ? "Pro" : "Starter"}</span>
               <span>
                 <span className="font-display text-2xl font-bold">€{prices[p]}</span>
-                <span className="text-sm text-muted">/month</span>
+                <span className="text-sm text-muted"> per month</span>
               </span>
             </span>
             <ul className="flex flex-col gap-1.5 text-sm">

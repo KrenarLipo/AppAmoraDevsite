@@ -252,7 +252,7 @@ const en = {
     eyebrow: "Pricing",
     title: "Try it free for 2 weeks. Upgrade when you grow.",
     subtitle: "No card needed to start. You only add payment details when your trial ends.",
-    perMonth: "/month",
+    perMonth: "per month",
     mostPopular: "Most popular",
     plans: {
       starter: {
