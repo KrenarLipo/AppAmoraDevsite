@@ -24,7 +24,8 @@ export const pillarPaths: Record<Pillar, string> = {
 export const serviceBlogPosts: Record<ServiceSlug, string[]> = {
   "ai-agents": ["tasks-for-an-ai-agent", "chatbot-per-restorante-dhe-sallone"],
   "ai-seo": ["what-is-ai-seo", "seo-per-biznese-te-vogla"],
-  "custom-software": ["vibe-coding-weekend-web-app", "si-te-hapesh-nje-dyqan-online"],
+  // No online shop post: /sq/dyqan-online is the only page for "dyqan online".
+  "custom-software": ["vibe-coding-weekend-web-app"],
 };
 
 export function isServiceSlug(value: string): value is ServiceSlug {
