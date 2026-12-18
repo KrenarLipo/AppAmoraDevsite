@@ -7,9 +7,9 @@ const en = {
   // Search titles (50–60 characters, complete) and descriptions (140–160) for each page.
   seo: {
     services: {
-      title: "AI & Software Development Services in Albania | AppAmora",
+      title: "AI Agents, Websites & AI SEO for Small Business | AppAmora",
       description:
-        "AI agent development, vibe coding and AI SEO from a software house in Tirana. Clear quotes, fast delivery and support in English, Italian and Albanian.",
+        "AI agents, ready-made websites and AI SEO for small businesses, from a software team in Tirana. Custom software when you need more. Book a free call.",
     },
     pricing: {
       title: "Website & AI Pricing for Small Businesses | AppAmora",
@@ -22,9 +22,9 @@ const en = {
         "Tell us about your project: AI agents, web apps or SEO. We reply with a plan and a quote, and the first call is free. Write to us or call us today.",
     },
     blog: {
-      title: "AI for Business Blog: Agents, Vibe Coding & SEO | AppAmora",
+      title: "AI for Business Blog: Agents, Websites & SEO | AppAmora",
       description:
-        "Practical articles on AI agents, vibe coding and AI SEO for small business owners: what to automate, what to build and how to start. Read the latest posts.",
+        "Practical articles on AI agents, websites and AI SEO for small business owners: what to automate, what to build and how to start. Read the latest posts.",
     },
     about: {
       title: "About Us – AI Agents & Software House in Tirana | AppAmora",
@@ -32,9 +32,9 @@ const en = {
         "AppAmora is a software house in Tirana building AI agents, custom web apps and AI SEO for small businesses. Learn how we work and get in touch.",
     },
     templates: {
-      title: "Website Templates for Small Businesses, No Code | AppAmora",
+      title: "Ready-Made Websites for Small Businesses | AppAmora",
       description:
-        "Six ready-made website templates for restaurants, salons, shops, gyms and professionals. Edit text, photos and languages without code. Join the waitlist.",
+        "Ready-made websites for restaurants, salons, shops, gyms and professionals. Pick a template, we set up your site and you edit text and photos yourself.",
     },
     privacy: {
       title: "Privacy Policy – How We Handle Your Data | AppAmora",
@@ -88,7 +88,7 @@ const en = {
   },
   services: {
     eyebrow: "What we do",
-    title: "Three ways we put AI to work for your business.",
+    title: "Three ways we help your business grow.",
     bookCall: "Book a free call",
     learnMore: "Learn more",
     whatYouGet: "What you get",
@@ -136,36 +136,6 @@ const en = {
           "Documentation and a short training session for your team",
         ],
       },
-      "vibe-coding": {
-        name: "Vibe Coding",
-        summary:
-          "Web apps, tools and prototypes built with AI-assisted development — shipped in days, not months.",
-        bullets: ["MVPs & internal tools", "Landing pages & web apps", "Integrations & APIs"],
-        description:
-          "Vibe coding means building software together with AI: we describe what the product should do, AI writes much of the code, and experienced developers review, shape and ship it. The result is real, maintainable software — delivered much faster and for a fraction of the usual cost. Ideal for testing an idea, replacing a messy spreadsheet or launching a campaign page on time.",
-        seoTitle: "Vibe Coding Agency: Web App Development with AI | AppAmora",
-        seoDescription: "AppAmora is a vibe coding agency: web app development with AI, reviewed by experienced developers. An MVP in about a week for focused ideas. Get a quote.",
-        headline: "Vibe coding agency: web apps built with AI, shipped fast",
-        process: [{"title": "Describe the idea", "body": "Tell us what the software should do, who uses it and what success looks like. No technical brief needed."}, {"title": "Prototype in days", "body": "We use AI coding tools to build a clickable first version quickly, so you can test it with real users."}, {"title": "Review & harden", "body": "Experienced developers review every line and add tests, security and a proper database to make it ready for production."}, {"title": "Launch & hand over", "body": "We deploy your app, hand over the code and documentation, and stay available for changes."}],
-        faq: [{"q": "What is vibe coding?", "a": "Vibe coding is a way of building software where developers describe what they want and AI tools write much of the code. At AppAmora, experienced developers then review, test and refine that code, so you get the speed of AI with the quality of professional software development."}, {"q": "Is vibe-coded software safe to use in production?", "a": "Yes, when it is reviewed properly. Every app we ship goes through code review, testing and security checks before launch. AI speeds up the writing; it does not replace engineering judgement."}, {"q": "What can you build with vibe coding?", "a": "MVPs for new product ideas, internal tools that replace spreadsheets, customer portals, booking systems, dashboards, landing pages and integrations between the services you already use."}, {"q": "How fast is AI-assisted development?", "a": "A clickable prototype often takes days instead of weeks, and a first production version a few weeks. The exact timeline depends on the scope and is part of your quote."}, {"q": "Who owns the code?", "a": "You do. The code, the repository and the documentation belong to you, and any developer can continue working on it."}, {"q": "Can you take over an app I started with another AI tool?", "a": "Yes. If you began an app with an AI app builder and got stuck, we review the code, fix what is broken and make it ready for real users."}, {"q": "Can you build an MVP in a week?", "a": "For a focused idea, yes: a first working MVP with the core features usually takes about a week. Bigger products are planned in weekly steps, so you see progress every week."}, {"q": "What does a vibe coding agency do?", "a": "A vibe coding agency uses AI coding tools to build software faster, and experienced developers to plan, review and secure it. You get the speed of AI-assisted development without the risks of unreviewed code."}],
-        timeline:
-          "A focused MVP usually takes about a week. A first production version of a web app or internal tool takes 2 to 6 weeks, depending on features and integrations. You see a working version at the end of every week.",
-        audience:
-          "For founders who want to test a new idea, and for businesses running on spreadsheets, email and manual steps that slow everyone down. The result: working software in your hands quickly, at a fraction of the cost of a traditional development project.",
-        examples: [{"title": "Booking system", "body": "A small business replaces a shared spreadsheet with a simple web app where customers book, staff see the schedule and everyone gets automatic confirmations."}, {"title": "Internal tool", "body": "A shop or warehouse tracks stock, orders and suppliers in one dashboard instead of five different spreadsheets."}, {"title": "MVP for a startup idea", "body": "A founder gets a clickable product to show investors and first users within days, then grows it into a full app once the idea is proven."}],
-        pricing:
-          "Vibe coding projects are quoted individually, based on what the software needs to do. You can start with a small prototype and decide on the full build once you have seen it working. You always know the price before work begins.",
-        indexIntro:
-          "With vibe coding we build web apps, internal tools and MVPs with AI-assisted development, then experienced developers review, test and ship them. You get real, maintainable software in days or weeks instead of months.",
-        deliverables: [
-          "A working prototype you can click through, fast",
-          "Production-ready web apps and internal tools",
-          "Landing pages built for a specific campaign or launch",
-          "Integrations between the services you use",
-          "Clean code that belongs to you",
-          "Hosting setup, documentation and a handover call",
-        ],
-      },
       "ai-seo": {
         name: "AI SEO",
         summary: "Get found on Google and inside AI answers like ChatGPT, Gemini and Perplexity.",
@@ -195,6 +165,43 @@ const en = {
           "Google Search Console set up, with clear reports on progress",
         ],
       },
+      "custom-software": {
+        name: "Custom Software",
+        summary:
+          "Web apps, online stores and internal tools built for your business, delivered in weeks thanks to AI-assisted development.",
+        bullets: ["Web apps & customer portals", "Online stores with cart and payments", "Internal tools & integrations"],
+        description:
+          "When a ready-made website isn't enough, we build the software your business needs: a booking system with your own rules, an online store with a cart and online payments, a customer portal or a dashboard that replaces five spreadsheets. We use AI-assisted development (also called vibe coding) to write the code faster, and experienced developers plan, review and test every part before it goes live. You get real, maintainable software that belongs to you.",
+        seoTitle: "Custom Software & Web App Development in Albania | AppAmora",
+        seoDescription: "Custom web apps, online stores and internal tools for small businesses, built faster with AI and reviewed by experienced developers in Tirana. Get a quote.",
+        headline: "Custom software and online stores, built for your business",
+        process: [{"title": "Describe the idea", "body": "Tell us what the software should do, who uses it and what success looks like. No technical brief needed."}, {"title": "Prototype in days", "body": "We use AI coding tools to build a clickable first version quickly, so you can test it with real users."}, {"title": "Review & harden", "body": "Experienced developers review every line and add tests, security and a proper database to make it ready for production."}, {"title": "Launch & hand over", "body": "We deploy your app, hand over the code and documentation, and stay available for changes."}],
+        faq: [{"q": "What kind of software do you build?", "a": "Web apps, online stores with a cart and payments, booking systems, customer portals, dashboards, internal tools that replace spreadsheets, and integrations between the services you already use."}, {"q": "Do you build online stores?", "a": "Yes. If you only want to show your products and take orders on WhatsApp, a ready-made AppAmora website is enough. If you need a cart, online payments and stock and order management, we build a custom online store for you."}, {"q": "How long does custom software take?", "a": "A clickable prototype often takes days instead of weeks, and a first production version a few weeks. The exact timeline depends on the scope and is part of your quote."}, {"q": "Do you use AI to write the code?", "a": "Yes. We use AI coding tools, sometimes called vibe coding, to write the repetitive parts faster. Experienced developers plan the work and review, test and secure every line before launch, so the speed never comes at the cost of quality."}, {"q": "Who owns the code?", "a": "You do. The code, the repository and the documentation belong to you, and any developer can continue working on it."}, {"q": "Can you take over an app I started with another AI tool?", "a": "Yes. If you began an app with an AI app builder and got stuck, we review the code, fix what is broken and make it ready for real users."}, {"q": "Can you build an MVP in a week?", "a": "For a focused idea, yes: a first working MVP with the core features usually takes about a week. Bigger products are planned in weekly steps, so you see progress every week."}, {"q": "How much does custom software cost?", "a": "It depends on what the software has to do. After a free call you get a fixed quote with a clear scope and timeline. You can start with a small prototype and decide on the full build once you have seen it working."}],
+        timeline:
+          "A focused MVP usually takes about a week. A first production version of a web app or internal tool takes 2 to 6 weeks, depending on features and integrations. You see a working version at the end of every week.",
+        audience:
+          "For businesses that have outgrown spreadsheets, email and manual steps, for shops that want to sell online with real payments, and for founders who want to test a new idea. The result: working software in your hands quickly, at a fraction of the cost of a traditional development project.",
+        examples: [{"title": "Booking system", "body": "A small business replaces a shared spreadsheet with a simple web app where customers book, staff see the schedule and everyone gets automatic confirmations."}, {"title": "Online store", "body": "A clothing shop sells online with a cart, card payments and stock that updates by itself when an order comes in."}, {"title": "Internal tool", "body": "A shop or warehouse tracks stock, orders and suppliers in one dashboard instead of five different spreadsheets."}],
+        pricing:
+          "Custom software is quoted individually, based on what it needs to do. You can start with a small prototype and decide on the full build once you have seen it working. You always know the price before work begins.",
+        indexIntro:
+          "When a ready-made website isn't enough, we build custom web apps, online stores and internal tools. AI-assisted development makes us fast; experienced developers make sure the result is secure, tested and yours to keep.",
+        deliverables: [
+          "A working prototype you can click through, fast",
+          "Production-ready web apps and internal tools",
+          "Online stores with cart, payments and order management",
+          "Integrations between the services you use",
+          "Clean code that belongs to you",
+          "Hosting setup, documentation and a handover call",
+        ],
+      },
+    },
+    platform: {
+      name: "Website Platform",
+      summary: "Ready-made websites for small businesses: pick a template, add your photos and text, and edit everything yourself, without code.",
+      bullets: ["Six ready-made templates", "Edit it yourself, no code", "Up to 5 languages"],
+      headline: "A ready-made website you edit yourself",
+      indexIntro: "The AppAmora website platform gives your business a ready-made website: choose one of six templates for restaurants, salons, shops, gyms and professionals, then change text, photos and languages from a simple dashboard. Start with 2 weeks free.",
     },
   },
   builder: {
@@ -223,11 +230,11 @@ const en = {
     fitness: { name: "Fitness & Sport", description: "Gyms, trainers, clubs" },
   },
   templatesPage: {
-    title: "Templates for every kind of business",
+    title: "Ready-made websites for every kind of business",
     subtitle:
       "Every template comes with a slideshow, multilingual pages, a subscriber form and full control over colors and fonts. Pick one and make it yours.",
-    comingSoon: "Live previews are coming soon. Want early access? Join the waitlist.",
-    waitlist: "Join the waitlist",
+    comingSoon: "Pick the template you like and send us a request: we create your account and you start with 2 weeks free.",
+    waitlist: "Request your website",
   },
   steps: {
     eyebrow: "How it works",
@@ -250,7 +257,7 @@ const en = {
   },
   pricing: {
     eyebrow: "Pricing",
-    title: "Try it free for 2 weeks. Upgrade when you grow.",
+    title: "Website plans: try it free for 2 weeks.",
     subtitle: "No card needed to start. You only add payment details when your trial ends.",
     perMonth: "per month",
     mostPopular: "Most popular",
@@ -287,7 +294,7 @@ const en = {
         price: "Custom",
         priceNote: "Price on request",
         cta: "Contact us",
-        features: ["Custom AI agent", "Vibe-coded web app", "AI SEO audit & plan", "Dedicated support"],
+        features: ["Custom AI agent", "Custom software or online store", "AI SEO audit & plan", "Dedicated support"],
       },
     },
     faqTitle: "Questions",
@@ -328,7 +335,7 @@ const en = {
   about: {
     eyebrow: "About AppAmora",
     title: "Technology that small businesses can actually use.",
-    body: "We believe every business deserves a modern online presence and AI tools — without the agency price or the learning curve. AppAmora brings together AI agents, fast software development and search visibility, and packages them so anyone can use them.",
+    body: "We believe every business deserves a modern online presence and AI tools — without the agency price or the learning curve. AppAmora brings together AI agents, ready-made websites and search visibility, and packages them so anyone can use them.",
     story: "[YOUR STORY — who you are, where you're based and why you started AppAmora.]",
     valuesTitle: "What we stand for",
     values: [
@@ -368,9 +375,9 @@ const en = {
     },
     interests: {
       AI_AGENTS: "AI Agents",
-      VIBE_CODING: "Vibe Coding",
+      VIBE_CODING: "Custom software",
       AI_SEO: "AI SEO",
-      WEBSITE_BUILDER: "Website builder (waitlist)",
+      WEBSITE_BUILDER: "Website platform",
       OTHER: "Something else",
     },
   },
@@ -381,7 +388,7 @@ const en = {
     secondary: "Talk to us",
   },
   footer: {
-    tagline: "AI agents, vibe coding and AI SEO for small businesses.",
+    tagline: "AI agents, ready-made websites and AI SEO for small businesses.",
     services: "Services",
     platform: "Platform",
     company: "Company",

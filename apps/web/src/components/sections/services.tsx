@@ -1,16 +1,22 @@
 import Link from "next/link";
 import type { ComponentType } from "react";
-import { BotIcon, CodeIcon, SearchSparkIcon } from "@/components/icons";
-import { getDictionary, getLocale } from "@/i18n";
+import { BotIcon, CodeIcon, LayoutIcon, SearchSparkIcon } from "@/components/icons";
+import { getDictionary, getLocale, type Dictionary } from "@/i18n";
 import { localePath } from "@/i18n/utils";
-import { serviceSlugs, type ServiceSlug } from "@/lib/catalog";
+import { pillarPaths, pillars, type Pillar, type ServiceSlug } from "@/lib/catalog";
 import { SectionHeading } from "./section-heading";
 
-export const serviceIcons: Record<ServiceSlug, ComponentType<{ size?: number }>> = {
+export const serviceIcons: Record<ServiceSlug | Pillar, ComponentType<{ size?: number }>> = {
   "ai-agents": BotIcon,
-  "vibe-coding": CodeIcon,
+  "website-platform": LayoutIcon,
   "ai-seo": SearchSparkIcon,
+  "custom-software": CodeIcon,
 };
+
+/** Name, summary, bullets and intro for a main card: the website platform's copy lives apart from the services. */
+export function pillarCopy(t: Dictionary, pillar: Pillar) {
+  return pillar === "website-platform" ? t.services.platform : t.services.items[pillar];
+}
 
 export async function ServicesSection({ headingAs = "h2" }: { headingAs?: "h1" | "h2" }) {
   const locale = await getLocale();
@@ -33,8 +39,8 @@ export async function ServicesSection({ headingAs = "h2" }: { headingAs?: "h1" |
         }
       />
       <div className="flex flex-wrap gap-5">
-        {serviceSlugs.map((slug, i) => {
-          const service = t.services.items[slug];
+        {pillars.map((slug, i) => {
+          const service = pillarCopy(t, slug);
           const Icon = serviceIcons[slug];
           // The middle card is dark, as in the design.
           const dark = i === 1;
@@ -64,7 +70,7 @@ export async function ServicesSection({ headingAs = "h2" }: { headingAs?: "h1" |
                 ))}
               </ul>
               <Link
-                href={localePath(locale, `/services/${slug}`)}
+                href={localePath(locale, pillarPaths[slug])}
                 className={`mt-auto flex min-h-11 items-center font-semibold transition-colors ${dark ? "text-paper hover:text-amora-bright" : "hover:text-amora"}`}
               >
                 {t.services.learnMore} <span className="sr-only">: {service.name}</span> →

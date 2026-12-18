@@ -3,6 +3,12 @@ import type { NextConfig } from "next";
 const nextConfig: NextConfig = {
   cacheComponents: true,
   partialPrefetching: true,
+  async redirects() {
+    return [
+      // The vibe coding service became "custom software"; vibe coding is now how we work, not what we sell.
+      { source: "/:locale(en|it|sq)/services/vibe-coding", destination: "/:locale/services/custom-software", permanent: true },
+    ];
+  },
   transpilePackages: ["@appamora/db"],
   serverExternalPackages: ["sharp"],
   images: {

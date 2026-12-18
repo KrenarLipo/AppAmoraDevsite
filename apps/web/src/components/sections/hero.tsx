@@ -1,9 +1,10 @@
 import Image from "next/image";
 import { ButtonLink } from "@/components/button-link";
 import { ArrowRightIcon, CheckIcon } from "@/components/icons";
+import { pillarCopy } from "@/components/sections/services";
 import { getDictionary, getLocale, type Dictionary } from "@/i18n";
 import { localePath } from "@/i18n/utils";
-import { serviceSlugs } from "@/lib/catalog";
+import { pillars } from "@/lib/catalog";
 import { getSiteImages } from "@/lib/settings";
 import { localizedText, mediaUrl } from "@/lib/settings/schema";
 import { trialPath } from "@/lib/site";
@@ -16,10 +17,14 @@ export async function Hero() {
     <section className="container-page flex flex-wrap items-center gap-14 pt-16 pb-24 md:pt-22">
       <div className="flex min-w-0 flex-[1_1_460px] flex-col gap-7">
         <p className="flex flex-wrap gap-2.5 font-mono text-[13px] tracking-[0.08em] text-muted uppercase">
-          {serviceSlugs.map((slug, i) => (
+          {pillars.map((slug, i) => (
             <span key={slug} className="flex gap-2.5">
-              {i > 0 && <span className="text-amora">/</span>}
-              {t.services.items[slug].name}
+              {i > 0 && (
+                <span className="text-amora" aria-hidden="true">
+                  /
+                </span>
+              )}
+              {pillarCopy(t, slug).name}
             </span>
           ))}
         </p>

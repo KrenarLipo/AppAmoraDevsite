@@ -9,9 +9,9 @@ const sq: Dictionary = {
   // Search titles (50–60 characters, complete) and descriptions (140–160) for each page.
   seo: {
     services: {
-      title: "Shërbime zhvillimi softueri dhe AI në Tiranë | AppAmora",
+      title: "Agjentë AI, faqe interneti dhe SEO me AI | AppAmora",
       description:
-        "Zhvillim agjentësh AI, vibe coding dhe AI SEO nga një software house në Tiranë. Oferta të qarta, dorëzim i shpejtë dhe mbështetje në shqip. Rezervo një takim.",
+        "Agjentë AI, faqe interneti të gatshme dhe SEO me AI për biznese të vogla, nga një ekip softueri në Tiranë. Softuer me porosi kur të duhet më shumë. Na shkruaj.",
     },
     pricing: {
       title: "Çmimet e faqeve web dhe AI për biznese të vogla | AppAmora",
@@ -24,9 +24,9 @@ const sq: Dictionary = {
         "Na trego për projektin tënd: agjentë AI, aplikacione web ose SEO. Të kthejmë përgjigje me një plan dhe një ofertë, dhe takimi i parë është falas. Na shkruaj.",
     },
     blog: {
-      title: "Blog për AI: agjentë, vibe coding dhe SEO | AppAmora",
+      title: "Blog për AI: agjentë, faqe interneti dhe SEO | AppAmora",
       description:
-        "Artikuj praktikë për agjentët AI, vibe coding dhe AI SEO për pronarët e bizneseve të vogla: çfarë të automatizosh dhe si të fillosh. Lexo artikujt e fundit.",
+        "Artikuj praktikë për agjentët AI, faqet e internetit dhe AI SEO për pronarët e bizneseve të vogla: çfarë të automatizosh dhe si të fillosh. Lexo artikujt.",
     },
     about: {
       title: "Rreth nesh – Agjentë AI dhe softuer në Tiranë | AppAmora",
@@ -34,9 +34,9 @@ const sq: Dictionary = {
         "AppAmora është një software house në Tiranë që zhvillon agjentë AI, aplikacione web me porosi dhe AI SEO për biznese të vogla. Shih si punojmë dhe na shkruaj.",
     },
     templates: {
-      title: "Shabllone faqesh web për biznese, pa kod | AppAmora",
+      title: "Faqe interneti të gatshme për biznese | AppAmora",
       description:
-        "Gjashtë shabllone të gatshme për restorante, sallone, dyqane, palestra dhe zyra profesionale. Ndrysho tekstet, fotot dhe gjuhët pa kod. Hyr në listën e pritjes.",
+        "Faqe interneti të gatshme për restorante, sallone, dyqane, palestra dhe profesionistë. Zgjidh shabllonin, ne e ngremë faqen dhe ti ndryshon tekstet vetë.",
     },
     privacy: {
       title: "Politika e privatësisë – Si i trajtojmë të dhënat | AppAmora",
@@ -90,7 +90,7 @@ const sq: Dictionary = {
   },
   services: {
     eyebrow: "Çfarë bëjmë",
-    title: "Tre mënyra si e vëmë AI-në në punë për biznesin tënd.",
+    title: "Tre mënyra si e ndihmojmë biznesin tënd të rritet.",
     bookCall: "Rezervo një telefonatë falas",
     learnMore: "Mëso më shumë",
     whatYouGet: "Çfarë përfiton",
@@ -115,9 +115,9 @@ const sq: Dictionary = {
         bullets: ["Asistentë për faqen dhe chat-in", "Mbledhje dhe kualifikim kontaktesh", "Automatizim i proceseve"],
         description:
           "Një agjent AI është një asistent dixhital i trajnuar për biznesin tënd: shërbimet, çmimet, oraret dhe mënyrën si flet me klientët. U përgjigjet pyetjeve në faqen tënde ose në rrjetet sociale, mbledh kontaktet e personave të interesuar dhe ta kalon bisedën kur nevojitet një njeri. Në prapaskenë, agjentët mund të kujdesen edhe për detyra të përsëritura si renditja e email-eve, përditësimi i tabelave ose dërgimi i mesazheve vijuese.",
-        seoTitle: "Chatbot për biznes dhe asistent AI për rezervime | AppAmora",
-        seoDescription: "Chatbot për biznes dhe agjentë AI me porosi: u përgjigjen klientëve, marrin rezervime dhe mbledhin kontakte 24/7, të trajnuar me të dhënat e tua.",
-        headline: "Chatbot për biznes dhe asistent AI për rezervime",
+        seoTitle: "Zhvillim agjentësh AI dhe chatbot për biznes | AppAmora",
+        seoDescription: "Zhvillim agjentësh AI dhe chatbot për biznes: u përgjigjen klientëve, marrin rezervime dhe mbledhin kontakte 24/7, të trajnuar me të dhënat e tua.",
+        headline: "Agjentë AI dhe chatbot për biznesin tënd",
         process: [{"title": "Telefonatë njohëse", "body": "Shohim pyetjet, detyrat dhe mjetet me të cilat punon ekipi yt çdo ditë dhe zgjedhim çfarë duhet të marrë përsipër fillimisht agjenti AI."}, {"title": "Ndërtimi dhe trajnimi", "body": "E ndërtojmë agjentin mbi një model gjuhësor modern dhe e trajnojmë me shërbimet, çmimet, dokumentet dhe tonin e biznesit tënd."}, {"title": "Lidhja", "body": "Agjenti del live në faqen tënde, në WhatsApp ose me email dhe lidhet me kalendarin, CRM-në ose tabelat e tua."}, {"title": "Nisja dhe përmirësimi", "body": "Ndjekim bisedat reale, plotësojmë mangësitë dhe shtojmë aftësi të reja ndërsa biznesi yt rritet."}],
         faq: [{"q": "Çfarë është një agjent AI?", "a": "Një agjent AI është një softuer që kupton kërkesat në gjuhë të zakonshme dhe vepron sipas tyre: u përgjigjet pyetjeve, cakton takime, vlerëson kontaktet ose përditëson sistemet e tua. Ndryshe nga një chatbot i thjeshtë me përgjigje të gatshme, ai punon me informacionin e biznesit tënd dhe mund të përdorë mjete."}, {"q": "Sa kohë zgjat zhvillimi i një agjenti AI?", "a": "Një agjent i fokusuar, si një asistent në faqe që u përgjigjet pyetjeve të shpeshta dhe mbledh kontakte, zakonisht del live për dy deri në katër javë. Agjentët që lidhen me disa sisteme të brendshme kërkojnë më shumë kohë; afatin e qartë e merr bashkë me ofertën."}, {"q": "Sa kushton një agjent AI sipas nevojës?", "a": "Varet nga çfarë bën agjenti dhe me cilat mjete lidhet. Pas një telefonate falas të dërgojmë një ofertë fikse, që ta dish koston para se të nisë puna."}, {"q": "A janë të sigurta të dhënat e klientëve të mi?", "a": "Po. Agjenti sheh vetëm informacionin që i nevojitet, puna ndjek GDPR-në dhe ti vendos çfarë mund të shohë dhe të bëjë."}, {"q": "A flet agjenti shqip dhe italisht?", "a": "Po. Agjentët tanë punojnë në anglisht, italisht, shqip, gjermanisht dhe frëngjisht dhe përgjigjen në gjuhën në të cilën shkruan klienti."}, {"q": "A më duhen njohuri teknike për të përdorur një agjent AI?", "a": "Jo. Pjesën teknike e ngremë dhe e mirëmbajmë ne. Ti na thua çfarë duhet të dijë dhe të bëjë agjenti, kontrollon përgjigjet e tij gjatë testimit dhe njoftohesh kur një bisedë ka nevojë për një njeri."}, {"q": "Cili është ndryshimi mes një chatbot-i dhe një agjenti AI?", "a": "Një chatbot klasik ndjek një skenar të fiksuar. Një agjent AI kupton pyetje të lira, punon me informacionin e biznesit tënd dhe mund të veprojë, për shembull të shtojë një rezervim në kalendar ose të dërgojë një kontakt në emailin tënd. Ne ndërtojmë të dyja, sipas nevojës së biznesit."}, {"q": "A mund të marrë rezervime një asistent AI?", "a": "Po. Një asistent AI për rezervime u përgjigjet pyetjeve për disponueshmërinë, mbledh të dhënat e rezervimit dhe e shton në kalendar ose ta dërgon për konfirmim, në shqip, italisht ose anglisht."}],
         timeline:
@@ -136,36 +136,6 @@ const sq: Dictionary = {
           "Lidhje me mjetet që përdor tashmë (email, tabela, CRM)",
           "Monitorim dhe përmirësime pas lançimit",
           "Dokumentacion dhe një trajnim i shkurtër për ekipin tënd",
-        ],
-      },
-      "vibe-coding": {
-        name: "Vibe Coding",
-        summary:
-          "Aplikacione web, mjete dhe prototipe të ndërtuara me ndihmën e AI — gati për ditë, jo për muaj.",
-        bullets: ["MVP dhe mjete të brendshme", "Faqe prezantuese dhe aplikacione web", "Integrime dhe API"],
-        description:
-          "Vibe coding do të thotë të ndërtosh softuer së bashku me AI-në: ne përshkruajmë çfarë duhet të bëjë produkti, AI shkruan një pjesë të madhe të kodit dhe zhvillues me përvojë e rishikojnë, e përsosin dhe e publikojnë. Rezultati është softuer i vërtetë dhe i mirëmbajtshëm — i dorëzuar shumë më shpejt dhe me një pjesë të vogël të kostos së zakonshme. Ideal për të testuar një ide, për të zëvendësuar një tabelë të çrregullt ose për të nisur në kohë faqen e një fushate.",
-        seoTitle: "Vibe coding: zhvillim aplikacionesh web me AI | AppAmora",
-        seoDescription: "Agjenci vibe coding: zhvillim aplikacionesh web me AI, të rishikuara nga zhvillues me përvojë. MVP për rreth një javë për ide të fokusuara. Kërko ofertë.",
-        headline: "Vibe coding: aplikacione web të zhvilluara me AI, shpejt",
-        process: [{"title": "Përshkruaj idenë", "body": "Na trego çfarë duhet të bëjë softueri, kush do ta përdorë dhe si duket suksesi. Nuk të duhet asnjë dokument teknik."}, {"title": "Prototip për pak ditë", "body": "Me mjete zhvillimi me AI ndërtojmë shpejt një version të parë që mund ta klikosh dhe ta provosh me përdorues të vërtetë."}, {"title": "Rishikimi dhe forcimi", "body": "Zhvillues me përvojë rishikojnë çdo rresht, shtojnë teste, siguri dhe një databazë të qëndrueshme dhe e bëjnë gati për përdorim real."}, {"title": "Nisja dhe dorëzimi", "body": "E publikojmë aplikacionin, të dorëzojmë kodin dhe dokumentacionin dhe mbetemi në dispozicion për ndryshime."}],
-        faq: [{"q": "Çfarë është vibe coding?", "a": "Vibe coding është një mënyrë zhvillimi softueri ku zhvilluesit përshkruajnë çfarë duan dhe mjetet e AI-së shkruajnë një pjesë të madhe të kodit. Te AppAmora, zhvillues me përvojë pastaj e rishikojnë, e testojnë dhe e përmirësojnë atë kod, kështu që merr shpejtësinë e AI-së me cilësinë e një zhvillimi profesional."}, {"q": "A është i sigurt për përdorim real softueri i bërë me vibe coding?", "a": "Po, kur rishikohet si duhet. Çdo aplikacion që dorëzojmë kalon rishikim kodi, testime dhe kontrolle sigurie para nisjes. AI-ja e shpejton shkrimin, por nuk e zëvendëson gjykimin e inxhinierit."}, {"q": "Çfarë mund të ndërtohet me vibe coding?", "a": "MVP për ide të reja produktesh, mjete të brendshme që zëvendësojnë tabelat Excel, portale klientësh, sisteme rezervimi, panele me të dhëna, faqe promovuese dhe lidhje mes shërbimeve që përdor tashmë."}, {"q": "Sa i shpejtë është zhvillimi me AI?", "a": "Një prototip që klikohet shpesh merr ditë në vend të javëve, dhe një version i parë për përdorim real disa javë. Afati i saktë varet nga projekti dhe jepet në ofertë."}, {"q": "Kujt i përket kodi?", "a": "Ty. Kodi, repository-ja dhe dokumentacioni të përkasin ty dhe çdo zhvillues mund të vazhdojë punën mbi to."}, {"q": "A mund ta merrni përsipër një aplikacion që e kam nisur me një mjet tjetër AI?", "a": "Po. Nëse e ke nisur një aplikacion me një gjenerues AI dhe je bllokuar, e rishikojmë kodin, rregullojmë atë që nuk punon dhe e bëjmë gati për përdorues të vërtetë."}, {"q": "A mund të ndërtoni një MVP për një javë?", "a": "Për një ide të fokusuar, po: një MVP e parë që punon me funksionet kryesore zakonisht merr rreth një javë. Produktet më të mëdha planifikohen me hapa javorë, që të shohësh përparim çdo javë."}, {"q": "Çfarë bën një agjenci vibe coding?", "a": "Një agjenci vibe coding përdor mjete AI për të shkruar softuer më shpejt, dhe zhvillues me përvojë për ta planifikuar, rishikuar dhe siguruar. Merr shpejtësinë e zhvillimit me AI pa rreziqet e kodit të parishikuar."}],
-        timeline:
-          "Një MVP e fokusuar zakonisht merr rreth një javë. Një version i parë për përdorim real i një aplikacioni web ose mjeti të brendshëm merr 2 deri në 6 javë, sipas funksioneve dhe integrimeve. Në fund të çdo jave sheh një version që punon.",
-        audience:
-          "Për themeluesit që duan të provojnë një ide të re dhe për bizneset që punojnë me tabela, emaile dhe hapa manualë që i ngadalësojnë të gjithë. Rezultati: softuer që funksionon, shpejt dhe me një pjesë të vogël të kostos së një projekti tradicional zhvillimi.",
-        examples: [{"title": "Sistem rezervimesh", "body": "Një biznes i vogël e zëvendëson një tabelë të përbashkët me një aplikacion të thjeshtë web: klientët rezervojnë, stafi sheh orarin dhe të gjithë marrin konfirmime automatike."}, {"title": "Mjet i brendshëm", "body": "Një dyqan ose magazinë ndjek stokun, porositë dhe furnitorët në një panel të vetëm, në vend të pesë tabelave të ndryshme."}, {"title": "MVP për një ide startup-i", "body": "Një themelues merr brenda pak ditësh një produkt që klikohet, për ta treguar te investitorët dhe përdoruesit e parë, dhe e rrit në një aplikacion të plotë kur ideja provohet."}],
-        pricing:
-          "Projektet vibe coding kanë ofertë më vete, sipas asaj që duhet të bëjë softueri. Mund të nisësh me një prototip të vogël dhe të vendosësh për ndërtimin e plotë pasi ta kesh parë duke punuar. Çmimin e di gjithmonë para se të nisë puna.",
-        indexIntro:
-          "Me vibe coding ndërtojmë aplikacione web, mjete të brendshme dhe MVP me ndihmën e AI-së, pastaj zhvillues me përvojë i rishikojnë, i testojnë dhe i publikojnë. Merr softuer të vërtetë dhe të mirëmbajtshëm brenda ditësh ose javësh, jo muajsh.",
-        deliverables: [
-          "Një prototip që mund ta provosh, shpejt",
-          "Aplikacione web dhe mjete të brendshme gati për përdorim",
-          "Faqe prezantuese për një fushatë ose lançim",
-          "Integrime mes shërbimeve që përdor",
-          "Kod i pastër që të përket ty",
-          "Konfigurimi i hostimit, dokumentacion dhe një takim dorëzimi",
         ],
       },
       "ai-seo": {
@@ -197,6 +167,43 @@ const sq: Dictionary = {
           "Google Search Console e konfiguruar, me raporte të qarta për ecurinë",
         ],
       },
+      "custom-software": {
+        name: "Softuer me porosi",
+        summary:
+          "Aplikacione web, dyqane online dhe mjete të brendshme të ndërtuara për biznesin tënd, gati brenda javësh falë zhvillimit me ndihmën e AI-së.",
+        bullets: ["Aplikacione web dhe portale klientësh", "Dyqane online me shportë dhe pagesa", "Mjete të brendshme dhe integrime"],
+        description:
+          "Kur një faqe interneti e gatshme nuk mjafton, ndërtojmë softuerin që i duhet biznesit tënd: një sistem rezervimesh me rregullat e tua, një dyqan online me shportë dhe pagesa online, një portal për klientët ose një panel që zëvendëson pesë tabela Excel. Përdorim zhvillimin me ndihmën e AI-së (i quajtur edhe vibe coding) për ta shkruar kodin më shpejt, dhe zhvillues me përvojë planifikojnë, rishikojnë dhe testojnë çdo pjesë para se të dalë live. Merr softuer të vërtetë, të mirëmbajtshëm, që të përket ty.",
+        seoTitle: "Zhvillim softueri me porosi dhe dyqane online | AppAmora",
+        seoDescription: "Zhvillim softueri me porosi për biznese: aplikacione web, dyqane online dhe mjete të brendshme, më shpejt me AI dhe të rishikuara nga zhvillues në Tiranë.",
+        headline: "Zhvillim softueri me porosi dhe dyqane online për biznesin tënd",
+        process: [{"title": "Përshkruaj idenë", "body": "Na trego çfarë duhet të bëjë softueri, kush do ta përdorë dhe si duket suksesi. Nuk të duhet asnjë dokument teknik."}, {"title": "Prototip për pak ditë", "body": "Me mjete zhvillimi me AI ndërtojmë shpejt një version të parë që mund ta klikosh dhe ta provosh me përdorues të vërtetë."}, {"title": "Rishikimi dhe forcimi", "body": "Zhvillues me përvojë rishikojnë çdo rresht, shtojnë teste, siguri dhe një databazë të qëndrueshme dhe e bëjnë gati për përdorim real."}, {"title": "Nisja dhe dorëzimi", "body": "E publikojmë aplikacionin, të dorëzojmë kodin dhe dokumentacionin dhe mbetemi në dispozicion për ndryshime."}],
+        faq: [{"q": "Çfarë lloj softueri ndërtoni?", "a": "Aplikacione web, dyqane online me shportë dhe pagesa, sisteme rezervimi, portale klientësh, panele me të dhëna, mjete të brendshme që zëvendësojnë tabelat Excel dhe lidhje mes shërbimeve që përdor tashmë."}, {"q": "A ndërtoni dyqane online?", "a": "Po. Nëse do vetëm të tregosh produktet dhe të marrësh porosi në WhatsApp, mjafton një faqe interneti e gatshme AppAmora. Nëse të duhen shportë, pagesa online dhe menaxhim i stokut dhe i porosive, të ndërtojmë një dyqan online me porosi."}, {"q": "Sa kohë zgjat zhvillimi i një softueri me porosi?", "a": "Një prototip që klikohet shpesh merr ditë në vend të javëve, dhe një version i parë për përdorim real disa javë. Afati i saktë varet nga projekti dhe jepet në ofertë."}, {"q": "A e përdorni AI-në për të shkruar kodin?", "a": "Po. Përdorim mjete AI për kodim, që quhen edhe vibe coding, për të shkruar më shpejt pjesët e përsëritura. Zhvillues me përvojë e planifikojnë punën dhe rishikojnë, testojnë dhe sigurojnë çdo rresht para nisjes, kështu që shpejtësia nuk vjen kurrë në kurriz të cilësisë."}, {"q": "Kujt i përket kodi?", "a": "Ty. Kodi, repository-ja dhe dokumentacioni të përkasin ty dhe çdo zhvillues mund të vazhdojë punën mbi to."}, {"q": "A mund ta merrni përsipër një aplikacion që e kam nisur me një mjet tjetër AI?", "a": "Po. Nëse e ke nisur një aplikacion me një gjenerues AI dhe je bllokuar, e rishikojmë kodin, rregullojmë atë që nuk punon dhe e bëjmë gati për përdorues të vërtetë."}, {"q": "A mund të ndërtoni një MVP për një javë?", "a": "Për një ide të fokusuar, po: një MVP e parë që punon me funksionet kryesore zakonisht merr rreth një javë. Produktet më të mëdha planifikohen me hapa javorë, që të shohësh përparim çdo javë."}, {"q": "Sa kushton një softuer me porosi?", "a": "Varet nga çfarë duhet të bëjë softueri. Pas një telefonate falas merr një ofertë fikse me qëllim dhe afat të qartë. Mund të nisësh me një prototip të vogël dhe të vendosësh për ndërtimin e plotë pasi ta kesh parë duke punuar."}],
+        timeline:
+          "Një MVP e fokusuar zakonisht merr rreth një javë. Një version i parë për përdorim real i një aplikacioni web ose mjeti të brendshëm merr 2 deri në 6 javë, sipas funksioneve dhe integrimeve. Në fund të çdo jave sheh një version që punon.",
+        audience:
+          "Për bizneset që i kanë tejkaluar tabelat, emailet dhe hapat manualë, për dyqanet që duan të shesin online me pagesa të vërteta dhe për themeluesit që duan të provojnë një ide të re. Rezultati: softuer që funksionon, shpejt dhe me një pjesë të vogël të kostos së një projekti tradicional zhvillimi.",
+        examples: [{"title": "Sistem rezervimesh", "body": "Një biznes i vogël e zëvendëson një tabelë të përbashkët me një aplikacion të thjeshtë web: klientët rezervojnë, stafi sheh orarin dhe të gjithë marrin konfirmime automatike."}, {"title": "Dyqan online", "body": "Një dyqan veshjesh shet online me shportë, pagesa me kartë dhe stok që përditësohet vetë kur vjen një porosi."}, {"title": "Mjet i brendshëm", "body": "Një dyqan ose magazinë ndjek stokun, porositë dhe furnitorët në një panel të vetëm, në vend të pesë tabelave të ndryshme."}],
+        pricing:
+          "Softueri me porosi ka ofertë më vete, sipas asaj që duhet të bëjë. Mund të nisësh me një prototip të vogël dhe të vendosësh për ndërtimin e plotë pasi ta kesh parë duke punuar. Çmimin e di gjithmonë para se të nisë puna.",
+        indexIntro:
+          "Kur një faqe interneti e gatshme nuk mjafton, ndërtojmë aplikacione web, dyqane online dhe mjete të brendshme me porosi. Zhvillimi me ndihmën e AI-së na bën të shpejtë; zhvillues me përvojë sigurohen që rezultati të jetë i sigurt, i testuar dhe yti.",
+        deliverables: [
+          "Një prototip që mund ta provosh, shpejt",
+          "Aplikacione web dhe mjete të brendshme gati për përdorim",
+          "Dyqane online me shportë, pagesa dhe menaxhim porosish",
+          "Integrime mes shërbimeve që përdor",
+          "Kod i pastër që të përket ty",
+          "Konfigurimi i hostimit, dokumentacion dhe një takim dorëzimi",
+        ],
+      },
+    },
+    platform: {
+      name: "Faqe interneti të gatshme",
+      summary: "Faqe interneti të gatshme për biznese të vogla: zgjidh një shabllon, shto fotot dhe tekstet dhe ndrysho gjithçka vetë, pa kod.",
+      bullets: ["Gjashtë shabllone të gatshme", "E ndryshon vetë, pa kod", "Deri në 5 gjuhë"],
+      headline: "Faqe interneti e gatshme që e ndryshon vetë",
+      indexIntro: "Platforma AppAmora i jep biznesit tënd një faqe interneti të gatshme: zgjidh një nga gjashtë shabllonet për restorante, sallone, dyqane, palestra dhe profesionistë dhe ndrysho tekstet, fotot dhe gjuhët nga një panel i thjeshtë. Nis me 2 javë falas.",
     },
   },
   builder: {
@@ -225,11 +232,11 @@ const sq: Dictionary = {
     fitness: { name: "Fitness dhe Sport", description: "Palestra, trajnerë, klube" },
   },
   templatesPage: {
-    title: "Shabllone për çdo lloj biznesi",
+    title: "Faqe interneti të gatshme për çdo lloj biznesi",
     subtitle:
       "Çdo shabllon vjen me slideshow, faqe shumëgjuhëshe, formular abonimi dhe kontroll të plotë mbi ngjyrat dhe fontet. Zgjidh një dhe bëje tëndin.",
-    comingSoon: "Pamjet paraprake live vijnë së shpejti. Do qasje të hershme? Regjistrohu në listën e pritjes.",
-    waitlist: "Regjistrohu në listën e pritjes",
+    comingSoon: "Zgjidh shabllonin që të pëlqen dhe na dërgo një kërkesë: ne të hapim llogarinë dhe ti nis me 2 javë falas.",
+    waitlist: "Kërko faqen tënde",
   },
   steps: {
     eyebrow: "Si funksionon",
@@ -252,7 +259,7 @@ const sq: Dictionary = {
   },
   pricing: {
     eyebrow: "Çmimet",
-    title: "Provoje falas për 2 javë. Kalo më lart kur të rritesh.",
+    title: "Paketat e faqes së internetit: provoje falas për 2 javë.",
     subtitle: "Nuk të duhet kartë për të filluar. Të dhënat e pagesës i shton vetëm kur mbaron prova.",
     perMonth: "në muaj",
     mostPopular: "Më i zgjedhuri",
@@ -289,7 +296,7 @@ const sq: Dictionary = {
         price: "Me porosi",
         priceNote: "Çmimi sipas kërkesës",
         cta: "Na kontakto",
-        features: ["Agjent AI sipas porosisë", "Aplikacion web me vibe coding", "Auditim dhe plan AI SEO", "Mbështetje e dedikuar"],
+        features: ["Agjent AI sipas porosisë", "Softuer me porosi ose dyqan online", "Auditim dhe plan AI SEO", "Mbështetje e dedikuar"],
       },
     },
     faqTitle: "Pyetje",
@@ -330,7 +337,7 @@ const sq: Dictionary = {
   about: {
     eyebrow: "Rreth AppAmora",
     title: "Teknologji që bizneset e vogla mund ta përdorin vërtet.",
-    body: "Besojmë se çdo biznes meriton një prezencë moderne online dhe mjete AI — pa çmimin e një agjencie dhe pa muaj mësimi. AppAmora bashkon agjentët AI, zhvillimin e shpejtë të softuerit dhe dukshmërinë në kërkim, dhe i bën të përdorshme për këdo.",
+    body: "Besojmë se çdo biznes meriton një prezencë moderne online dhe mjete AI — pa çmimin e një agjencie dhe pa muaj mësimi. AppAmora bashkon agjentët AI, faqet e internetit të gatshme dhe dukshmërinë në kërkim, dhe i bën të përdorshme për këdo.",
     story: "[HISTORIA JOTE — kush je, ku ndodhesh dhe pse e nise AppAmora.]",
     valuesTitle: "Në çfarë besojmë",
     values: [
@@ -370,9 +377,9 @@ const sq: Dictionary = {
     },
     interests: {
       AI_AGENTS: "Agjentë AI",
-      VIBE_CODING: "Vibe Coding",
+      VIBE_CODING: "Softuer me porosi",
       AI_SEO: "AI SEO",
-      WEBSITE_BUILDER: "Ndërtuesi i faqeve (lista e pritjes)",
+      WEBSITE_BUILDER: "Platforma e faqeve web",
       OTHER: "Diçka tjetër",
     },
   },
@@ -383,7 +390,7 @@ const sq: Dictionary = {
     secondary: "Le të flasim",
   },
   footer: {
-    tagline: "Agjentë AI, vibe coding dhe AI SEO për biznese të vogla.",
+    tagline: "Agjentë AI, faqe interneti të gatshme dhe SEO me AI për biznese të vogla.",
     services: "Shërbimet",
     platform: "Platforma",
     company: "Kompania",
