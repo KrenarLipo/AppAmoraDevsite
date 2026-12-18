@@ -69,9 +69,9 @@ export const defaultSiteInfo: SiteInfo = {
     ceo: "Artan Nikolla",
     taxId: "M11705045O",
     address: {
-      en: "Rruga Ali Visha, Nd. 69, Hyrja 23, Ap. 23, Tirana, Albania",
-      it: "Rruga Ali Visha, Nd. 69, Hyrja 23, Ap. 23, Tirana, Albania",
-      sq: "Rruga Ali Visha, Nd. 69, Hyrja 23, Ap. 23, Tiranë, Shqipëri",
+      en: "Rruga Ali Visha, Nd. 69, Hyrja 23, Ap. 23, 1010 Tirana, Albania",
+      it: "Rruga Ali Visha, Nd. 69, Hyrja 23, Ap. 23, 1010 Tirana, Albania",
+      sq: "Rruga Ali Visha, Nd. 69, Hyrja 23, Ap. 23, 1010 Tiranë, Shqipëri",
     },
     country: { en: "Albania", it: "Albania", sq: "Shqipëria" },
   },

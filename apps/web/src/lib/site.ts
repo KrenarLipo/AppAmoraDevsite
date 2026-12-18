@@ -11,6 +11,7 @@ export const siteConfig = {
   /** Postal address for structured data. Keep in step with the company address at /admin/settings. */
   address: {
     streetAddress: "Rruga Ali Visha, Nd. 69, Hyrja 23, Ap. 23",
+    postalCode: "1010",
     addressLocality: "Tirana",
     addressCountry: "AL",
   },
