@@ -102,8 +102,8 @@ export const defaultMenus: Menus = {
       title: fromDictionaries((d) => d.footer.services),
       links: [
         link("f-ai-agents", "/services/ai-agents", (d) => d.services.items["ai-agents"].name),
-        link("f-vibe-coding", "/services/vibe-coding", (d) => d.services.items["vibe-coding"].name),
         link("f-ai-seo", "/services/ai-seo", (d) => d.services.items["ai-seo"].name),
+        link("f-custom-software", "/services/custom-software", (d) => d.services.items["custom-software"].name),
       ],
     },
     {

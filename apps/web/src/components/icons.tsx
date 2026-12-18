@@ -53,6 +53,13 @@ export const SearchSparkIcon = (p: IconProps) => (
   </Icon>
 );
 
+export const LayoutIcon = (p: IconProps) => (
+  <Icon {...p}>
+    <rect x="3" y="4" width="18" height="16" rx="2.5" />
+    <path d="M3 9h18M9 9v11" />
+  </Icon>
+);
+
 export const InstagramIcon = (p: IconProps) => (
   <Icon {...p}>
     <rect x="3" y="3" width="18" height="18" rx="5" />

@@ -1,14 +1,30 @@
 // Static data for services, templates and plans. Copy lives in the dictionaries;
 // this file only holds ids, ordering and visual details.
 
-export const serviceSlugs = ["ai-agents", "vibe-coding", "ai-seo"] as const;
+/** Services with their own page at /services/<slug>. */
+export const serviceSlugs = ["ai-agents", "ai-seo", "custom-software"] as const;
 export type ServiceSlug = (typeof serviceSlugs)[number];
+
+/**
+ * The three things AppAmora sells first, shown as cards on the home and services pages.
+ * The website platform has no service page: its card leads to /templates, so it doesn't
+ * compete in search with the home and templates pages. Custom software is offered too,
+ * but only on its own page and in the services list, not as a main card.
+ */
+export const pillars = ["ai-agents", "website-platform", "ai-seo"] as const;
+export type Pillar = (typeof pillars)[number];
+
+export const pillarPaths: Record<Pillar, string> = {
+  "ai-agents": "/services/ai-agents",
+  "website-platform": "/templates",
+  "ai-seo": "/services/ai-seo",
+};
 
 /** Blog posts each service page links to; a post without a version in the page's language is skipped. */
 export const serviceBlogPosts: Record<ServiceSlug, string[]> = {
   "ai-agents": ["tasks-for-an-ai-agent", "chatbot-per-restorante-dhe-sallone"],
-  "vibe-coding": ["vibe-coding-weekend-web-app"],
   "ai-seo": ["what-is-ai-seo", "seo-per-biznese-te-vogla"],
+  "custom-software": ["vibe-coding-weekend-web-app", "si-te-hapesh-nje-dyqan-online"],
 };
 
 export function isServiceSlug(value: string): value is ServiceSlug {

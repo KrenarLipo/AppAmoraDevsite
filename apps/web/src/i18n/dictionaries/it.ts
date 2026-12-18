@@ -2,16 +2,16 @@ import type { Dictionary } from "../types";
 
 const it: Dictionary = {
   meta: {
-    title: "Sviluppo di agenti AI e vibe coding per aziende | AppAmora",
+    title: "Sito web per la tua attività, gratis 2 settimane | AppAmora",
     description:
-      "AppAmora sviluppa agenti AI, web app su misura con il vibe coding e SEO pronta per l'AI per piccole imprese in Italia e in Albania. Prenota una call gratuita.",
+      "Siti web per piccole imprese: scegli un template, modificalo da solo e vai online. Gratis per 2 settimane, senza carta. In più agenti AI e AI SEO.",
   },
   // Search titles (50–60 characters, complete) and descriptions (140–160) for each page.
   seo: {
     services: {
-      title: "Servizi di sviluppo software e AI dall'Albania | AppAmora",
+      title: "Agenti AI, siti web e AI SEO per piccole imprese | AppAmora",
       description:
-        "Sviluppo di agenti AI, vibe coding e AI SEO da una software house di Tirana. Preventivi chiari, consegne rapide e supporto in italiano. Prenota una call.",
+        "Agenti AI, siti web pronti e AI SEO per piccole imprese, da un team software di Tirana. Software su misura quando serve di più. Prenota una call gratuita.",
     },
     pricing: {
       title: "Prezzi di siti web e AI per piccole imprese | AppAmora",
@@ -24,9 +24,9 @@ const it: Dictionary = {
         "Raccontaci il tuo progetto: agenti AI, web app o SEO. Ti rispondiamo con un piano e un preventivo, e la prima call è gratuita. Scrivici o chiamaci oggi.",
     },
     blog: {
-      title: "Blog su AI per aziende: agenti, vibe coding e SEO | AppAmora",
+      title: "Blog su AI per aziende: agenti, siti web e SEO | AppAmora",
       description:
-        "Articoli pratici su agenti AI, vibe coding e AI SEO per chi guida una piccola impresa: cosa automatizzare, cosa sviluppare e come iniziare. Leggi gli articoli.",
+        "Articoli pratici su agenti AI, siti web e AI SEO per chi guida una piccola impresa: cosa automatizzare, cosa sviluppare e come iniziare. Leggi gli articoli.",
     },
     about: {
       title: "Chi siamo – Software house e agenti AI a Tirana | AppAmora",
@@ -34,9 +34,9 @@ const it: Dictionary = {
         "AppAmora è una software house di Tirana che sviluppa agenti AI, web app su misura e AI SEO per piccole imprese. Scopri come lavoriamo e contattaci.",
     },
     templates: {
-      title: "Template di siti web per attività, senza codice | AppAmora",
+      title: "Siti web pronti per piccole imprese, 6 template | AppAmora",
       description:
-        "Sei template pronti per ristoranti, saloni, negozi, palestre e studi professionali. Modifichi testi, foto e lingue senza codice. Iscriviti alla lista d'attesa.",
+        "Siti web pronti per ristoranti, saloni, negozi, palestre e studi professionali. Scegli un template, prepariamo il sito e tu modifichi testi e foto da solo.",
     },
     privacy: {
       title: "Privacy policy – Come trattiamo i tuoi dati | AppAmora",
@@ -73,7 +73,7 @@ const it: Dictionary = {
     titleStart: "La tua attività online. Costruita con intelligenza,",
     titleAccent: "gestita da te.",
     subtitle:
-      "AppAmora crea agenti AI, web app su misura in tempi rapidi e SEO pronta per l'AI — più una piattaforma semplice che ogni attività può modificare senza scrivere una riga di codice.",
+      "AppAmora è la piattaforma per il sito della tua piccola impresa: scegli un template, aggiungi foto e testi e vai online, senza codice. Ti serve di più? Sviluppiamo anche agenti AI, software su misura e AI SEO.",
     primaryCta: "Provalo gratis per 2 settimane",
     secondaryCta: "Scopri i servizi",
     perks: ["2 settimane gratis", "English · Italiano · Shqip", "Online in pochi minuti"],
@@ -90,7 +90,7 @@ const it: Dictionary = {
   },
   services: {
     eyebrow: "Cosa facciamo",
-    title: "Tre modi per mettere l'AI al lavoro per la tua attività.",
+    title: "Tre modi per far crescere la tua attività.",
     bookCall: "Prenota una call gratuita",
     learnMore: "Scopri di più",
     whatYouGet: "Cosa ottieni",
@@ -138,36 +138,6 @@ const it: Dictionary = {
           "Documentazione e una breve formazione per il tuo team",
         ],
       },
-      "vibe-coding": {
-        name: "Vibe Coding",
-        summary:
-          "Web app, strumenti e prototipi sviluppati con l'aiuto dell'AI — consegnati in giorni, non in mesi.",
-        bullets: ["MVP e strumenti interni", "Landing page e web app", "Integrazioni e API"],
-        description:
-          "Vibe coding significa costruire software insieme all'AI: descriviamo cosa deve fare il prodotto, l'AI scrive gran parte del codice e sviluppatori esperti lo revisionano, lo rifiniscono e lo pubblicano. Il risultato è software vero e manutenibile — consegnato molto più in fretta e a una frazione del costo abituale. Ideale per testare un'idea, sostituire un foglio di calcolo disordinato o lanciare in tempo la pagina di una campagna.",
-        seoTitle: "Servizi di vibe coding: web app su misura | AppAmora",
-        seoDescription: "Servizi di vibe coding per piccole imprese: web app, MVP e strumenti interni sviluppati con l'AI e revisionati da sviluppatori esperti. Chiedi un preventivo.",
-        headline: "Vibe coding: software sviluppato con l'AI, consegnato in fretta",
-        process: [{"title": "Descrivi l'idea", "body": "Raccontaci cosa deve fare il software, chi lo userà e quale risultato ti aspetti. Non serve un documento tecnico."}, {"title": "Prototipo in pochi giorni", "body": "Con strumenti di sviluppo AI costruiamo in fretta una prima versione cliccabile, da provare con utenti reali."}, {"title": "Revisione e consolidamento", "body": "Sviluppatori esperti rivedono ogni riga, aggiungono test, sicurezza e un database solido e preparano tutto per la produzione."}, {"title": "Lancio e consegna", "body": "Pubblichiamo l'app, ti consegniamo codice e documentazione e restiamo disponibili per le modifiche."}],
-        faq: [{"q": "Cos'è il vibe coding?", "a": "Il vibe coding è un modo di sviluppare software in cui gli sviluppatori descrivono cosa vogliono e gli strumenti AI scrivono gran parte del codice. In AppAmora sviluppatori esperti poi rivedono, testano e rifiniscono quel codice: hai la velocità dell'AI con la qualità di uno sviluppo professionale."}, {"q": "Il software fatto con il vibe coding è sicuro in produzione?", "a": "Sì, se viene revisionato come si deve. Ogni app che consegniamo passa da revisione del codice, test e controlli di sicurezza prima del lancio. L'AI accelera la scrittura, ma non sostituisce il giudizio di chi progetta."}, {"q": "Cosa si può sviluppare con il vibe coding?", "a": "MVP per nuove idee di prodotto, strumenti interni che sostituiscono i fogli di calcolo, portali clienti, sistemi di prenotazione, dashboard, landing page e integrazioni tra i servizi che già usi."}, {"q": "Quanto è veloce lo sviluppo con l'AI?", "a": "Un prototipo cliccabile richiede spesso giorni invece di settimane, e una prima versione in produzione qualche settimana. I tempi esatti dipendono dal progetto e sono indicati nel preventivo."}, {"q": "Di chi è il codice?", "a": "Tuo. Codice, repository e documentazione ti appartengono e qualsiasi sviluppatore può continuare a lavorarci."}, {"q": "Potete riprendere un'app iniziata con un altro strumento AI?", "a": "Sì. Se hai iniziato un'app con un generatore AI e ti sei bloccato, rivediamo il codice, sistemiamo ciò che non funziona e la prepariamo per utenti reali."}, {"q": "Potete sviluppare un MVP in una settimana?", "a": "Per un'idea mirata, sì: un primo MVP funzionante con le funzioni principali richiede di solito circa una settimana. I prodotti più grandi si pianificano a passi settimanali, così vedi progressi ogni settimana."}, {"q": "Cosa fa un'agenzia di vibe coding?", "a": "Un'agenzia di vibe coding usa strumenti AI per scrivere software più in fretta e sviluppatori esperti per progettarlo, rivederlo e metterlo in sicurezza. Hai la velocità dello sviluppo con l'AI senza i rischi di codice non revisionato."}],
-        timeline:
-          "Un MVP mirato richiede di solito circa una settimana. Una prima versione in produzione di una web app o di uno strumento interno richiede da 2 a 6 settimane, in base a funzioni e integrazioni. Alla fine di ogni settimana vedi una versione funzionante.",
-        audience:
-          "Per chi vuole mettere alla prova una nuova idea e per le aziende che lavorano tra fogli di calcolo, email e passaggi manuali che rallentano tutti. Il risultato: software funzionante in tempi brevi, a una frazione del costo di un progetto di sviluppo tradizionale.",
-        examples: [{"title": "Sistema di prenotazione", "body": "Una piccola attività sostituisce un foglio condiviso con una semplice web app: i clienti prenotano, lo staff vede l'agenda e tutti ricevono conferme automatiche."}, {"title": "Strumento interno", "body": "Un negozio o un magazzino gestisce scorte, ordini e fornitori in un'unica dashboard invece che in cinque fogli di calcolo diversi."}, {"title": "MVP per una startup", "body": "Chi ha un'idea ottiene in pochi giorni un prodotto cliccabile da mostrare a investitori e primi utenti, e lo trasforma in un'app completa quando l'idea funziona."}],
-        pricing:
-          "I progetti di vibe coding hanno un preventivo su misura, in base a cosa deve fare il software. Puoi partire da un piccolo prototipo e decidere sullo sviluppo completo dopo averlo visto funzionare. Conosci sempre il prezzo prima di iniziare.",
-        indexIntro:
-          "Con il vibe coding sviluppiamo web app, strumenti interni e MVP con l'aiuto dell'AI; poi sviluppatori esperti li rivedono, li testano e li mettono online. Ottieni software vero e mantenibile in giorni o settimane, non in mesi.",
-        deliverables: [
-          "Un prototipo cliccabile, in tempi rapidi",
-          "Web app e strumenti interni pronti per la produzione",
-          "Landing page per una campagna o un lancio",
-          "Integrazioni tra i servizi che usi",
-          "Codice pulito che resta tuo",
-          "Configurazione dell'hosting, documentazione e una call di consegna",
-        ],
-      },
       "ai-seo": {
         name: "AI SEO",
         summary: "Fatti trovare su Google e nelle risposte delle AI come ChatGPT, Gemini e Perplexity.",
@@ -197,6 +167,43 @@ const it: Dictionary = {
           "Google Search Console configurata, con report chiari sui progressi",
         ],
       },
+      "custom-software": {
+        name: "Software su misura",
+        summary:
+          "Web app, negozi online e strumenti interni creati per la tua attività, consegnati in poche settimane grazie allo sviluppo con l'AI.",
+        bullets: ["Web app e portali clienti", "Negozi online con carrello e pagamenti", "Strumenti interni e integrazioni"],
+        description:
+          "Quando un sito pronto non basta, sviluppiamo il software di cui la tua attività ha bisogno: un sistema di prenotazione con le tue regole, un negozio online con carrello e pagamenti online, un portale clienti o una dashboard che sostituisce cinque fogli di calcolo. Usiamo lo sviluppo assistito dall'AI (chiamato anche vibe coding) per scrivere il codice più in fretta, e sviluppatori esperti progettano, rivedono e testano ogni parte prima che vada online. Ottieni software vero e manutenibile, che resta tuo.",
+        seoTitle: "Sviluppo software su misura e negozi online | AppAmora",
+        seoDescription: "Web app, negozi online e strumenti interni su misura per piccole imprese, sviluppati più in fretta con l'AI e revisionati da sviluppatori esperti. Preventivo.",
+        headline: "Software su misura e negozi online per la tua attività",
+        process: [{"title": "Descrivi l'idea", "body": "Raccontaci cosa deve fare il software, chi lo userà e quale risultato ti aspetti. Non serve un documento tecnico."}, {"title": "Prototipo in pochi giorni", "body": "Con strumenti di sviluppo AI costruiamo in fretta una prima versione cliccabile, da provare con utenti reali."}, {"title": "Revisione e consolidamento", "body": "Sviluppatori esperti rivedono ogni riga, aggiungono test, sicurezza e un database solido e preparano tutto per la produzione."}, {"title": "Lancio e consegna", "body": "Pubblichiamo l'app, ti consegniamo codice e documentazione e restiamo disponibili per le modifiche."}],
+        faq: [{"q": "Che tipo di software sviluppate?", "a": "Web app, negozi online con carrello e pagamenti, sistemi di prenotazione, portali clienti, dashboard, strumenti interni che sostituiscono i fogli di calcolo e integrazioni tra i servizi che già usi."}, {"q": "Sviluppate negozi online?", "a": "Sì. Se vuoi solo mostrare i prodotti e ricevere ordini su WhatsApp, basta un sito pronto AppAmora. Se ti servono carrello, pagamenti online e gestione di scorte e ordini, sviluppiamo per te un negozio online su misura."}, {"q": "Quanto tempo serve per un software su misura?", "a": "Un prototipo cliccabile richiede spesso giorni invece di settimane, e una prima versione in produzione qualche settimana. I tempi esatti dipendono dal progetto e sono indicati nel preventivo."}, {"q": "Usate l'AI per scrivere il codice?", "a": "Sì. Usiamo strumenti AI per il codice, a volte chiamati vibe coding, per scrivere più in fretta le parti ripetitive. Sviluppatori esperti progettano il lavoro e rivedono, testano e mettono in sicurezza ogni riga prima del lancio, così la velocità non va mai a scapito della qualità."}, {"q": "Di chi è il codice?", "a": "Tuo. Codice, repository e documentazione ti appartengono e qualsiasi sviluppatore può continuare a lavorarci."}, {"q": "Potete riprendere un'app iniziata con un altro strumento AI?", "a": "Sì. Se hai iniziato un'app con un generatore AI e ti sei bloccato, rivediamo il codice, sistemiamo ciò che non funziona e la prepariamo per utenti reali."}, {"q": "Potete sviluppare un MVP in una settimana?", "a": "Per un'idea mirata, sì: un primo MVP funzionante con le funzioni principali richiede di solito circa una settimana. I prodotti più grandi si pianificano a passi settimanali, così vedi progressi ogni settimana."}, {"q": "Quanto costa un software su misura?", "a": "Dipende da cosa deve fare il software. Dopo una call gratuita ricevi un preventivo fisso con obiettivi e tempi chiari. Puoi partire da un piccolo prototipo e decidere sullo sviluppo completo dopo averlo visto funzionare."}],
+        timeline:
+          "Un MVP mirato richiede di solito circa una settimana. Una prima versione in produzione di una web app o di uno strumento interno richiede da 2 a 6 settimane, in base a funzioni e integrazioni. Alla fine di ogni settimana vedi una versione funzionante.",
+        audience:
+          "Per le aziende che lavorano ancora tra fogli di calcolo, email e passaggi manuali, per i negozi che vogliono vendere online con pagamenti veri e per chi vuole mettere alla prova una nuova idea. Il risultato: software funzionante in tempi brevi, a una frazione del costo di un progetto di sviluppo tradizionale.",
+        examples: [{"title": "Sistema di prenotazione", "body": "Una piccola attività sostituisce un foglio condiviso con una semplice web app: i clienti prenotano, lo staff vede l'agenda e tutti ricevono conferme automatiche."}, {"title": "Negozio online", "body": "Un negozio di abbigliamento vende online con carrello, pagamenti con carta e scorte che si aggiornano da sole a ogni ordine."}, {"title": "Strumento interno", "body": "Un negozio o un magazzino gestisce scorte, ordini e fornitori in un'unica dashboard invece che in cinque fogli di calcolo diversi."}],
+        pricing:
+          "Il software su misura ha un preventivo dedicato, in base a cosa deve fare. Puoi partire da un piccolo prototipo e decidere sullo sviluppo completo dopo averlo visto funzionare. Conosci sempre il prezzo prima di iniziare.",
+        indexIntro:
+          "Quando un sito pronto non basta, sviluppiamo web app, negozi online e strumenti interni su misura. Lo sviluppo con l'AI ci rende veloci; sviluppatori esperti si assicurano che il risultato sia sicuro, testato e tuo.",
+        deliverables: [
+          "Un prototipo cliccabile, in tempi rapidi",
+          "Web app e strumenti interni pronti per la produzione",
+          "Negozi online con carrello, pagamenti e gestione degli ordini",
+          "Integrazioni tra i servizi che usi",
+          "Codice pulito che resta tuo",
+          "Configurazione dell'hosting, documentazione e una call di consegna",
+        ],
+      },
+    },
+    platform: {
+      name: "Siti web pronti",
+      summary: "Siti web pronti per piccole imprese: scegli un template, aggiungi foto e testi e modifichi tutto da solo, senza codice.",
+      bullets: ["Sei template pronti", "Lo modifichi da solo, senza codice", "Fino a 5 lingue"],
+      headline: "Un sito web pronto che modifichi da solo",
+      indexIntro: "La piattaforma AppAmora dà alla tua attività un sito web pronto: scegli uno dei sei template per ristoranti, saloni, negozi, palestre e studi professionali e cambi testi, foto e lingue da un pannello semplice. Inizia con 2 settimane gratis.",
     },
   },
   builder: {
@@ -225,11 +232,11 @@ const it: Dictionary = {
     fitness: { name: "Fitness e Sport", description: "Palestre, personal trainer, società sportive" },
   },
   templatesPage: {
-    title: "Template per ogni tipo di attività",
+    title: "Siti web pronti per ogni tipo di attività",
     subtitle:
       "Ogni template include slideshow, pagine multilingue, modulo di iscrizione e pieno controllo su colori e font. Scegline uno e rendilo tuo.",
-    comingSoon: "Le anteprime live arriveranno presto. Vuoi l'accesso anticipato? Iscriviti alla lista d'attesa.",
-    waitlist: "Iscriviti alla lista d'attesa",
+    comingSoon: "Scegli il template che ti piace e inviaci una richiesta: creiamo il tuo account e parti con 2 settimane gratis.",
+    waitlist: "Richiedi il tuo sito",
   },
   steps: {
     eyebrow: "Come funziona",
@@ -252,7 +259,7 @@ const it: Dictionary = {
   },
   pricing: {
     eyebrow: "Prezzi",
-    title: "Provalo gratis per 2 settimane. Passa al livello successivo quando cresci.",
+    title: "Piani per il tuo sito web: provalo gratis per 2 settimane.",
     subtitle: "Nessuna carta per iniziare. Inserisci i dati di pagamento solo alla fine della prova.",
     perMonth: "al mese",
     mostPopular: "Il più scelto",
@@ -289,7 +296,7 @@ const it: Dictionary = {
         price: "Su misura",
         priceNote: "Prezzo su richiesta",
         cta: "Contattaci",
-        features: ["Agente AI su misura", "Web app in vibe coding", "Audit e piano AI SEO", "Supporto dedicato"],
+        features: ["Agente AI su misura", "Software su misura o negozio online", "Audit e piano AI SEO", "Supporto dedicato"],
       },
     },
     faqTitle: "Domande",
@@ -330,7 +337,7 @@ const it: Dictionary = {
   about: {
     eyebrow: "Chi è AppAmora",
     title: "Tecnologia che le piccole imprese possono davvero usare.",
-    body: "Crediamo che ogni attività meriti una presenza online moderna e strumenti AI — senza i costi di un'agenzia né mesi per imparare. AppAmora unisce agenti AI, sviluppo software rapido e visibilità nei motori di ricerca, e li rende accessibili a tutti.",
+    body: "Crediamo che ogni attività meriti una presenza online moderna e strumenti AI — senza i costi di un'agenzia né mesi per imparare. AppAmora unisce agenti AI, siti web pronti e visibilità nei motori di ricerca, e li rende accessibili a tutti.",
     story: "[LA TUA STORIA — chi sei, dove ti trovi e perché hai fondato AppAmora.]",
     valuesTitle: "In cosa crediamo",
     values: [
@@ -370,9 +377,9 @@ const it: Dictionary = {
     },
     interests: {
       AI_AGENTS: "Agenti AI",
-      VIBE_CODING: "Vibe Coding",
+      VIBE_CODING: "Software su misura",
       AI_SEO: "AI SEO",
-      WEBSITE_BUILDER: "Builder di siti (lista d'attesa)",
+      WEBSITE_BUILDER: "Piattaforma siti web",
       OTHER: "Altro",
     },
   },
@@ -383,7 +390,7 @@ const it: Dictionary = {
     secondary: "Parliamone",
   },
   footer: {
-    tagline: "Agenti AI, vibe coding e AI SEO per piccole imprese.",
+    tagline: "Agenti AI, siti web pronti e AI SEO per piccole imprese.",
     services: "Servizi",
     platform: "Piattaforma",
     company: "Azienda",
