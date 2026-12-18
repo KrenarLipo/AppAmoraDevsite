@@ -238,9 +238,9 @@ const sq: LandingCopy = {
     "shop": {
       "slug": "dyqan-online",
       "seoTitle": "Dyqan online: faqe interneti për dyqanin tënd | AppAmora",
-      "seoDescription": "Hap dyqanin tënd online: trego produktet dhe çmimet dhe merr porosi në WhatsApp ose me formularin e kontaktit. Pa kod. Provoje falas për 2 javë sot.",
+      "seoDescription": "Krijo dyqan online për biznesin tënd: trego produktet dhe çmimet dhe merr porosi në WhatsApp ose me formularin e kontaktit. Pa kod. Provoje falas për 2 javë.",
       "h1": "Dyqan online: faqe interneti për dyqanin tënd",
-      "intro": "Sille dyqanin online pa koston e një sistemi të plotë e-commerce. Shablloni Dyqan Lokal tregon produktet dhe çmimet, dhe klientët porosisin ose pyesin në WhatsApp ose me formularin e kontaktit.",
+      "intro": "Krijo dyqan online pa koston e një sistemi të plotë e-commerce. Shablloni Dyqan Lokal tregon produktet dhe çmimet, dhe klientët porosisin ose pyesin në WhatsApp ose me formularin e kontaktit.",
       "features": [
         {
           "title": "Faqe produktesh",
@@ -286,7 +286,7 @@ const sq: LandingCopy = {
         },
         {
           "q": "A mund të paguajnë klientët online?",
-          "a": "Jo ende. Faqja tregon produktet dhe klientët porosisin në WhatsApp ose me formularin e kontaktit; pagesën dhe dërgesën i rregullon ti me ta. Një dyqan online i plotë me shportë dhe pagesë me kartë mund ta ndërtojmë si projekt me porosi."
+          "a": "Jo ende. Faqja tregon produktet dhe klientët porosisin në WhatsApp ose me formularin e kontaktit; pagesën dhe dërgesën i rregullon ti me ta. Një dyqan online i plotë me shportë dhe pagesë me kartë mund ta ndërtojmë si software me porosi."
         }
       ]
     },

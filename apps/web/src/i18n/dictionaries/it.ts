@@ -52,7 +52,7 @@ const it: Dictionary = {
   // Questions on the home page (also FAQPage structured data). {starterPrice} and {proPrice} come from the settings.
   homeFaq: {
     title: "Domande sul tuo sito web",
-    items: [{"q": "Quanto costa un sito web?", "a": "Starter costa {starterPrice} al mese e Pro {proPrice} al mese. Entrambi iniziano con 2 settimane di prova gratuita e i dati di pagamento si aggiungono solo alla fine della prova."}, {"q": "Quanto tempo serve per creare il sito?", "a": "Scegli un template, aggiungi nome, logo, foto e contatti e il sito è pronto da pubblicare. La maggior parte dei titolari ha una prima versione lo stesso giorno."}, {"q": "Posso modificare il sito da solo?", "a": "Sì. Testi, foto, pagine, colori e lingue si cambiano da una dashboard semplice, senza codice. Ogni modifica si vede subito sul sito."}, {"q": "Dominio e hosting sono inclusi?", "a": "L'hosting è incluso. Il sito parte su un indirizzo gratuito come tuonome.appamora.com. Se hai già un dominio, ti consegniamo il sito finito per quel dominio."}, {"q": "Il sito è ottimizzato per la SEO?", "a": "Ogni pagina ha il suo titolo e il testo della home diventa la descrizione mostrata da Google. I siti sono veloci, funzionano bene sui telefoni e possono essere in più lingue. Per più visibilità, il nostro servizio di AI SEO si occupa di parole chiave e contenuti."}],
+    items: [{"q": "Quanto costa un sito web?", "a": "Starter costa {starterPrice} al mese e Pro {proPrice} al mese. Entrambi iniziano con 2 settimane di prova gratuita e i dati di pagamento si aggiungono solo alla fine della prova."}, {"q": "Quanto tempo serve per creare il sito?", "a": "Scegli un template, aggiungi nome, logo, foto e contatti e il sito è pronto da pubblicare. La maggior parte dei titolari ha una prima versione lo stesso giorno."}, {"q": "Posso modificare il sito da solo?", "a": "Sì. Testi, foto, pagine, colori e lingue si cambiano da una dashboard semplice, senza codice. Ogni modifica si vede subito sul sito."}, {"q": "Dominio e hosting sono inclusi?", "a": "L'hosting è incluso. Il sito parte su un indirizzo gratuito come tuonome.appamora.com. Se hai già un dominio, ti consegniamo il sito finito per quel dominio."}, {"q": "Posso creare un sito web gratis?", "a": "Sì, per 2 settimane. Crea il tuo sito gratis con uno dei template pronti e provalo senza carta. Alla fine della prova continui con Starter a {starterPrice} al mese o con Pro a {proPrice} al mese."}, {"q": "Dove siete?", "a": "AppAmora è un'azienda di siti web e software con sede a Tirana, in Albania. Lavoriamo con attività in tutta l'Albania, in Italia e in Europa, in italiano, inglese e albanese."}, {"q": "Il sito è ottimizzato per la SEO?", "a": "Ogni pagina ha il suo titolo e il testo della home diventa la descrizione mostrata da Google. I siti sono veloci, funzionano bene sui telefoni e possono essere in più lingue. Per più visibilità, il nostro servizio di AI SEO si occupa di parole chiave e contenuti."}],
   },
   nav: {
     services: "Servizi",
@@ -301,6 +301,10 @@ const it: Dictionary = {
     },
     faqTitle: "Domande",
     faq: [
+      {
+        q: "Quanto costa un sito web con AppAmora?",
+        a: "Un sito web con AppAmora costa {starterPrice} al mese con Starter o {proPrice} al mese con Pro, hosting incluso. Entrambi i piani partono con {trialDays} giorni di prova gratuita.",
+      },
       {
         q: "Serve una carta per iniziare la prova?",
         a: "No. Puoi usare AppAmora per {trialDays} giorni senza dati di pagamento. Ti chiediamo una carta solo alla fine della prova, se decidi di continuare.",
