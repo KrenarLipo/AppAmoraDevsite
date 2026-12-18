@@ -4,14 +4,14 @@ const sq: Dictionary = {
   meta: {
     title: "Faqe interneti për biznesin tënd, falas 2 javë | AppAmora",
     description:
-      "Ndërtim faqe interneti për biznese të vogla: zgjidh një shabllon, ndryshoje vetë dhe dil online. Falas për 2 javë, pa kartë. Plus agjentë AI dhe SEO.",
+      "Ndërtim faqe interneti në Tiranë për biznese të vogla: zgjidh një shabllon, ndryshoje vetë dhe dil online. Provoje falas për 2 javë, pa kartë. Plus agjentë AI.",
   },
   // Search titles (50–60 characters, complete) and descriptions (140–160) for each page.
   seo: {
     services: {
       title: "Agjentë AI, faqe interneti dhe SEO me AI | AppAmora",
       description:
-        "Agjentë AI, faqe interneti të gatshme dhe SEO me AI për biznese të vogla, nga një ekip softueri në Tiranë. Softuer me porosi kur të duhet më shumë. Na shkruaj.",
+        "Ndërtim faqe interneti në Tiranë, agjentë AI dhe SEO me AI për biznese të vogla, nga një ekip softueri. Software me porosi kur të duhet më shumë. Na shkruaj.",
     },
     pricing: {
       title: "Çmimet e faqeve web dhe AI për biznese të vogla | AppAmora",
@@ -52,7 +52,7 @@ const sq: Dictionary = {
   // Questions on the home page (also FAQPage structured data). {starterPrice} and {proPrice} come from the settings.
   homeFaq: {
     title: "Pyetje për faqen tënde të internetit",
-    items: [{"q": "Sa kushton një faqe interneti?", "a": "Paketa Starter kushton {starterPrice} në muaj dhe Pro {proPrice} në muaj. Të dyja nisin me 2 javë provë falas, dhe të dhënat e pagesës i shton vetëm kur mbaron prova."}, {"q": "Sa kohë duhet për ndërtimin e faqes?", "a": "Zgjedh një shabllon, shton emrin, logon, fotot dhe kontaktet, dhe faqja është gati për t'u publikuar. Shumica e pronarëve e kanë versionin e parë po atë ditë."}, {"q": "A mund ta ndryshoj faqen vetë?", "a": "Po. Tekstet, fotot, faqet, ngjyrat dhe gjuhët i ndryshon nga një panel i thjeshtë, pa kod. Çdo ndryshim duket menjëherë në faqe."}, {"q": "A përfshihen domeni dhe hostimi?", "a": "Hostimi përfshihet. Faqja nis në një adresë falas si emrijot.appamora.com. Nëse ke domenin tënd, ta dorëzojmë faqen e përfunduar për të."}, {"q": "A është faqja e mirë për SEO?", "a": "Çdo faqe ka titullin e vet, dhe teksti i faqes kryesore bëhet përshkrimi që tregon Google. Faqet janë të shpejta, punojnë mirë në telefon dhe mund të jenë në disa gjuhë. Për më shumë dukshmëri, shërbimi ynë AI SEO merret me fjalët kyçe dhe përmbajtjen."}],
+    items: [{"q": "Sa kushton një faqe interneti?", "a": "Paketa Starter kushton {starterPrice} në muaj dhe Pro {proPrice} në muaj. Të dyja nisin me 2 javë provë falas, dhe të dhënat e pagesës i shton vetëm kur mbaron prova."}, {"q": "Sa kohë duhet për ndërtimin e faqes?", "a": "Zgjedh një shabllon, shton emrin, logon, fotot dhe kontaktet, dhe faqja është gati për t'u publikuar. Shumica e pronarëve e kanë versionin e parë po atë ditë."}, {"q": "A mund ta ndryshoj faqen vetë?", "a": "Po. Tekstet, fotot, faqet, ngjyrat dhe gjuhët i ndryshon nga një panel i thjeshtë, pa kod. Çdo ndryshim duket menjëherë në faqe."}, {"q": "A përfshihen domeni dhe hostimi?", "a": "Hostimi përfshihet. Faqja nis në një adresë falas si emrijot.appamora.com. Nëse ke domenin tënd, ta dorëzojmë faqen e përfunduar për të."}, {"q": "A mund të krijoj një faqe interneti falas?", "a": "Po, për 2 javë. Krijo faqen tënde të internetit falas me një nga shabllonet e gatshme dhe provoje pa kartë. Kur mbaron prova, vazhdon me Starter për {starterPrice} në muaj ose me Pro për {proPrice} në muaj."}, {"q": "Ku ndodheni?", "a": "AppAmora është një kompani për ndërtim faqesh interneti dhe software-i në Tiranë. Punojmë me biznese në gjithë Shqipërinë, në Itali dhe në Evropë, në shqip, italisht dhe anglisht."}, {"q": "A është faqja e mirë për SEO?", "a": "Çdo faqe ka titullin e vet, dhe teksti i faqes kryesore bëhet përshkrimi që tregon Google. Faqet janë të shpejta, punojnë mirë në telefon dhe mund të jenë në disa gjuhë. Për më shumë dukshmëri, shërbimi ynë AI SEO merret me fjalët kyçe dhe përmbajtjen."}],
   },
   nav: {
     services: "Shërbimet",
@@ -73,7 +73,7 @@ const sq: Dictionary = {
     titleStart: "Faqe interneti për biznesin tënd.",
     titleAccent: "E ndërtuar me zgjuarsi, e menaxhuar nga ti.",
     subtitle:
-      "Ndërtim faqe interneti pa kod për biznese të vogla: zgjidh një shabllon, shto fotot dhe tekstet dhe dil online për pak minuta. Të duhet më shumë? Ndërtojmë edhe agjentë AI, aplikacione web dhe AI SEO.",
+      "Ndërtim faqe interneti pa kod për biznese të vogla: zgjidh një faqe interneti të gatshme, shto fotot dhe tekstet dhe dil online për pak minuta. Të duhet më shumë? Ndërtojmë edhe agjentë AI, software me porosi dhe AI SEO.",
     primaryCta: "Provoje falas për 2 javë",
     secondaryCta: "Shiko shërbimet",
     perks: ["2 javë falas", "English · Italiano · Shqip", "Online për pak minuta"],
@@ -174,9 +174,9 @@ const sq: Dictionary = {
         bullets: ["Aplikacione web dhe portale klientësh", "Dyqane online me shportë dhe pagesa", "Mjete të brendshme dhe integrime"],
         description:
           "Kur një faqe interneti e gatshme nuk mjafton, ndërtojmë softuerin që i duhet biznesit tënd: një sistem rezervimesh me rregullat e tua, një dyqan online me shportë dhe pagesa online, një portal për klientët ose një panel që zëvendëson pesë tabela Excel. Përdorim zhvillimin me ndihmën e AI-së (i quajtur edhe vibe coding) për ta shkruar kodin më shpejt, dhe zhvillues me përvojë planifikojnë, rishikojnë dhe testojnë çdo pjesë para se të dalë live. Merr softuer të vërtetë, të mirëmbajtshëm, që të përket ty.",
-        seoTitle: "Zhvillim softueri me porosi dhe dyqane online | AppAmora",
-        seoDescription: "Zhvillim softueri me porosi për biznese: aplikacione web, dyqane online dhe mjete të brendshme, më shpejt me AI dhe të rishikuara nga zhvillues në Tiranë.",
-        headline: "Zhvillim softueri me porosi dhe dyqane online për biznesin tënd",
+        seoTitle: "Zhvillim software-i me porosi dhe dyqane online | AppAmora",
+        seoDescription: "Zhvillim software-i me porosi për biznese: aplikacione web, dyqane online dhe mjete të brendshme, më shpejt me AI dhe të rishikuara nga zhvillues në Tiranë.",
+        headline: "Zhvillim software-i me porosi dhe dyqane online për biznesin tënd",
         process: [{"title": "Përshkruaj idenë", "body": "Na trego çfarë duhet të bëjë softueri, kush do ta përdorë dhe si duket suksesi. Nuk të duhet asnjë dokument teknik."}, {"title": "Prototip për pak ditë", "body": "Me mjete zhvillimi me AI ndërtojmë shpejt një version të parë që mund ta klikosh dhe ta provosh me përdorues të vërtetë."}, {"title": "Rishikimi dhe forcimi", "body": "Zhvillues me përvojë rishikojnë çdo rresht, shtojnë teste, siguri dhe një databazë të qëndrueshme dhe e bëjnë gati për përdorim real."}, {"title": "Nisja dhe dorëzimi", "body": "E publikojmë aplikacionin, të dorëzojmë kodin dhe dokumentacionin dhe mbetemi në dispozicion për ndryshime."}],
         faq: [{"q": "Çfarë lloj softueri ndërtoni?", "a": "Aplikacione web, dyqane online me shportë dhe pagesa, sisteme rezervimi, portale klientësh, panele me të dhëna, mjete të brendshme që zëvendësojnë tabelat Excel dhe lidhje mes shërbimeve që përdor tashmë."}, {"q": "A ndërtoni dyqane online?", "a": "Po. Nëse do vetëm të tregosh produktet dhe të marrësh porosi në WhatsApp, mjafton një faqe interneti e gatshme AppAmora. Nëse të duhen shportë, pagesa online dhe menaxhim i stokut dhe i porosive, të ndërtojmë një dyqan online me porosi."}, {"q": "Sa kohë zgjat zhvillimi i një softueri me porosi?", "a": "Një prototip që klikohet shpesh merr ditë në vend të javëve, dhe një version i parë për përdorim real disa javë. Afati i saktë varet nga projekti dhe jepet në ofertë."}, {"q": "A e përdorni AI-në për të shkruar kodin?", "a": "Po. Përdorim mjete AI për kodim, që quhen edhe vibe coding, për të shkruar më shpejt pjesët e përsëritura. Zhvillues me përvojë e planifikojnë punën dhe rishikojnë, testojnë dhe sigurojnë çdo rresht para nisjes, kështu që shpejtësia nuk vjen kurrë në kurriz të cilësisë."}, {"q": "Kujt i përket kodi?", "a": "Ty. Kodi, repository-ja dhe dokumentacioni të përkasin ty dhe çdo zhvillues mund të vazhdojë punën mbi to."}, {"q": "A mund ta merrni përsipër një aplikacion që e kam nisur me një mjet tjetër AI?", "a": "Po. Nëse e ke nisur një aplikacion me një gjenerues AI dhe je bllokuar, e rishikojmë kodin, rregullojmë atë që nuk punon dhe e bëjmë gati për përdorues të vërtetë."}, {"q": "A mund të ndërtoni një MVP për një javë?", "a": "Për një ide të fokusuar, po: një MVP e parë që punon me funksionet kryesore zakonisht merr rreth një javë. Produktet më të mëdha planifikohen me hapa javorë, që të shohësh përparim çdo javë."}, {"q": "Sa kushton një softuer me porosi?", "a": "Varet nga çfarë duhet të bëjë softueri. Pas një telefonate falas merr një ofertë fikse me qëllim dhe afat të qartë. Mund të nisësh me një prototip të vogël dhe të vendosësh për ndërtimin e plotë pasi ta kesh parë duke punuar."}],
         timeline:
@@ -203,7 +203,7 @@ const sq: Dictionary = {
       summary: "Faqe interneti të gatshme për biznese të vogla: zgjidh një shabllon, shto fotot dhe tekstet dhe ndrysho gjithçka vetë, pa kod.",
       bullets: ["Gjashtë shabllone të gatshme", "E ndryshon vetë, pa kod", "Deri në 5 gjuhë"],
       headline: "Faqe interneti e gatshme që e ndryshon vetë",
-      indexIntro: "Platforma AppAmora i jep biznesit tënd një faqe interneti të gatshme: zgjidh një nga gjashtë shabllonet për restorante, sallone, dyqane, palestra dhe profesionistë dhe ndrysho tekstet, fotot dhe gjuhët nga një panel i thjeshtë. Nis me 2 javë falas.",
+      indexIntro: "Ndërtim faqe interneti në Tiranë dhe në gjithë Shqipërinë, pa kod: platforma AppAmora i jep biznesit tënd një faqe interneti të gatshme. Zgjidh një nga gjashtë shabllonet për restorante, sallone, dyqane, palestra dhe profesionistë dhe ndrysho tekstet, fotot dhe gjuhët nga një panel i thjeshtë. Nis me 2 javë falas.",
     },
   },
   builder: {
@@ -301,6 +301,10 @@ const sq: Dictionary = {
     },
     faqTitle: "Pyetje",
     faq: [
+      {
+        q: "Sa kushton një faqe interneti te AppAmora?",
+        a: "Çmimi i një faqeje interneti me AppAmora është {starterPrice} në muaj me Starter ose {proPrice} në muaj me Pro, me hostimin të përfshirë. Të dyja paketat nisin me {trialDays} ditë provë falas.",
+      },
       {
         q: "A më duhet kartë për të nisur provën?",
         a: "Jo. Mund ta përdorësh AppAmora për {trialDays} ditë pa të dhëna pagese. Të kërkojmë kartë vetëm kur mbaron prova dhe vendos të vazhdosh.",

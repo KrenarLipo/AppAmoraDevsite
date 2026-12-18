@@ -50,7 +50,7 @@ const en = {
   // Questions on the home page (also FAQPage structured data). {starterPrice} and {proPrice} come from the settings.
   homeFaq: {
     title: "Questions about your website",
-    items: [{"q": "How much does a website cost?", "a": "Starter is {starterPrice} a month and Pro is {proPrice} a month. Both start with a 2-week free trial, and you only add payment details when the trial ends."}, {"q": "How long does it take to build my website?", "a": "Pick a template, add your name, logo, photos and contact details, and your site is ready to publish. Most owners have a first version the same day."}, {"q": "Can I edit the website myself?", "a": "Yes. You change text, photos, pages, colours and languages from a simple dashboard, without code. Every change shows on the site straight away."}, {"q": "Are a domain and hosting included?", "a": "Hosting is included. Your site starts on a free address like yourname.appamora.com. If you have your own domain, we deliver the finished site for it."}, {"q": "Is the website good for SEO?", "a": "Every page has its own title, and your home page text becomes the description Google shows. Sites are fast, work well on phones and can be in several languages. For more visibility, our AI SEO service handles keywords and content."}],
+    items: [{"q": "How much does a website cost?", "a": "Starter is {starterPrice} a month and Pro is {proPrice} a month. Both start with a 2-week free trial, and you only add payment details when the trial ends."}, {"q": "How long does it take to build my website?", "a": "Pick a template, add your name, logo, photos and contact details, and your site is ready to publish. Most owners have a first version the same day."}, {"q": "Can I edit the website myself?", "a": "Yes. You change text, photos, pages, colours and languages from a simple dashboard, without code. Every change shows on the site straight away."}, {"q": "Are a domain and hosting included?", "a": "Hosting is included. Your site starts on a free address like yourname.appamora.com. If you have your own domain, we deliver the finished site for it."}, {"q": "Can I create a website for free?", "a": "Yes, for 2 weeks. Create your website for free with one of the ready-made templates and try it without a card. When the trial ends, you continue on Starter for {starterPrice} a month or on Pro for {proPrice} a month."}, {"q": "Where are you based?", "a": "AppAmora is a website and software company in Tirana, Albania. We work with businesses across Albania, in Italy and in Europe, in English, Italian and Albanian."}, {"q": "Is the website good for SEO?", "a": "Every page has its own title, and your home page text becomes the description Google shows. Sites are fast, work well on phones and can be in several languages. For more visibility, our AI SEO service handles keywords and content."}],
   },
   nav: {
     services: "Services",
@@ -299,6 +299,10 @@ const en = {
     },
     faqTitle: "Questions",
     faq: [
+      {
+        q: "How much does a website cost with AppAmora?",
+        a: "A website with AppAmora costs {starterPrice} a month on Starter or {proPrice} a month on Pro, with hosting included. Both plans start with a {trialDays}-day free trial.",
+      },
       {
         q: "Do I need a card to start the trial?",
         a: "No. You can use AppAmora for {trialDays} days without any payment details. We only ask for a card when the trial ends and you decide to continue.",
