@@ -5,7 +5,8 @@ import { ButtonLink } from "@/components/button-link";
 import { CheckIcon } from "@/components/icons";
 import { FaqList, faqSchema } from "@/components/sections/faq";
 import { serviceIcons } from "@/components/sections/services";
-import { getDictionary, getLocale } from "@/i18n";
+import { getDictionary, getLocale, type Dictionary } from "@/i18n";
+import type { Locale } from "@/i18n/config";
 import { format, localePath } from "@/i18n/utils";
 import { getPost } from "@/lib/blog";
 import { isServiceSlug, serviceBlogPosts, serviceSlugs } from "@/lib/catalog";
@@ -140,6 +141,8 @@ export default async function ServicePage({ params }: PageProps<"/[locale]/servi
         </div>
       </section>
 
+      {slug === "custom-software" && <ShopNote note={t.services.shopNote} locale={locale} />}
+
       <section className="container-page pb-24">
         <div className="flex max-w-3xl flex-col items-start gap-4">
           <h2 className="font-display text-3xl font-bold tracking-tight">{t.services.pricingTitle}</h2>
@@ -208,5 +211,24 @@ export default async function ServicePage({ params }: PageProps<"/[locale]/servi
         </div>
       </section>
     </>
+  );
+}
+
+/**
+ * Custom software doesn't target online shops: this paragraph sends shop owners to the
+ * shop page instead, so only that page competes for "dyqan online" / "online shop".
+ */
+function ShopNote({ note, locale }: { note: Dictionary["services"]["shopNote"]; locale: Locale }) {
+  const [before, after] = note.text.split("{link}");
+  return (
+    <section className="container-page pb-24">
+      <p className="max-w-3xl text-lg leading-[1.75] text-muted">
+        {before}
+        <Link href={localePath(locale, note.path)} className="font-semibold text-ink underline hover:text-amora">
+          {note.anchor}
+        </Link>
+        {after}
+      </p>
+    </section>
   );
 }
