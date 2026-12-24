@@ -58,3 +58,12 @@ export type PlanId = keyof typeof plans;
 
 export const contactInterests = ["AI_AGENTS", "VIBE_CODING", "AI_SEO", "WEBSITE_BUILDER", "OTHER"] as const;
 export type ContactInterest = (typeof contactInterests)[number];
+
+/** Live projects listed on the About page; descriptions live in the dictionaries (about.work.projects). */
+export const projects = [
+  { id: "altec", name: "Altec Group", url: "https://altec.appamora.com/" },
+  { id: "mimatest", name: "Mimatest", url: "https://bq-analytics.com/en/" },
+  { id: "results", name: "YourTestResults", url: "https://yourtestresults.net/" },
+  { id: "accountant", name: "Accountant by AppAmora", url: "https://accountant.appamora.com/" },
+  { id: "aliceblade", name: "Alice Blade", url: "https://aliceblade.com/" },
+] as const;

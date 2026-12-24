@@ -3,6 +3,7 @@ import Image from "next/image";
 import { SocialIcon } from "@/components/social-links";
 import { CtaBand } from "@/components/sections/cta-band";
 import { getDictionary, getLocale } from "@/i18n";
+import { projects } from "@/lib/catalog";
 import { pageMetadata } from "@/lib/metadata";
 import { getSiteImages, getSiteInfo } from "@/lib/settings";
 import { activeSocialLinks } from "@/lib/settings/site-info";
@@ -27,7 +28,11 @@ export default async function AboutPage() {
             {t.about.title}
           </h1>
           <p className="text-xl leading-relaxed text-muted">{t.about.body}</p>
-          <p className="text-lg leading-relaxed text-muted">{t.about.story}</p>
+          {t.about.story.map((paragraph) => (
+            <p key={paragraph} className="text-lg leading-relaxed text-muted">
+              {paragraph}
+            </p>
+          ))}
         </div>
         <div className="flex flex-[1_1_300px] flex-col gap-5 self-start">
         {photo && (
@@ -57,6 +62,26 @@ export default async function AboutPage() {
           </div>
         </aside>
         </div>
+      </section>
+
+      <section className="container-page flex flex-col gap-6 pb-20">
+        <h2 className="font-display text-3xl font-bold tracking-tight">{t.about.work.title}</h2>
+        <p className="text-lg text-muted">{t.about.work.intro}</p>
+        <ul className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+          {projects.map((project) => (
+            <li key={project.id}>
+              <a
+                href={project.url}
+                target="_blank"
+                rel="noopener"
+                className="group flex h-full flex-col gap-3 rounded-2xl border border-line bg-white p-6 transition-colors hover:border-ink"
+              >
+                <span className="font-display text-xl font-semibold tracking-tight group-hover:text-amora">{project.name} ↗</span>
+                <span className="leading-relaxed text-muted">{t.about.work.projects[project.id]}</span>
+              </a>
+            </li>
+          ))}
+        </ul>
       </section>
 
       <section className="container-page flex flex-col gap-10 pb-24">

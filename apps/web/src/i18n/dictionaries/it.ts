@@ -2,16 +2,16 @@ import type { Dictionary } from "../types";
 
 const it: Dictionary = {
   meta: {
-    title: "Sito web per la tua attività, gratis 2 settimane | AppAmora",
+    title: "Realizzazione siti web e agenti AI per PMI | AppAmora",
     description:
-      "Siti web per piccole imprese: scegli un template, modificalo da solo e vai online. Gratis per 2 settimane, senza carta. In più agenti AI e AI SEO.",
+      "Realizzazione siti web e agenti AI per piccole e medie imprese. Crea il sito da solo con i nostri pacchetti o lo realizziamo noi. Gratis per 2 settimane.",
   },
   // Search titles (50–60 characters, complete) and descriptions (140–160) for each page.
   seo: {
     services: {
-      title: "Agenti AI, siti web e AI SEO per piccole imprese | AppAmora",
+      title: "Realizzazione siti web, agenti AI e AI SEO | AppAmora",
       description:
-        "Agenti AI, siti web pronti e AI SEO per piccole imprese, da un team software di Tirana. Software su misura quando serve di più. Prenota una call gratuita.",
+        "Realizzazione siti web, agenti AI e AI SEO per piccole e medie imprese, da un team software di Tirana. Fai da te o ci pensiamo noi. Prenota una call gratuita.",
     },
     pricing: {
       title: "Prezzi di siti web e AI per piccole imprese | AppAmora",
@@ -29,9 +29,9 @@ const it: Dictionary = {
         "Articoli pratici su agenti AI, siti web e AI SEO per chi guida una piccola impresa: cosa automatizzare, cosa sviluppare e come iniziare. Leggi gli articoli.",
     },
     about: {
-      title: "Chi siamo – Software house e agenti AI a Tirana | AppAmora",
+      title: "Chi siamo: AppAmora e il fondatore Krenar Lipo | Tirana",
       description:
-        "AppAmora è una software house di Tirana che sviluppa agenti AI, web app su misura e AI SEO per piccole imprese. Scopri come lavoriamo e contattaci.",
+        "AppAmora è una software house di Tirana fondata da Krenar Lipo, sviluppatore con oltre 13 anni di esperienza. Realizziamo siti web e agenti AI per le PMI.",
     },
     templates: {
       title: "Siti web pronti per piccole imprese, 6 template | AppAmora",
@@ -70,10 +70,10 @@ const it: Dictionary = {
     skipToContent: "Vai al contenuto",
   },
   hero: {
-    titleStart: "La tua attività online. Costruita con intelligenza,",
-    titleAccent: "gestita da te.",
+    titleStart: "Realizzazione siti web e agenti AI",
+    titleAccent: "per piccole e medie imprese.",
     subtitle:
-      "AppAmora è la piattaforma per il sito della tua piccola impresa: scegli un template, aggiungi foto e testi e vai online, senza codice. Ti serve di più? Sviluppiamo anche agenti AI, software su misura e AI SEO.",
+      "Crea il tuo sito da solo con i template pronti, gratis per 2 settimane, oppure scegli il pacchetto su misura e lo realizziamo noi. Sviluppiamo anche agenti AI che rispondono ai clienti, prendono prenotazioni e gestiscono il lavoro ripetitivo.",
     primaryCta: "Provalo gratis per 2 settimane",
     secondaryCta: "Scopri i servizi",
     perks: ["2 settimane gratis", "English · Italiano · Shqip", "Online in pochi minuti"],
@@ -200,7 +200,7 @@ const it: Dictionary = {
     },
     platform: {
       name: "Siti web pronti",
-      summary: "Siti web pronti per piccole imprese: scegli un template, aggiungi foto e testi e modifichi tutto da solo, senza codice.",
+      summary: "Siti web pronti per piccole imprese: scegli un template e modificalo da solo, oppure lo realizziamo noi con il pacchetto su misura.",
       bullets: ["Sei template pronti", "Lo modifichi da solo, senza codice", "Fino a 5 lingue"],
       headline: "Un sito web pronto che modifichi da solo",
       indexIntro: "La piattaforma AppAmora dà alla tua attività un sito web pronto: scegli uno dei sei template per ristoranti, saloni, negozi, palestre e studi professionali e cambi testi, foto e lingue da un pannello semplice. Inizia con 2 settimane gratis.",
@@ -297,11 +297,11 @@ const it: Dictionary = {
       },
       custom: {
         name: "Chiavi in mano",
-        tagline: "Agenti AI, app e SEO",
+        tagline: "Siti web, agenti AI e app",
         price: "Su misura",
         priceNote: "Prezzo su richiesta",
         cta: "Contattaci",
-        features: ["Agente AI su misura", "Software su misura o negozio online", "Audit e piano AI SEO", "Supporto dedicato"],
+        features: ["Il tuo sito realizzato da noi", "Agente AI su misura", "Software su misura o negozio online", "Audit e piano AI SEO", "Supporto dedicato"],
       },
     },
     faqTitle: "Domande",
@@ -346,8 +346,24 @@ const it: Dictionary = {
   about: {
     eyebrow: "Chi è AppAmora",
     title: "Tecnologia che le piccole imprese possono davvero usare.",
-    body: "Crediamo che ogni attività meriti una presenza online moderna e strumenti AI — senza i costi di un'agenzia né mesi per imparare. AppAmora unisce agenti AI, siti web pronti e visibilità nei motori di ricerca, e li rende accessibili a tutti.",
-    story: "[LA TUA STORIA — chi sei, dove ti trovi e perché hai fondato AppAmora.]",
+    body: "Realizziamo siti web e agenti AI per piccole e medie imprese, per una presenza online moderna senza i prezzi di un'agenzia né mesi per imparare.",
+    story: [
+      "AppAmora è una software house di Tirana, fondata da Krenar Lipo. Krenar sviluppa siti web e software dal 2013, per clienti in Albania, Italia e Germania, e ha una laurea magistrale in Informatica dell'Università di Tirana.",
+      "Krenar è anche CTO di un'azienda tedesca di health-tech, dove il lavoro comprende l'integrazione di modelli linguistici AI in prodotti in produzione, e dal 2024 insegna Informatica all'Universiteti Metropolitan Tirana.",
+      "Krenar ha avviato AppAmora perché ci ha visto una vera opportunità per costruire un'azienda attorno a questi servizi e perché, da imprenditore, ama creare startup.",
+      "Puoi lavorare con noi in due modi: scegli un template e crei il sito da solo, oppure scegli il pacchetto su misura e lo realizziamo noi.",
+    ],
+    work: {
+      title: "Progetti a cui il nostro team ha lavorato",
+      intro: "Alcuni siti e applicazioni che puoi visitare:",
+      projects: {
+        aliceblade: "Sito del nostro marchio di marketing digitale e lead generation con AI.",
+        mimatest: "Sito e negozio per un test del microbioma intestinale da fare a casa.",
+        results: "Portale online dove i clienti consultano i risultati delle analisi.",
+        accountant: "App di finanza personale per famiglie e piccole imprese.",
+        altec: "Sito aziendale in tre lingue per un installatore di riscaldamento e climatizzazione.",
+      },
+    },
     valuesTitle: "In cosa crediamo",
     values: [
       { title: "Prima di tutto semplice", body: "Se serve un manuale, non abbiamo finito di progettarlo." },
@@ -399,7 +415,7 @@ const it: Dictionary = {
     secondary: "Parliamone",
   },
   footer: {
-    tagline: "Agenti AI, siti web pronti e AI SEO per piccole imprese.",
+    tagline: "Realizzazione siti web, agenti AI e AI SEO per piccole e medie imprese.",
     services: "Servizi",
     platform: "Piattaforma",
     company: "Azienda",

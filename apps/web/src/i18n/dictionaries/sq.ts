@@ -2,16 +2,16 @@ import type { Dictionary } from "../types";
 
 const sq: Dictionary = {
   meta: {
-    title: "Faqe interneti për biznesin tënd, falas 2 javë | AppAmora",
+    title: "Ndërtim faqe interneti dhe agjentë AI | AppAmora",
     description:
-      "Ndërtim faqe interneti në Tiranë për biznese të vogla: zgjidh një shabllon, ndryshoje vetë dhe dil online. Provoje falas për 2 javë, pa kartë. Plus agjentë AI.",
+      "Ndërtim faqe interneti dhe agjentë AI për biznese të vogla dhe të mesme. Ndërtoje vetë me paketat tona ose e ndërtojmë ne. Provoje falas për 2 javë.",
   },
   // Search titles (50–60 characters, complete) and descriptions (140–160) for each page.
   seo: {
     services: {
-      title: "Agjentë AI, faqe interneti dhe SEO me AI | AppAmora",
+      title: "Ndërtim faqe interneti, agjentë AI dhe SEO | AppAmora",
       description:
-        "Ndërtim faqe interneti në Tiranë, agjentë AI dhe SEO me AI për biznese të vogla, nga një ekip softueri. Software me porosi kur të duhet më shumë. Na shkruaj.",
+        "Ndërtim faqe interneti, agjentë AI dhe SEO me AI për biznese të vogla dhe të mesme, nga një ekip në Tiranë. Bëje vetë ose e bëjmë ne. Rezervo takim falas.",
     },
     pricing: {
       title: "Çmimet e faqeve web dhe AI për biznese të vogla | AppAmora",
@@ -29,9 +29,9 @@ const sq: Dictionary = {
         "Artikuj praktikë për agjentët AI, faqet e internetit dhe AI SEO për pronarët e bizneseve të vogla: çfarë të automatizosh dhe si të fillosh. Lexo artikujt.",
     },
     about: {
-      title: "Rreth nesh – Agjentë AI dhe softuer në Tiranë | AppAmora",
+      title: "Rreth AppAmora dhe themeluesit Krenar Lipo | Tiranë",
       description:
-        "AppAmora është një software house në Tiranë që zhvillon agjentë AI, aplikacione web me porosi dhe AI SEO për biznese të vogla. Shih si punojmë dhe na shkruaj.",
+        "AppAmora është një software house në Tiranë, themeluar nga Krenar Lipo, zhvillues me mbi 13 vite përvojë. Ndërtojmë faqe interneti dhe agjentë AI për biznese.",
     },
     templates: {
       title: "Faqe interneti të gatshme për biznese | AppAmora",
@@ -70,10 +70,10 @@ const sq: Dictionary = {
     skipToContent: "Kalo te përmbajtja",
   },
   hero: {
-    titleStart: "Faqe interneti për biznesin tënd.",
-    titleAccent: "E ndërtuar me zgjuarsi, e menaxhuar nga ti.",
+    titleStart: "Ndërtim faqe interneti dhe agjentë AI",
+    titleAccent: "për biznese të vogla dhe të mesme.",
     subtitle:
-      "Ndërtim faqe interneti pa kod për biznese të vogla: zgjidh një faqe interneti të gatshme, shto fotot dhe tekstet dhe dil online për pak minuta. Të duhet më shumë? Ndërtojmë edhe agjentë AI, software me porosi dhe AI SEO.",
+      "Ndërtoje vetë faqen tënde me një faqe interneti të gatshme, falas për 2 javë, ose zgjidh paketën me porosi dhe e ndërtojmë ne. Zhvillojmë edhe agjentë AI që u përgjigjen klientëve, marrin rezervime dhe kryejnë punët e përsëritura.",
     primaryCta: "Provoje falas për 2 javë",
     secondaryCta: "Shiko shërbimet",
     perks: ["2 javë falas", "English · Italiano · Shqip", "Online për pak minuta"],
@@ -200,7 +200,7 @@ const sq: Dictionary = {
     },
     platform: {
       name: "Faqe interneti të gatshme",
-      summary: "Faqe interneti të gatshme për biznese të vogla: zgjidh një shabllon, shto fotot dhe tekstet dhe ndrysho gjithçka vetë, pa kod.",
+      summary: "Faqe interneti të gatshme për biznese të vogla: zgjidh një shabllon dhe ndryshoje vetë, ose e ndërtojmë ne me paketën me porosi.",
       bullets: ["Gjashtë shabllone të gatshme", "E ndryshon vetë, pa kod", "Deri në 5 gjuhë"],
       headline: "Faqe interneti e gatshme që e ndryshon vetë",
       indexIntro: "Ndërtim faqe interneti në Tiranë dhe në gjithë Shqipërinë, pa kod: platforma AppAmora i jep biznesit tënd një faqe interneti të gatshme. Zgjidh një nga gjashtë shabllonet për restorante, sallone, dyqane, palestra dhe profesionistë dhe ndrysho tekstet, fotot dhe gjuhët nga një panel i thjeshtë. Nis me 2 javë falas.",
@@ -297,11 +297,11 @@ const sq: Dictionary = {
       },
       custom: {
         name: "Gati për ty",
-        tagline: "Agjentë AI, aplikacione dhe SEO",
+        tagline: "Faqe interneti, agjentë AI dhe aplikacione",
         price: "Me porosi",
         priceNote: "Çmimi sipas kërkesës",
         cta: "Na kontakto",
-        features: ["Agjent AI sipas porosisë", "Softuer me porosi ose dyqan online", "Auditim dhe plan AI SEO", "Mbështetje e dedikuar"],
+        features: ["Faqja jote e ndërtuar nga ne", "Agjent AI sipas porosisë", "Softuer me porosi ose dyqan online", "Auditim dhe plan AI SEO", "Mbështetje e dedikuar"],
       },
     },
     faqTitle: "Pyetje",
@@ -346,8 +346,24 @@ const sq: Dictionary = {
   about: {
     eyebrow: "Rreth AppAmora",
     title: "Teknologji që bizneset e vogla mund ta përdorin vërtet.",
-    body: "Besojmë se çdo biznes meriton një prezencë moderne online dhe mjete AI — pa çmimin e një agjencie dhe pa muaj mësimi. AppAmora bashkon agjentët AI, faqet e internetit të gatshme dhe dukshmërinë në kërkim, dhe i bën të përdorshme për këdo.",
-    story: "[HISTORIA JOTE — kush je, ku ndodhesh dhe pse e nise AppAmora.]",
+    body: "Ndërtojmë faqe interneti dhe agjentë AI për biznese të vogla dhe të mesme, që të kenë prezencë moderne online pa çmimet e një agjencie dhe pa muaj mësimi.",
+    story: [
+      "AppAmora është një software house në Tiranë, themeluar nga Krenar Lipo. Krenar ndërton faqe interneti dhe software që nga viti 2013, për klientë në Shqipëri, Itali dhe Gjermani, dhe ka një Master Shkencor në Informatikë nga Universiteti i Tiranës.",
+      "Krenar është gjithashtu CTO i një kompanie gjermane të teknologjisë shëndetësore, ku puna përfshin integrimin e modeleve gjuhësore AI në produkte reale, dhe që nga viti 2024 jep leksione informatike në Universitetin Metropolitan Tirana.",
+      "Krenar e nisi AppAmora sepse pa një mundësi të mirë për të ndërtuar një kompani rreth këtyre shërbimeve dhe sepse, si sipërmarrës, i pëlqen të krijojë startup-e.",
+      "Mund të punosh me ne në dy mënyra: zgjidh një shabllon dhe ndërtoje faqen vetë, ose zgjidh paketën me porosi dhe e ndërtojmë ne.",
+    ],
+    work: {
+      title: "Projekte ku ka punuar ekipi ynë",
+      intro: "Disa faqe dhe aplikacione që mund t'i vizitosh:",
+      projects: {
+        aliceblade: "Faqja e markës sonë të marketingut dixhital dhe gjetjes së klientëve me AI.",
+        mimatest: "Faqe dhe dyqan për një test të mikrobiomës së zorrëve që bëhet në shtëpi.",
+        results: "Portal online ku klientët shohin rezultatet e analizave.",
+        accountant: "Aplikacion për financat personale të familjeve dhe bizneseve të vogla.",
+        altec: "Faqe kompanie në tre gjuhë për një instalues sistemesh ngrohje dhe ftohjeje.",
+      },
+    },
     valuesTitle: "Në çfarë besojmë",
     values: [
       { title: "Thjeshtësia në radhë të parë", body: "Nëse duhet një manual, nuk e kemi përfunduar dizajnin." },
@@ -399,7 +415,7 @@ const sq: Dictionary = {
     secondary: "Le të flasim",
   },
   footer: {
-    tagline: "Agjentë AI, faqe interneti të gatshme dhe SEO me AI për biznese të vogla.",
+    tagline: "Ndërtim faqe interneti, agjentë AI dhe SEO me AI për biznese të vogla dhe të mesme.",
     services: "Shërbimet",
     platform: "Platforma",
     company: "Kompania",

@@ -28,7 +28,7 @@ export async function Hero() {
             </span>
           ))}
         </p>
-        <h1 className="font-display text-[clamp(2.75rem,7vw,4.25rem)] leading-[1.02] font-bold tracking-[-0.035em] text-balance">
+        <h1 className="font-display text-[clamp(2.25rem,5.5vw,3.5rem)] leading-[1.05] font-bold tracking-[-0.035em] text-balance">
           {t.hero.titleStart} <span className="text-amora">{t.hero.titleAccent}</span>
         </h1>
         <p className="max-w-[520px] text-[19px] leading-relaxed text-muted">{t.hero.subtitle}</p>
