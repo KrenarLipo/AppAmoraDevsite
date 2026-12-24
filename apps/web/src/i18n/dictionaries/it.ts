@@ -208,7 +208,7 @@ const it: Dictionary = {
     shopNote: {
       text: "Vuoi vendere i tuoi prodotti online? Per un {link} con pagine prodotto, prezzi e ordini su WhatsApp, i nostri siti pronti sono la strada più veloce.",
       anchor: "negozio online",
-      path: "/templates",
+      path: "/sito-web-per-negozio",
     },
   },
   builder: {

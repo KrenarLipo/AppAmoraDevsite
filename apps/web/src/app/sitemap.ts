@@ -34,7 +34,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     { path: "/terms", lastModified: terms.updated },
   ];
 
-  // Template landing pages have their own address in each language (English and Albanian only).
+  // Template landing pages have their own address in each language .
   const landings = templates.flatMap(({ id }) => {
     const alternates = landingAlternates(id);
     const languages: Record<string, string> = {
