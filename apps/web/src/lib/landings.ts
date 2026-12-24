@@ -1,14 +1,15 @@
 // Landing pages for the website templates (/en/restaurant-website, /sq/faqe-interneti-per-restorant…).
-// They exist in English and Albanian; other locales are sent to the English page.
+// Each language has its own address for every template.
 import type { Locale } from "@/i18n/config";
 import en, { type LandingCopy } from "@/i18n/landings/en";
+import it from "@/i18n/landings/it";
 import sq from "@/i18n/landings/sq";
 import { templates, type TemplateId } from "./catalog";
 
-export const landingLocales = ["en", "sq"] as const;
+export const landingLocales = ["en", "it", "sq"] as const;
 export type LandingLocale = (typeof landingLocales)[number];
 
-const copies: Record<LandingLocale, LandingCopy> = { en, sq };
+const copies: Record<LandingLocale, LandingCopy> = { en, it, sq };
 
 export function isLandingLocale(locale: string): locale is LandingLocale {
   return (landingLocales as readonly string[]).includes(locale);

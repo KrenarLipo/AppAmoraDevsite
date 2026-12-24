@@ -17,7 +17,7 @@ import { getSiteInfo } from "@/lib/settings";
 import { priceValues } from "@/lib/settings/site-info";
 import { trialPath } from "@/lib/site";
 
-// One landing page per website template, e.g. /en/restaurant-website and /sq/faqe-interneti-per-restorant.
+// One landing page per website template, e.g. /en/restaurant-website, /it/sito-web-per-ristorante and /sq/faqe-interneti-per-restorant.
 
 export function generateStaticParams() {
   return landingLocales.flatMap((locale) =>
@@ -46,8 +46,7 @@ export default async function LandingPage({ params }: PageProps<"/[locale]/[land
   const locale = await getLocale();
   const found = findLanding(landing);
   if (!found) notFound();
-  // A slug from another language (e.g. after switching language): send to this language's page,
-  // or to the English page for languages without landing pages.
+  // A slug from another language (e.g. after switching language): send to this language's page.
   if (found.locale !== locale) {
     const target = isLandingLocale(locale) ? locale : "en";
     permanentRedirect(localePath(target, landingPath(found.template, target)!));
