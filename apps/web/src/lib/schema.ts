@@ -10,7 +10,11 @@ import { siteConfig } from "./site";
 export const businessId = `${siteConfig.url}/#business`;
 
 /** Blog author; shown as the byline on every post. */
-export const founder = { "@type": "Person", name: siteConfig.founder } as const;
+export const founder = {
+  "@type": "Person",
+  name: siteConfig.founder,
+  sameAs: ["https://www.linkedin.com/in/krenar-lipo-freelance/", "https://github.com/KrenarLipo"],
+} as const;
 
 /** Countries and region named on the contact page ("Where we work"). */
 export const areaServed = [

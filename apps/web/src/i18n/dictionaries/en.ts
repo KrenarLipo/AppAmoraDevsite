@@ -1,15 +1,15 @@
 const en = {
   meta: {
-    title: "Business Website Builder – Free for 2 Weeks | AppAmora",
+    title: "Website Development & AI Agents for SMEs | AppAmora",
     description:
-      "AppAmora is the website builder for small business: pick a template, edit it yourself and go live. Free for 2 weeks. Plus AI agents and AI SEO.",
+      "Website development and AI agents for small and medium businesses. Build your site yourself with our packages, or we build it for you. Free for 2 weeks.",
   },
   // Search titles (50–60 characters, complete) and descriptions (140–160) for each page.
   seo: {
     services: {
-      title: "AI Agents, Websites & AI SEO for Small Business | AppAmora",
+      title: "Website Development, AI Agents & AI SEO | AppAmora",
       description:
-        "AI agents, ready-made websites and AI SEO for small businesses, from a software team in Tirana. Custom software when you need more. Book a free call.",
+        "Website development, AI agents and AI SEO for small and medium businesses, from a software team in Tirana. Do it yourself or let us build it. Book a free call.",
     },
     pricing: {
       title: "Website & AI Pricing for Small Businesses | AppAmora",
@@ -27,9 +27,9 @@ const en = {
         "Practical articles on AI agents, websites and AI SEO for small business owners: what to automate, what to build and how to start. Read the latest posts.",
     },
     about: {
-      title: "About Us – AI Agents & Software House in Tirana | AppAmora",
+      title: "About AppAmora and Founder Krenar Lipo | Tirana",
       description:
-        "AppAmora is a software house in Tirana building AI agents, custom web apps and AI SEO for small businesses. Learn how we work and get in touch.",
+        "AppAmora is a software house in Tirana founded by Krenar Lipo, a developer with 13+ years of experience. We build websites and AI agents for small businesses.",
     },
     templates: {
       title: "Ready-Made Websites for Small Businesses | AppAmora",
@@ -68,10 +68,10 @@ const en = {
     skipToContent: "Skip to content",
   },
   hero: {
-    titleStart: "A website for your small business.",
-    titleAccent: "Built smart, edited by you.",
+    titleStart: "Website development and AI agents",
+    titleAccent: "for small and medium businesses.",
     subtitle:
-      "AppAmora is a business website builder made for small businesses: pick a template, add your photos and text, and go live in minutes, without code. Need more? We also build AI agents, custom web apps and AI SEO.",
+      "Build your website yourself with our ready-made templates, free for 2 weeks, or choose the custom package and we build it for you. We also develop AI agents that answer your customers, take bookings and handle repetitive work.",
     primaryCta: "Try it free for 2 weeks",
     secondaryCta: "Explore services",
     perks: ["2 weeks free", "English · Italiano · Shqip", "Live in minutes"],
@@ -198,7 +198,7 @@ const en = {
     },
     platform: {
       name: "Website Platform",
-      summary: "Ready-made websites for small businesses: pick a template, add your photos and text, and edit everything yourself, without code.",
+      summary: "Ready-made websites for small businesses: pick a template and edit it yourself, or let us build it for you with the custom package.",
       bullets: ["Six ready-made templates", "Edit it yourself, no code", "Up to 5 languages"],
       headline: "A ready-made website you edit yourself",
       indexIntro: "The AppAmora website platform gives your business a ready-made website: choose one of six templates for restaurants, salons, shops, gyms and professionals, then change text, photos and languages from a simple dashboard. Start with 2 weeks free.",
@@ -295,11 +295,11 @@ const en = {
       },
       custom: {
         name: "Done for you",
-        tagline: "AI agents, apps & SEO",
+        tagline: "Websites, AI agents & apps",
         price: "Custom",
         priceNote: "Price on request",
         cta: "Contact us",
-        features: ["Custom AI agent", "Custom software or online store", "AI SEO audit & plan", "Dedicated support"],
+        features: ["Your website built for you", "Custom AI agent", "Custom software or online store", "AI SEO audit & plan", "Dedicated support"],
       },
     },
     faqTitle: "Questions",
@@ -344,8 +344,24 @@ const en = {
   about: {
     eyebrow: "About AppAmora",
     title: "Technology that small businesses can actually use.",
-    body: "We believe every business deserves a modern online presence and AI tools — without the agency price or the learning curve. AppAmora brings together AI agents, ready-made websites and search visibility, and packages them so anyone can use them.",
-    story: "[YOUR STORY — who you are, where you're based and why you started AppAmora.]",
+    body: "We build websites and AI agents for small and medium businesses, so they get a modern online presence without agency prices or a steep learning curve.",
+    story: [
+      "AppAmora is a software house in Tirana, founded by Krenar Lipo. Krenar has been building websites and software since 2013, for clients in Albania, Italy and Germany, and holds an MSc in Computer Science from the University of Tirana.",
+      "Krenar is also CTO of a German health-tech company, where the work includes bringing AI language models into live products, and has lectured in Computer Science at Universiteti Metropolitan Tirana since 2024.",
+      "Krenar started AppAmora because he saw a real opportunity to build a company around these services, and because, as an entrepreneur, he enjoys creating startups.",
+      "You can work with us in two ways: pick a template and build your website yourself, or choose the custom package and we build it for you.",
+    ],
+    work: {
+      title: "Projects our team has worked on",
+      intro: "A few websites and applications you can visit:",
+      projects: {
+        aliceblade: "Website of our digital marketing and AI lead generation brand.",
+        mimatest: "Website and shop for an at-home gut microbiome test.",
+        results: "Online portal where customers check their lab test results.",
+        accountant: "Personal finance app for households and small businesses.",
+        altec: "Company website in three languages for a heating and cooling installer.",
+      },
+    },
     valuesTitle: "What we stand for",
     values: [
       { title: "Simple first", body: "If it needs a manual, we haven't finished designing it." },
@@ -397,7 +413,7 @@ const en = {
     secondary: "Talk to us",
   },
   footer: {
-    tagline: "AI agents, ready-made websites and AI SEO for small businesses.",
+    tagline: "Website development, AI agents and AI SEO for small and medium businesses.",
     services: "Services",
     platform: "Platform",
     company: "Company",
