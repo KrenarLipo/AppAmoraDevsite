@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { requireClient } from "@/lib/client";
+import { siteHome } from "@/lib/sites/address";
 import { DesignEditor } from "./design-editor";
 
 export const metadata: Metadata = { title: "Design" };
@@ -18,7 +19,7 @@ export default async function DesignPage() {
         templatesAllowed={ctx.limits.templates}
         designAllowed={ctx.limits.design}
         locked={ctx.locked}
-        siteUrl={`/s/${ctx.client.slug}`}
+        siteUrl={siteHome(ctx.client.slug)}
       />
     </div>
   );

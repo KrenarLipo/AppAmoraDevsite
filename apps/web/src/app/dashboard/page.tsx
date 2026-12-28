@@ -3,6 +3,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { requireClient } from "@/lib/client";
 import { describeState, planNames, toneClasses } from "@/lib/plans";
+import { siteAddress, siteHome } from "@/lib/sites/address";
 import { getTheme } from "@/lib/sites/templates";
 
 export const metadata: Metadata = { title: "Overview" };
@@ -17,7 +18,8 @@ export default async function DashboardHome() {
   ]);
   const status = describeState(ctx.state);
   const { content } = ctx.site;
-  const siteUrl = `/s/${ctx.client.slug}`;
+  const domain = ctx.limits.customDomain ? ctx.client.customDomain : null;
+  const siteUrl = domain ? `https://${domain}` : siteHome(ctx.client.slug);
   const plan = ctx.state.kind === "paid" ? planNames[ctx.client.plan] : planNames.TRIAL;
 
   const steps = [
@@ -38,7 +40,7 @@ export default async function DashboardHome() {
       <div className="flex flex-wrap gap-4">
         <div className="flex flex-[2_1_360px] flex-col gap-4 rounded-2xl bg-ink p-6 text-paper">
           <span className="eyebrow text-amora-bright">Your website</span>
-          <p className="font-display text-2xl font-bold break-all">appamora.com{siteUrl}</p>
+          <p className="font-display text-2xl font-bold break-all">{siteAddress(ctx.client.slug, domain)}</p>
           <div className="flex flex-wrap gap-2">
             <a href={siteUrl} target="_blank" rel="noopener" className="flex h-11 items-center rounded-[10px] bg-amora px-5 font-semibold text-white hover:bg-amora-dark">
               Open website ↗

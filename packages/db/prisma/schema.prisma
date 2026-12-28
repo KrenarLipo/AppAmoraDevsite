@@ -187,8 +187,12 @@ model Client {
   id              String           @id @default(cuid())
   /// Business name, as the admin knows it.
   name            String
-  /// Public address: appamora.com/s/<slug>.
+  /// Public address: <slug>.appamora.com (or appamora.com/s/<slug> without subdomains).
   slug            String           @unique
+  /// The client's own domain without "www.", e.g. "example.com". Pro and Custom only.
+  customDomain    String?          @unique
+  /// An invented business shown as an example: labelled on its site and kept out of search.
+  isSample        Boolean          @default(false)
   plan            Plan             @default(TRIAL)
   trialEndsAt     DateTime
   paidUntil       DateTime?        @db.Date

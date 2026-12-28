@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { ButtonLink } from "@/components/button-link";
 import { FeatureStrip, TemplateGrid } from "@/components/sections/builder";
+import { ExamplesSection } from "@/components/sections/examples";
 import { SectionHeading } from "@/components/sections/section-heading";
 import { StepsSection } from "@/components/sections/steps";
 import { getDictionary, getLocale } from "@/i18n";
@@ -42,6 +43,7 @@ export default async function TemplatesPage() {
           <FeatureStrip features={t.builder.features} />
         </div>
       </section>
+      <ExamplesSection />
       <StepsSection />
     </>
   );

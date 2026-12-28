@@ -103,7 +103,9 @@ pnpm admin:create you@example.com   # create an admin, or reset its password (as
 
 ## Website builder (clients)
 
-Businesses get a dashboard at **/dashboard** to build their own site, shown at **appamora.com/s/&lt;name&gt;** (subdomains come later). Clients' sites are kept out of search results until then.
+Businesses get a dashboard at **/dashboard** to build their own site, shown at **&lt;name&gt;.appamora.com** when `NEXT_PUBLIC_SITES_DOMAIN` is set (otherwise at `/s/&lt;name&gt;`). Pro and Custom clients can connect their own domain under **Dashboard → Domain**. Paid sites on their own host can appear in search; trials and samples can't.
+
+Sample websites for the templates page: `node --env-file-if-exists=.env.local --import tsx scripts/create-samples.ts <logins-file>` (run in `apps/web`).
 
 - **Admin → Clients**: create a client (business, login, plan, template, language). The password is shown once to send to them. Edit the plan, the trial end and the "paid until" date, record cash payments, confirm pending ones, add logins, and use **View as client** to open their dashboard exactly as they see it.
 - **Plans** (`src/lib/plans.ts`): the free trial gets 3 templates, 3 pages and 1 language. Starter adds all 6 templates, colors and fonts, the slideshow, 6 pages, 2 languages, subscribers and the WhatsApp button. Pro: unlimited pages, 5 languages, no badge, 3 logins. An account is **paid** while "paid until" is today or later. When the trial ends unpaid, the site goes offline and the client can only change the name and logo.
@@ -135,7 +137,13 @@ Production runs on Vercel (region `fra1`, Frankfurt) with a Neon database in `eu
    - Optional: `GOOGLE_CLIENT_ID`, `GOOGLE_CLIENT_SECRET`, `NEXT_PUBLIC_RECAPTCHA_SITE_KEY`, `RECAPTCHA_SECRET_KEY`
 
    Login uses Vercel's production domain automatically; set `BETTER_AUTH_URL` only to override it.
-3. **Domain (GoDaddy)** — in Vercel add `appamora.com` and `www.appamora.com` (redirecting `www` to the main domain), then in GoDaddy DNS set the records Vercel shows. Phase 2 will add a wildcard `*.appamora.com` record for client subdomains.
+3. **Domain (GoDaddy)** — in Vercel add `appamora.com` and `www.appamora.com` (redirecting `www` to the main domain), then in GoDaddy DNS set the records Vercel shows.
+4. **Client subdomains and domains** — in this order:
+   1. Apply new migrations to the online database (`pnpm db:deploy`) **before** deploying code that needs them.
+   2. GoDaddy DNS: add a `CNAME` record, name `*`, pointing to the value Vercel shows for a subdomain (e.g. `cname.vercel-dns-0.com`). Other records, including mail, stay as they are.
+   3. Vercel environment variables: `NEXT_PUBLIC_SITES_DOMAIN=appamora.com`, `VERCEL_API_TOKEN`, `VERCEL_PROJECT_ID`, and `VERCEL_TEAM_ID` for a team.
+   4. Redeploy **without the build cache**, so the new domain setting is picked up.
+   5. Existing clients: open each in the admin and press save, which registers `<name>.appamora.com` with Vercel.
 
 ## Before launch
 

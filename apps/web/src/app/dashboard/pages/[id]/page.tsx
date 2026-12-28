@@ -2,6 +2,7 @@ import { getDb } from "@appamora/db";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { requireClient } from "@/lib/client";
+import { siteHome } from "@/lib/sites/address";
 import { CONTACT_SLUG, HOME_SLUG, parsePageTexts } from "@/lib/sites/content";
 import { UpgradeNote } from "../../ui";
 import { PageEditor } from "../page-editor";
@@ -21,7 +22,7 @@ export default async function EditPage({ params }: PageProps<"/dashboard/pages/[
       kind={page.slug === HOME_SLUG ? "home" : page.slug === CONTACT_SLUG ? "contact" : "normal"}
       languages={ctx.site.content.languages.slice(0, ctx.limits.languages)}
       defaultLanguage={ctx.site.content.defaultLanguage}
-      siteUrl={`/s/${ctx.client.slug}`}
+      siteUrl={siteHome(ctx.client.slug)}
     />
   );
 }

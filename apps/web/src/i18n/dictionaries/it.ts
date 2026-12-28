@@ -52,7 +52,7 @@ const it: Dictionary = {
   // Questions on the home page (also FAQPage structured data). {starterPrice} and {proPrice} come from the settings.
   homeFaq: {
     title: "Domande sul tuo sito web",
-    items: [{"q": "Quanto costa un sito web?", "a": "Starter costa {starterPrice} al mese e Pro {proPrice} al mese. Entrambi iniziano con 2 settimane di prova gratuita e i dati di pagamento si aggiungono solo alla fine della prova."}, {"q": "Quanto tempo serve per creare il sito?", "a": "Scegli un template, aggiungi nome, logo, foto e contatti e il sito è pronto da pubblicare. La maggior parte dei titolari ha una prima versione lo stesso giorno."}, {"q": "Posso modificare il sito da solo?", "a": "Sì. Testi, foto, pagine, colori e lingue si cambiano da una dashboard semplice, senza codice. Ogni modifica si vede subito sul sito."}, {"q": "Dominio e hosting sono inclusi?", "a": "L'hosting è incluso. Il sito parte su un indirizzo gratuito come tuonome.appamora.com. Se hai già un dominio, ti consegniamo il sito finito per quel dominio."}, {"q": "Posso creare un sito web gratis?", "a": "Sì, per 2 settimane. Crea il tuo sito gratis con uno dei template pronti e provalo senza carta. Alla fine della prova continui con Starter a {starterPrice} al mese o con Pro a {proPrice} al mese."}, {"q": "Dove siete?", "a": "AppAmora è un'azienda di siti web e software con sede a Tirana, in Albania. Lavoriamo con attività in tutta l'Albania, in Italia e in Europa, in italiano, inglese e albanese."}, {"q": "Il sito è ottimizzato per la SEO?", "a": "Ogni pagina ha il suo titolo e il testo della home diventa la descrizione mostrata da Google. I siti sono veloci, funzionano bene sui telefoni e possono essere in più lingue. Per più visibilità, il nostro servizio di AI SEO si occupa di parole chiave e contenuti."}],
+    items: [{"q": "Quanto costa un sito web?", "a": "Starter costa {starterPrice} al mese e Pro {proPrice} al mese. Entrambi iniziano con 2 settimane di prova gratuita e paghi solo se continui dopo la prova."}, {"q": "Quanto tempo serve per creare il sito?", "a": "Scegli un template, aggiungi nome, logo, foto e contatti e il sito è pronto da pubblicare. La maggior parte dei titolari ha una prima versione lo stesso giorno."}, {"q": "Posso modificare il sito da solo?", "a": "Sì. Testi, foto, pagine, colori e lingue si cambiano da una dashboard semplice, senza codice. Ogni modifica si vede subito sul sito."}, {"q": "Dominio e hosting sono inclusi?", "a": "L'hosting è incluso. Il sito parte su un indirizzo gratuito come tuonome.appamora.com. Se hai già un dominio, ti consegniamo il sito finito per quel dominio."}, {"q": "Posso creare un sito web gratis?", "a": "Sì, per 2 settimane. Crea il tuo sito gratis con uno dei template pronti e provalo senza carta. Alla fine della prova continui con Starter a {starterPrice} al mese o con Pro a {proPrice} al mese."}, {"q": "Dove siete?", "a": "AppAmora è un'azienda di siti web e software con sede a Tirana, in Albania. Lavoriamo con attività in tutta l'Albania, in Italia e in Europa, in italiano, inglese e albanese."}, {"q": "Il sito è ottimizzato per la SEO?", "a": "Ogni pagina ha il suo titolo e il testo della home diventa la descrizione mostrata da Google. I siti sono veloci, funzionano bene sui telefoni e possono essere in più lingue. Per più visibilità, il nostro servizio di AI SEO si occupa di parole chiave e contenuti."}],
   },
   nav: {
     services: "Servizi",
@@ -76,7 +76,7 @@ const it: Dictionary = {
       "Crea il tuo sito da solo con i template pronti, gratis per 2 settimane, oppure scegli il pacchetto su misura e lo realizziamo noi. Sviluppiamo anche agenti AI che rispondono ai clienti, prendono prenotazioni e gestiscono il lavoro ripetitivo.",
     primaryCta: "Provalo gratis per 2 settimane",
     secondaryCta: "Scopri i servizi",
-    perks: ["2 settimane gratis", "English · Italiano · Shqip", "Online in pochi minuti"],
+    perks: ["2 settimane gratis", "English · Italiano · Shqip", "Lo configuriamo noi"],
     mock: {
       dashboard: "Dashboard",
       slideshow: "Slideshow",
@@ -225,7 +225,7 @@ const it: Dictionary = {
       { title: "5 lingue", body: "EN, IT, SQ, DE, FR — due con Starter, tutte e cinque con Pro." },
       { title: "Modulo iscrizioni", body: "Ogni iscrizione arriva nella lista della tua dashboard." },
       { title: "Colori e font", body: "Cambia lo stile di tutto il sito dalle Impostazioni." },
-      { title: "Il tuo indirizzo", body: "Un sottodominio gratuito, oppure ti consegniamo il sito per il tuo dominio." },
+      { title: "Il tuo indirizzo", body: "Un sottodominio gratuito, oppure il tuo dominio con Pro e Custom." },
     ],
   },
   templates: {
@@ -242,6 +242,7 @@ const it: Dictionary = {
       "Ogni template include slideshow, pagine multilingue, modulo di iscrizione e pieno controllo su colori e font. Scegline uno e rendilo tuo.",
     comingSoon: "Scegli il template che ti piace e inviaci una richiesta: creiamo il tuo account e parti con 2 settimane gratis.",
     waitlist: "Richiedi il tuo sito",
+    examples: { title: "Guarda esempi reali", body: "Aprili, naviga e poi scegli il tuo.", samplesTitle: "Siti di esempio con i nostri piani", plan: "Piano {plan}", open: "Apri il sito" },
   },
   steps: {
     eyebrow: "Come funziona",
@@ -249,8 +250,8 @@ const it: Dictionary = {
     stepLabel: "Passo",
     items: [
       {
-        title: "Registrati e scegli un template",
-        body: "Crea il tuo account con email o Google e scegli il design più adatto alla tua attività.",
+        title: "Scegli un template e invia la richiesta",
+        body: "Scegli il design più adatto alla tua attività e dicci come si chiama. Creiamo il tuo account e ti mandiamo l'accesso.",
       },
       {
         title: "Modifica dalla dashboard",
@@ -258,14 +259,14 @@ const it: Dictionary = {
       },
       {
         title: "Vai online",
-        body: "Pubblica su tuonome.appamora.com, oppure ricevi il sito finito per il tuo dominio.",
+        body: "Pubblica su tuonome.appamora.com. Con Pro e Custom puoi collegare il tuo dominio.",
       },
     ],
   },
   pricing: {
     eyebrow: "Prezzi",
     title: "Piani per il tuo sito web: provalo gratis per 2 settimane.",
-    subtitle: "Nessuna carta per iniziare. Inserisci i dati di pagamento solo alla fine della prova.",
+    subtitle: "Nessuna carta per iniziare. Paghi solo se continui dopo la prova, per ora in contanti; PayPal e carta arrivano presto.",
     perMonth: "al mese",
     mostPopular: "Il più scelto",
     plans: {
@@ -292,7 +293,7 @@ const it: Dictionary = {
           "Nessun badge AppAmora",
           "3 accessi per il team",
           "Supporto prioritario + 1 ora di modifiche al mese",
-          "Il tuo dominio (presto)",
+          "Il tuo dominio",
         ],
       },
       custom: {
@@ -301,7 +302,7 @@ const it: Dictionary = {
         price: "Su misura",
         priceNote: "Prezzo su richiesta",
         cta: "Contattaci",
-        features: ["Il tuo sito realizzato da noi", "Agente AI su misura", "Software su misura o negozio online", "Audit e piano AI SEO", "Supporto dedicato"],
+        features: ["Il tuo sito realizzato da noi", "Il tuo dominio", "Agente AI su misura", "Software su misura o negozio online", "Audit e piano AI SEO", "Supporto dedicato"],
       },
     },
     faqTitle: "Domande",
@@ -312,15 +313,15 @@ const it: Dictionary = {
       },
       {
         q: "Serve una carta per iniziare la prova?",
-        a: "No. Puoi usare AppAmora per {trialDays} giorni senza dati di pagamento. Ti chiediamo una carta solo alla fine della prova, se decidi di continuare.",
+        a: "No. Puoi usare AppAmora per {trialDays} giorni senza dati di pagamento. Paghi solo alla fine della prova, se decidi di continuare, per ora in contanti; PayPal e carta arrivano presto.",
       },
       {
         q: "Cosa succede dopo le 2 settimane?",
-        a: "Il tuo sito resta salvato. Aggiungi un metodo di pagamento per mantenerlo online con Starter ({starterPrice}/mese) oppure passa a Pro ({proPrice}/mese).",
+        a: "Il tuo sito resta salvato. Paga Starter ({starterPrice}/mese) o Pro ({proPrice}/mese) per mantenerlo online. Oggi puoi pagare in contanti; PayPal e carta arrivano presto.",
       },
       {
         q: "Posso usare il mio dominio?",
-        a: "Sì, con Pro. I siti Starter sono online su un indirizzo gratuito tuonome.appamora.com.",
+        a: "Sì, con Pro e Custom. Ogni sito ha anche un indirizzo gratuito tuonome.appamora.com. Il dominio lo compri da qualsiasi registrar e noi lo colleghiamo.",
       },
       {
         q: "Posso disdire quando voglio?",

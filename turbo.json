@@ -17,6 +17,9 @@
         "ADMIN_NOTIFY_EMAIL",
         "NEXT_PUBLIC_*",
         "VERCEL_ENV",
+        "VERCEL_API_TOKEN",
+        "VERCEL_PROJECT_ID",
+        "VERCEL_TEAM_ID",
         "VERCEL_PROJECT_PRODUCTION_URL"
       ],
       "cache": false

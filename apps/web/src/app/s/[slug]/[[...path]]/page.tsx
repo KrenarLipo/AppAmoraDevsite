@@ -5,6 +5,7 @@ import { ContactSection, CtaBand, heroImages, Hero, Highlights, Intro, PageBody,
 import { SiteFrame, themeStyle } from "@/components/site/site-frame";
 import { renderMarkdown } from "@/lib/markdown";
 import { mediaUrl } from "@/lib/settings/schema";
+import { SITES_DOMAIN, siteHome } from "@/lib/sites/address";
 import { CONTACT_SLUG, HOME_SLUG, pick } from "@/lib/sites/content";
 import { isSiteLanguage, type SiteLanguage } from "@/lib/sites/languages";
 import { getPublicSite, siteHref, type PublicSite } from "@/lib/sites/public";
@@ -43,11 +44,17 @@ export async function generateMetadata({ params }: { params: Params }): Promise<
   const title = page && page.slug !== HOME_SLUG ? `${pick(titles(page), language, fallback)} · ${site.content.brandName}` : site.content.brandName;
   const description = pick(site.content.hero.text, language, fallback);
   const own = site.content.slideshow[0] ?? site.content.logo;
+  // On its own host a site has one real address (its own domain first) and may be indexed.
+  const origin = SITES_DOMAIN ? (site.customDomain ? `https://${site.customDomain}` : siteHome(site.slug)) : null;
+
   return {
+    ...(origin && { metadataBase: new URL(origin) }),
+    robots: { index: Boolean(origin) && site.paid && !site.isSample, follow: true },
     title,
     description,
     icons: site.content.logo ? { icon: mediaUrl(site.content.logo) } : undefined,
     alternates: {
+      ...(origin && { canonical: siteHref(site, language, page?.slug ?? "") }),
       languages: Object.fromEntries(site.languages.map((l) => [l, siteHref(site, l, page?.slug ?? "")])),
     },
     openGraph: { title, description, siteName: site.content.brandName, images: [own ? mediaUrl(own) : heroImages(site)[0]!.src] },

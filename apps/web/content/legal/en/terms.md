@@ -21,7 +21,7 @@ You must give accurate information and keep your login details safe. You're resp
 
 ## 3. Plans, trial and payment
 
-- **Starter** comes with a **free {trialDays}-day trial**. We don't ask for a card when you sign up. You add one only when the trial ends and you decide to continue. Starter then costs **{starterPrice} per month**.
+- **Starter** comes with a **free {trialDays}-day trial**. We don't ask for a card when you sign up. You pay only when the trial ends and you decide to continue; today payment is in cash, and PayPal and card payments are coming soon. Starter then costs **{starterPrice} per month**.
 - **Pro** costs **{proPrice} per month**.
 - **Custom** plans are priced individually. [Contact us](/contact) for a quote.
 

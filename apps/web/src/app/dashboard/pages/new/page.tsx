@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { redirect } from "next/navigation";
 import { getDb } from "@appamora/db";
 import { requireClient } from "@/lib/client";
+import { siteHome } from "@/lib/sites/address";
 import { emptyPageTexts } from "@/lib/sites/content";
 import { PageEditor } from "../page-editor";
 
@@ -17,7 +18,7 @@ export default async function NewPage() {
       kind="normal"
       languages={ctx.site.content.languages.slice(0, ctx.limits.languages)}
       defaultLanguage={ctx.site.content.defaultLanguage}
-      siteUrl={`/s/${ctx.client.slug}`}
+      siteUrl={siteHome(ctx.client.slug)}
     />
   );
 }

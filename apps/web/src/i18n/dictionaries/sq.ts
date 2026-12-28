@@ -52,7 +52,7 @@ const sq: Dictionary = {
   // Questions on the home page (also FAQPage structured data). {starterPrice} and {proPrice} come from the settings.
   homeFaq: {
     title: "Pyetje për faqen tënde të internetit",
-    items: [{"q": "Sa kushton një faqe interneti?", "a": "Paketa Starter kushton {starterPrice} në muaj dhe Pro {proPrice} në muaj. Të dyja nisin me 2 javë provë falas, dhe të dhënat e pagesës i shton vetëm kur mbaron prova."}, {"q": "Sa kohë duhet për ndërtimin e faqes?", "a": "Zgjedh një shabllon, shton emrin, logon, fotot dhe kontaktet, dhe faqja është gati për t'u publikuar. Shumica e pronarëve e kanë versionin e parë po atë ditë."}, {"q": "A mund ta ndryshoj faqen vetë?", "a": "Po. Tekstet, fotot, faqet, ngjyrat dhe gjuhët i ndryshon nga një panel i thjeshtë, pa kod. Çdo ndryshim duket menjëherë në faqe."}, {"q": "A përfshihen domeni dhe hostimi?", "a": "Hostimi përfshihet. Faqja nis në një adresë falas si emrijot.appamora.com. Nëse ke domenin tënd, ta dorëzojmë faqen e përfunduar për të."}, {"q": "A mund të krijoj një faqe interneti falas?", "a": "Po, për 2 javë. Krijo faqen tënde të internetit falas me një nga shabllonet e gatshme dhe provoje pa kartë. Kur mbaron prova, vazhdon me Starter për {starterPrice} në muaj ose me Pro për {proPrice} në muaj."}, {"q": "Ku ndodheni?", "a": "AppAmora është një kompani për ndërtim faqesh interneti dhe software-i në Tiranë. Punojmë me biznese në gjithë Shqipërinë, në Itali dhe në Evropë, në shqip, italisht dhe anglisht."}, {"q": "A është faqja e mirë për SEO?", "a": "Çdo faqe ka titullin e vet, dhe teksti i faqes kryesore bëhet përshkrimi që tregon Google. Faqet janë të shpejta, punojnë mirë në telefon dhe mund të jenë në disa gjuhë. Për më shumë dukshmëri, shërbimi ynë AI SEO merret me fjalët kyçe dhe përmbajtjen."}],
+    items: [{"q": "Sa kushton një faqe interneti?", "a": "Paketa Starter kushton {starterPrice} në muaj dhe Pro {proPrice} në muaj. Të dyja nisin me 2 javë provë falas, dhe paguan vetëm nëse vazhdon pas provës."}, {"q": "Sa kohë duhet për ndërtimin e faqes?", "a": "Zgjedh një shabllon, shton emrin, logon, fotot dhe kontaktet, dhe faqja është gati për t'u publikuar. Shumica e pronarëve e kanë versionin e parë po atë ditë."}, {"q": "A mund ta ndryshoj faqen vetë?", "a": "Po. Tekstet, fotot, faqet, ngjyrat dhe gjuhët i ndryshon nga një panel i thjeshtë, pa kod. Çdo ndryshim duket menjëherë në faqe."}, {"q": "A përfshihen domeni dhe hostimi?", "a": "Hostimi përfshihet. Faqja nis në një adresë falas si emrijot.appamora.com. Nëse ke domenin tënd, ta dorëzojmë faqen e përfunduar për të."}, {"q": "A mund të krijoj një faqe interneti falas?", "a": "Po, për 2 javë. Krijo faqen tënde të internetit falas me një nga shabllonet e gatshme dhe provoje pa kartë. Kur mbaron prova, vazhdon me Starter për {starterPrice} në muaj ose me Pro për {proPrice} në muaj."}, {"q": "Ku ndodheni?", "a": "AppAmora është një kompani për ndërtim faqesh interneti dhe software-i në Tiranë. Punojmë me biznese në gjithë Shqipërinë, në Itali dhe në Evropë, në shqip, italisht dhe anglisht."}, {"q": "A është faqja e mirë për SEO?", "a": "Çdo faqe ka titullin e vet, dhe teksti i faqes kryesore bëhet përshkrimi që tregon Google. Faqet janë të shpejta, punojnë mirë në telefon dhe mund të jenë në disa gjuhë. Për më shumë dukshmëri, shërbimi ynë AI SEO merret me fjalët kyçe dhe përmbajtjen."}],
   },
   nav: {
     services: "Shërbimet",
@@ -76,7 +76,7 @@ const sq: Dictionary = {
       "Ndërtoje vetë faqen tënde me një faqe interneti të gatshme, falas për 2 javë, ose zgjidh paketën me porosi dhe e ndërtojmë ne. Zhvillojmë edhe agjentë AI që u përgjigjen klientëve, marrin rezervime dhe kryejnë punët e përsëritura.",
     primaryCta: "Provoje falas për 2 javë",
     secondaryCta: "Shiko shërbimet",
-    perks: ["2 javë falas", "English · Italiano · Shqip", "Online për pak minuta"],
+    perks: ["2 javë falas", "English · Italiano · Shqip", "Ta hapim ne llogarinë"],
     mock: {
       dashboard: "Paneli",
       slideshow: "Slideshow",
@@ -225,7 +225,7 @@ const sq: Dictionary = {
       { title: "5 gjuhë", body: "EN, IT, SQ, DE, FR — dy me Starter, të pesat me Pro." },
       { title: "Formulari i abonimit", body: "Çdo regjistrim shfaqet në listën e panelit tënd." },
       { title: "Ngjyra dhe fonte", body: "Ndrysho stilin e gjithë faqes nga Cilësimet." },
-      { title: "Adresa jote", body: "Një nëndomen falas, ose ta dorëzojmë faqen për domenin tënd." },
+      { title: "Adresa jote", body: "Një nëndomen falas, ose domeni yt me Pro dhe Custom." },
     ],
   },
   templates: {
@@ -242,6 +242,7 @@ const sq: Dictionary = {
       "Çdo shabllon vjen me slideshow, faqe shumëgjuhëshe, formular abonimi dhe kontroll të plotë mbi ngjyrat dhe fontet. Zgjidh një dhe bëje tëndin.",
     comingSoon: "Zgjidh shabllonin që të pëlqen dhe na dërgo një kërkesë: ne të hapim llogarinë dhe ti nis me 2 javë falas.",
     waitlist: "Kërko faqen tënde",
+    examples: { title: "Shiko shembuj realë", body: "Hapi, shfletoji dhe pastaj zgjidh tënden.", samplesTitle: "Faqe shembull me paketat tona", plan: "Paketa {plan}", open: "Hap faqen" },
   },
   steps: {
     eyebrow: "Si funksionon",
@@ -249,8 +250,8 @@ const sq: Dictionary = {
     stepLabel: "Hapi",
     items: [
       {
-        title: "Regjistrohu dhe zgjidh një shabllon",
-        body: "Krijo llogarinë me email ose Google dhe zgjidh dizajnin që i përshtatet biznesit tënd.",
+        title: "Zgjidh një shabllon dhe dërgo kërkesën",
+        body: "Zgjidh dizajnin që i përshtatet biznesit tënd dhe na trego emrin. Ne hapim llogarinë dhe të dërgojmë të dhënat e hyrjes.",
       },
       {
         title: "Ndrysho nga paneli",
@@ -258,14 +259,14 @@ const sq: Dictionary = {
       },
       {
         title: "Dil online",
-        body: "Publiko në emrijot.appamora.com, ose merr faqen e përfunduar për domenin tënd.",
+        body: "Publiko në emrijot.appamora.com. Me Pro dhe Custom mund të lidhësh domenin tënd.",
       },
     ],
   },
   pricing: {
     eyebrow: "Çmimet",
     title: "Paketat e faqes së internetit: provoje falas për 2 javë.",
-    subtitle: "Nuk të duhet kartë për të filluar. Të dhënat e pagesës i shton vetëm kur mbaron prova.",
+    subtitle: "Nuk të duhet kartë për të filluar. Paguan vetëm nëse vazhdon pas provës, për momentin me para në dorë; pagesa me PayPal dhe kartë vjen së shpejti.",
     perMonth: "në muaj",
     mostPopular: "Më i zgjedhuri",
     plans: {
@@ -292,7 +293,7 @@ const sq: Dictionary = {
           "Pa shenjën AppAmora",
           "3 hyrje për ekipin",
           "Mbështetje me përparësi + 1 orë ndryshime në muaj",
-          "Domeni yt (së shpejti)",
+          "Domeni yt",
         ],
       },
       custom: {
@@ -301,7 +302,7 @@ const sq: Dictionary = {
         price: "Me porosi",
         priceNote: "Çmimi sipas kërkesës",
         cta: "Na kontakto",
-        features: ["Faqja jote e ndërtuar nga ne", "Agjent AI sipas porosisë", "Softuer me porosi ose dyqan online", "Auditim dhe plan AI SEO", "Mbështetje e dedikuar"],
+        features: ["Faqja jote e ndërtuar nga ne", "Domeni yt", "Agjent AI sipas porosisë", "Softuer me porosi ose dyqan online", "Auditim dhe plan AI SEO", "Mbështetje e dedikuar"],
       },
     },
     faqTitle: "Pyetje",
@@ -312,15 +313,15 @@ const sq: Dictionary = {
       },
       {
         q: "A më duhet kartë për të nisur provën?",
-        a: "Jo. Mund ta përdorësh AppAmora për {trialDays} ditë pa të dhëna pagese. Të kërkojmë kartë vetëm kur mbaron prova dhe vendos të vazhdosh.",
+        a: "Jo. Mund ta përdorësh AppAmora për {trialDays} ditë pa të dhëna pagese. Paguan vetëm kur mbaron prova dhe vendos të vazhdosh, për momentin me para në dorë; PayPal dhe karta vijnë së shpejti.",
       },
       {
         q: "Çfarë ndodh pas 2 javëve?",
-        a: "Faqja jote mbetet e ruajtur. Shto një mënyrë pagese për ta mbajtur online me Starter ({starterPrice}/muaj) ose kalo në Pro ({proPrice}/muaj).",
+        a: "Faqja jote mbetet e ruajtur. Paguaj Starter ({starterPrice}/muaj) ose Pro ({proPrice}/muaj) për ta mbajtur online. Sot mund të paguash me para në dorë; PayPal dhe karta vijnë së shpejti.",
       },
       {
         q: "A mund të përdor domenin tim?",
-        a: "Po, me Pro. Faqet Starter janë online në një adresë falas emrijot.appamora.com.",
+        a: "Po, me Pro dhe Custom. Çdo faqe ka edhe një adresë falas emrijot.appamora.com. Domenin e blen te cilido regjistrues dhe ne e lidhim.",
       },
       {
         q: "A mund ta anuloj kur të dua?",

@@ -1,6 +1,7 @@
 import { getDb } from "@appamora/db";
 import type { Metadata } from "next";
 import Link from "next/link";
+import { siteAddress, siteHome } from "@/lib/sites/address";
 import { notFound } from "next/navigation";
 import { requireAdmin } from "@/lib/admin";
 import { accountState, describeState, effectiveLimits, formatDay, planNames, toneClasses } from "@/lib/plans";
@@ -42,6 +43,10 @@ export default async function ClientPage({ params }: PageProps<"/admin/clients/[
           <span className="rounded-md bg-sand px-2 py-1 font-mono text-[11px] uppercase">{planNames[client.plan]}</span>
           <span className={`rounded-md px-2 py-1 text-xs font-semibold ${toneClasses[status.tone]}`}>{status.label}</span>
         </div>
+        <p className="text-sm text-muted">
+          {siteAddress(client.slug)}
+          {client.customDomain && ` · own domain: ${client.customDomain}`}
+        </p>
         <div className="flex flex-wrap gap-2 pt-2">
           <form action={viewAs}>
             <button type="submit" className="flex h-11 items-center rounded-[10px] bg-ink px-5 font-semibold text-paper hover:bg-panel">
@@ -49,7 +54,7 @@ export default async function ClientPage({ params }: PageProps<"/admin/clients/[
             </button>
           </form>
           <a
-            href={`/s/${client.slug}`}
+            href={siteHome(client.slug)}
             target="_blank"
             rel="noopener"
             className="flex h-11 items-center rounded-[10px] border border-line-strong bg-white px-5 font-semibold hover:border-ink"

@@ -62,7 +62,7 @@ const it: LandingCopy = {
         },
         {
           "q": "Dominio e hosting sono inclusi?",
-          "a": "L'hosting è incluso. Il sito parte da un indirizzo gratuito come tuonome.appamora.com. Se hai un dominio tuo, ti consegniamo il sito finito per quello."
+          "a": "L'hosting è incluso. Il sito parte da un indirizzo gratuito come tuonome.appamora.com. Con Pro e Custom puoi anche collegare un dominio tuo."
         },
         {
           "q": "Posso mostrare il mio portfolio?",
@@ -117,7 +117,7 @@ const it: LandingCopy = {
         },
         {
           "q": "Dominio e hosting sono inclusi?",
-          "a": "L'hosting è incluso. Il sito parte da un indirizzo gratuito come tuonome.appamora.com. Se hai un dominio tuo, ti consegniamo il sito finito per quello."
+          "a": "L'hosting è incluso. Il sito parte da un indirizzo gratuito come tuonome.appamora.com. Con Pro e Custom puoi anche collegare un dominio tuo."
         },
         {
           "q": "I clienti possono prenotare un tavolo online?",
@@ -172,7 +172,7 @@ const it: LandingCopy = {
         },
         {
           "q": "Dominio e hosting sono inclusi?",
-          "a": "L'hosting è incluso. Il sito parte da un indirizzo gratuito come tuonome.appamora.com. Se hai un dominio tuo, ti consegniamo il sito finito per quello."
+          "a": "L'hosting è incluso. Il sito parte da un indirizzo gratuito come tuonome.appamora.com. Con Pro e Custom puoi anche collegare un dominio tuo."
         },
         {
           "q": "I clienti possono prenotare un appuntamento online?",
@@ -227,7 +227,7 @@ const it: LandingCopy = {
         },
         {
           "q": "Dominio e hosting sono inclusi?",
-          "a": "L'hosting è incluso. Il sito parte da un indirizzo gratuito come tuonome.appamora.com. Se hai un dominio tuo, ti consegniamo il sito finito per quello."
+          "a": "L'hosting è incluso. Il sito parte da un indirizzo gratuito come tuonome.appamora.com. Con Pro e Custom puoi anche collegare un dominio tuo."
         },
         {
           "q": "Posso pubblicare articoli o aggiornamenti normativi?",
@@ -282,7 +282,7 @@ const it: LandingCopy = {
         },
         {
           "q": "Dominio e hosting sono inclusi?",
-          "a": "L'hosting è incluso. Il sito parte da un indirizzo gratuito come tuonome.appamora.com. Se hai un dominio tuo, ti consegniamo il sito finito per quello."
+          "a": "L'hosting è incluso. Il sito parte da un indirizzo gratuito come tuonome.appamora.com. Con Pro e Custom puoi anche collegare un dominio tuo."
         },
         {
           "q": "I clienti possono pagare online?",
@@ -337,7 +337,7 @@ const it: LandingCopy = {
         },
         {
           "q": "Dominio e hosting sono inclusi?",
-          "a": "L'hosting è incluso. Il sito parte da un indirizzo gratuito come tuonome.appamora.com. Se hai un dominio tuo, ti consegniamo il sito finito per quello."
+          "a": "L'hosting è incluso. Il sito parte da un indirizzo gratuito come tuonome.appamora.com. Con Pro e Custom puoi anche collegare un dominio tuo."
         },
         {
           "q": "Gli iscritti possono prenotare i corsi online?",

@@ -21,7 +21,7 @@ Duhet të japësh informacion të saktë dhe t'i ruash të dhënat e hyrjes. Je 
 
 ## 3. Planet, prova dhe pagesa
 
-- **Starter** vjen me një **provë falas {trialDays}-ditore**. Nuk të kërkojmë kartë kur regjistrohesh: e shton vetëm në fund të provës, nëse vendos të vazhdosh. Pas kësaj Starter kushton **{starterPrice} në muaj**.
+- **Starter** vjen me një **provë falas {trialDays}-ditore**. Nuk të kërkojmë kartë kur regjistrohesh: paguan vetëm në fund të provës, nëse vendos të vazhdosh; sot pagesa bëhet me para në dorë, ndërsa PayPal dhe karta vijnë së shpejti. Pas kësaj Starter kushton **{starterPrice} në muaj**.
 - **Pro** kushton **{proPrice} në muaj**.
 - Planet **Custom** kanë çmim individual. [Na kontakto](/contact) për një ofertë.
 

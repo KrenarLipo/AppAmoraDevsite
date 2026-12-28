@@ -20,6 +20,7 @@ type Strings = {
   hours: string;
   whatsapp: string;
   madeWith: string;
+  sample: string;
   offlineTitle: string;
   offlineBody: string;
   notFound: string;
@@ -33,6 +34,7 @@ export const siteStrings: Record<SiteLanguage, Strings> = {
     invalid: "Please fill in your name, a valid email and a message.", subscribe: "Subscribe",
     subscribed: "Thank you for subscribing!", emailPlaceholder: "Your email", phone: "Phone", address: "Address",
     hours: "Opening hours", whatsapp: "Chat on WhatsApp", madeWith: "Made with AppAmora",
+    sample: "Sample website. The business is invented. Made by",
     offlineTitle: "This website is temporarily unavailable", offlineBody: "Please check back soon.",
     notFound: "Page not found", backHome: "Back to the home page",
   },
@@ -42,6 +44,7 @@ export const siteStrings: Record<SiteLanguage, Strings> = {
     invalid: "Inserisci nome, un'email valida e un messaggio.", subscribe: "Iscriviti",
     subscribed: "Grazie per l'iscrizione!", emailPlaceholder: "La tua email", phone: "Telefono", address: "Indirizzo",
     hours: "Orari di apertura", whatsapp: "Scrivici su WhatsApp", madeWith: "Creato con AppAmora",
+    sample: "Sito di esempio. L'attività è inventata. Realizzato da",
     offlineTitle: "Questo sito è temporaneamente non disponibile", offlineBody: "Torna a trovarci presto.",
     notFound: "Pagina non trovata", backHome: "Torna alla home",
   },
@@ -51,6 +54,7 @@ export const siteStrings: Record<SiteLanguage, Strings> = {
     invalid: "Plotësoni emrin, një email të vlefshëm dhe mesazhin.", subscribe: "Abonohu",
     subscribed: "Faleminderit që u abonuat!", emailPlaceholder: "Email-i juaj", phone: "Telefoni", address: "Adresa",
     hours: "Orari", whatsapp: "Na shkruani në WhatsApp", madeWith: "Krijuar me AppAmora",
+    sample: "Faqe shembull. Biznesi është i sajuar. Ndërtuar nga",
     offlineTitle: "Kjo faqe nuk është e disponueshme përkohësisht", offlineBody: "Ju lutemi kthehuni së shpejti.",
     notFound: "Faqja nuk u gjet", backHome: "Kthehu në kryefaqe",
   },
@@ -60,6 +64,7 @@ export const siteStrings: Record<SiteLanguage, Strings> = {
     invalid: "Bitte geben Sie Ihren Namen, eine gültige E-Mail und eine Nachricht ein.", subscribe: "Abonnieren",
     subscribed: "Danke für Ihr Abonnement!", emailPlaceholder: "Ihre E-Mail", phone: "Telefon", address: "Adresse",
     hours: "Öffnungszeiten", whatsapp: "Auf WhatsApp schreiben", madeWith: "Erstellt mit AppAmora",
+    sample: "Beispielseite. Das Unternehmen ist erfunden. Erstellt von",
     offlineTitle: "Diese Website ist vorübergehend nicht verfügbar", offlineBody: "Bitte schauen Sie bald wieder vorbei.",
     notFound: "Seite nicht gefunden", backHome: "Zur Startseite",
   },
@@ -69,6 +74,7 @@ export const siteStrings: Record<SiteLanguage, Strings> = {
     invalid: "Indiquez votre nom, un e-mail valide et un message.", subscribe: "S'abonner",
     subscribed: "Merci pour votre inscription !", emailPlaceholder: "Votre e-mail", phone: "Téléphone", address: "Adresse",
     hours: "Horaires d'ouverture", whatsapp: "Écrire sur WhatsApp", madeWith: "Créé avec AppAmora",
+    sample: "Site d'exemple. L'entreprise est fictive. Réalisé par",
     offlineTitle: "Ce site est temporairement indisponible", offlineBody: "Revenez bientôt.",
     notFound: "Page introuvable", backHome: "Retour à l'accueil",
   },
