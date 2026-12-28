@@ -57,7 +57,7 @@ export const defaultSiteInfo: SiteInfo = {
   contact: { email: "klipo90@gmail.com", phone: "+355 68 608 5235" },
   social: {
     instagram: "https://www.instagram.com/theaideveloper2026",
-    tiktok: "https://www.tiktok.com/@aicreator6666",
+    tiktok: "https://www.tiktok.com/@appamora.com/",
     facebook: "",
     linkedin: "",
     youtube: "",
