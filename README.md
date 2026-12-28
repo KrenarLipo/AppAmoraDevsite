@@ -1,6 +1,6 @@
 # AppAmora
 
-The AppAmora platform: AI Agents, Vibe Coding and AI SEO for small businesses — plus a no-code website builder (coming in phase 2).
+The AppAmora platform for small and medium businesses: a website builder for clients, AI agents and AI SEO, with custom software as a further service.
 
 ## Structure
 
@@ -11,7 +11,7 @@ packages/
   db/           Prisma 7 + PostgreSQL schema and client (@appamora/db)
 ```
 
-Managed with **pnpm** workspaces and **Turborepo**. Future products (builder dashboard, SEO tools, creator tools) go in `apps/` and share `packages/`.
+Managed with **pnpm** workspaces and **Turborepo**. Future products (SEO tools, creator tools) go in `apps/` and share `packages/`.
 
 ## Set up on a new computer (Ubuntu/Debian)
 
@@ -33,7 +33,9 @@ git pull                 # new packages and database changes are applied automat
 pnpm db:pull-online      # optional: replace local data with a fresh copy of the online database
 ```
 
-Settings files (`apps/web/.env.local`, `packages/db/.env*`) are never in git. Each computer gets its own; copy keys you need (Google, PayPal) by hand.
+Settings files (`apps/web/.env.local`, `packages/db/.env*`, `.env.vercel.local`) are never in git. Each computer gets its own; copy the keys you need (Google, PayPal, email, Neon) by hand, over a private channel. Anything else outside the repository (notes, logins files) has to be copied separately.
+
+Client websites open at `http://localhost:3000/s/<name>` locally. To try subdomains, set `NEXT_PUBLIC_SITES_DOMAIN="localhost:3000"` and open `http://<name>.localhost:3000`.
 
 ## Getting started
 
@@ -88,7 +90,7 @@ The admin area lives at `/admin`; you log in on the site itself at `/en/login` (
 - **Messages**: inbox for contact-form and waitlist messages.
 - **Images**: logo (plus an optional version for dark backgrounds), social share image, homepage hero and About photo. Uploads are stored in the database (so `pnpm db:export` includes them), re-encoded to WebP and stripped of metadata such as GPS location. Served from `/media/<id>`.
 - **Blog**: write, translate and publish posts (see [Blog](#blog)).
-- **Site settings**: contact email and phone, social links (empty ones are hidden), prices and free-trial length, and the company details used in the Privacy Policy and Terms.
+- **Site settings**: contact email and phone, social links (empty ones are hidden), prices and free-trial length, and the company details used in the Privacy Policy and Terms. Until you save here, the site uses the defaults in `apps/web/src/lib/settings/site-info.ts`; after you save, the saved values win.
 - **Menus**: header links and footer columns, with text in EN / IT / SQ. Without saved changes the site uses the built-in menus.
 
 Saved images and menus are cached on the public site and refreshed instantly on save (`updateTag`).
@@ -140,12 +142,18 @@ Production runs on Vercel (region `fra1`, Frankfurt) with a Neon database in `eu
 3. **Domain (GoDaddy)** — in Vercel add `appamora.com` and `www.appamora.com` (redirecting `www` to the main domain), then in GoDaddy DNS set the records Vercel shows.
 4. **Client subdomains and domains** — in this order:
    1. Apply new migrations to the online database (`pnpm db:deploy`) **before** deploying code that needs them.
-   2. GoDaddy DNS: add a `CNAME` record, name `*`, pointing to the value Vercel shows for a subdomain (e.g. `cname.vercel-dns-0.com`). Other records, including mail, stay as they are.
+   2. GoDaddy DNS: add a `CNAME` record, name `*`, pointing to the value Vercel shows for a subdomain (e.g. `cname.vercel-dns.com`). Other records, including mail, stay as they are.
    3. Vercel environment variables: `NEXT_PUBLIC_SITES_DOMAIN=appamora.com`, `VERCEL_API_TOKEN`, `VERCEL_PROJECT_ID`, and `VERCEL_TEAM_ID` for a team.
    4. Redeploy **without the build cache**, so the new domain setting is picked up.
    5. Existing clients: open each in the admin and press save, which registers `<name>.appamora.com` with Vercel.
 
-## Before launch
+## SEO
 
-- Replace the `[YOUR STORY …]` placeholder on the About page (all three dictionaries).
+- Every public page has its own title, description, canonical address and language alternates; `apps/web/src/app/sitemap.ts` lists them. Industry landing pages live in `apps/web/src/i18n/landings/`.
+- Keep one page per search phrase: two pages aimed at the same phrase compete with each other.
+- After adding or changing pages, use **URL Inspection → Request indexing** in Google Search Console.
+- Client sites are hidden from search during the trial and for samples; a paid client site can appear.
+
+## To do
+
 - Have a native speaker review the Albanian and Italian copy.
