@@ -5,6 +5,7 @@ import { sendEmail } from "./email";
 import { accountState, planNames } from "./plans";
 import { readSiteInfoForEdit } from "./settings/admin";
 import { siteConfig } from "./site";
+import { siteHome } from "./sites/address";
 
 // Records what clients do and emails about it:
 // - the admin, about every client's website changes and payments;
@@ -62,7 +63,7 @@ async function clientInfo(clientId: string) {
   if (!client) return null;
   const language = (client.site?.content as { defaultLanguage?: string } | null)?.defaultLanguage;
   const lang: Lang = language === "it" || language === "sq" ? language : "en";
-  return { client, emails: client.users.map((u) => u.email), lang, siteUrl: `${siteConfig.url}/s/${client.slug}` };
+  return { client, emails: client.users.map((u) => u.email), lang, siteUrl: new URL(siteHome(client.slug), siteConfig.url).href };
 }
 
 /** Logs a website change and, after the response is sent, emails about it (grouped). */

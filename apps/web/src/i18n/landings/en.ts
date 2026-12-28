@@ -62,7 +62,7 @@ const en = {
         },
         {
           "q": "Do I get a domain and hosting?",
-          "a": "Hosting is included. Your site starts on a free address like yourname.appamora.com. If you have your own domain, we deliver the finished site for it."
+          "a": "Hosting is included. Your site starts on a free address like yourname.appamora.com. On Pro and Custom you can also connect a domain you own."
         },
         {
           "q": "Can I show my portfolio?",
@@ -117,7 +117,7 @@ const en = {
         },
         {
           "q": "Do I get a domain and hosting?",
-          "a": "Hosting is included. Your site starts on a free address like yourname.appamora.com. If you have your own domain, we deliver the finished site for it."
+          "a": "Hosting is included. Your site starts on a free address like yourname.appamora.com. On Pro and Custom you can also connect a domain you own."
         },
         {
           "q": "Can guests book a table online?",
@@ -172,7 +172,7 @@ const en = {
         },
         {
           "q": "Do I get a domain and hosting?",
-          "a": "Hosting is included. Your site starts on a free address like yourname.appamora.com. If you have your own domain, we deliver the finished site for it."
+          "a": "Hosting is included. Your site starts on a free address like yourname.appamora.com. On Pro and Custom you can also connect a domain you own."
         },
         {
           "q": "Can clients book an appointment online?",
@@ -227,7 +227,7 @@ const en = {
         },
         {
           "q": "Do I get a domain and hosting?",
-          "a": "Hosting is included. Your site starts on a free address like yourname.appamora.com. If you have your own domain, we deliver the finished site for it."
+          "a": "Hosting is included. Your site starts on a free address like yourname.appamora.com. On Pro and Custom you can also connect a domain you own."
         },
         {
           "q": "Can I publish articles or legal updates?",
@@ -282,7 +282,7 @@ const en = {
         },
         {
           "q": "Do I get a domain and hosting?",
-          "a": "Hosting is included. Your site starts on a free address like yourname.appamora.com. If you have your own domain, we deliver the finished site for it."
+          "a": "Hosting is included. Your site starts on a free address like yourname.appamora.com. On Pro and Custom you can also connect a domain you own."
         },
         {
           "q": "Can customers pay online?",
@@ -337,7 +337,7 @@ const en = {
         },
         {
           "q": "Do I get a domain and hosting?",
-          "a": "Hosting is included. Your site starts on a free address like yourname.appamora.com. If you have your own domain, we deliver the finished site for it."
+          "a": "Hosting is included. Your site starts on a free address like yourname.appamora.com. On Pro and Custom you can also connect a domain you own."
         },
         {
           "q": "Can members book classes online?",

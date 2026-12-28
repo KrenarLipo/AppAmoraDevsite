@@ -3,6 +3,7 @@ import { getDb, Prisma, type Plan } from "@appamora/db";
 import { hashPassword } from "better-auth/crypto";
 import { z } from "zod";
 import type { TemplateId } from "./catalog";
+import { isReservedSlug } from "./sites/address";
 import { defaultPages, defaultSiteContent } from "./sites/content";
 import { siteLanguages } from "./sites/languages";
 import { templateOrder } from "./sites/templates";
@@ -33,7 +34,8 @@ export function generatePassword(): string {
 
 export const newClientSchema = z.object({
   businessName: z.string().trim().min(1, "Add the business name").max(80),
-  slug: z.string().trim().min(2, "Add a web address").max(60).regex(CLIENT_SLUG_PATTERN, "Use lowercase letters, numbers and dashes"),
+  slug: z.string().trim().min(2, "Add a web address").max(60).regex(CLIENT_SLUG_PATTERN, "Use lowercase letters, numbers and dashes")
+    .refine((slug) => !isReservedSlug(slug), "This web address is reserved"),
   contactName: z.string().trim().min(1, "Add the contact person's name").max(120),
   email: z.email("Enter a valid email address").max(200),
   plan: z.enum(["TRIAL", "STARTER", "PRO", "CUSTOM"]),

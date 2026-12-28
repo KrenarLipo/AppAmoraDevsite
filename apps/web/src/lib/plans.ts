@@ -16,13 +16,15 @@ export type PlanLimits = {
   /** "Made with AppAmora" badge on the site. */
   badge: boolean;
   logins: number;
+  /** The client can use their own domain name. */
+  customDomain: boolean;
 };
 
 export const planLimits: Record<Plan, PlanLimits> = {
-  TRIAL: { templates: 3, pages: 3, languages: 1, design: false, slideshow: false, subscribers: false, whatsapp: false, badge: true, logins: 1 },
-  STARTER: { templates: 6, pages: 6, languages: 2, design: true, slideshow: true, subscribers: true, whatsapp: true, badge: true, logins: 1 },
-  PRO: { templates: 6, pages: 50, languages: 5, design: true, slideshow: true, subscribers: true, whatsapp: true, badge: false, logins: 3 },
-  CUSTOM: { templates: 6, pages: 50, languages: 5, design: true, slideshow: true, subscribers: true, whatsapp: true, badge: false, logins: 3 },
+  TRIAL: { templates: 3, pages: 3, languages: 1, design: false, slideshow: false, subscribers: false, whatsapp: false, badge: true, logins: 1, customDomain: false },
+  STARTER: { templates: 6, pages: 6, languages: 2, design: true, slideshow: true, subscribers: true, whatsapp: true, badge: true, logins: 1, customDomain: false },
+  PRO: { templates: 6, pages: 50, languages: 5, design: true, slideshow: true, subscribers: true, whatsapp: true, badge: false, logins: 3, customDomain: true },
+  CUSTOM: { templates: 6, pages: 50, languages: 5, design: true, slideshow: true, subscribers: true, whatsapp: true, badge: false, logins: 3, customDomain: true },
 };
 
 export const planNames: Record<Plan, string> = { TRIAL: "Free trial", STARTER: "Starter", PRO: "Pro", CUSTOM: "Custom" };

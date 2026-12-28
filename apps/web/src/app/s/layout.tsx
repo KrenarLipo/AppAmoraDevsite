@@ -3,7 +3,7 @@ import { siteFontVariables } from "@/lib/sites/fonts";
 import "../globals.css";
 
 export const metadata: Metadata = {
-  // Until clients' sites move to their own subdomains, keep them out of search results.
+  // Out of search by default; a paid site on its own host allows it (see its page).
   robots: { index: false, follow: true },
 };
 

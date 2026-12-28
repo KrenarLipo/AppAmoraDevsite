@@ -9,7 +9,9 @@ import { requireAdmin } from "@/lib/admin";
 import { VIEW_AS_COOKIE } from "@/lib/client";
 import { addClientLogin, CLIENT_SLUG_PATTERN, createClientAccount, newClientSchema, resetClientPassword } from "@/lib/clients-admin";
 import { completePayment } from "@/lib/payments";
+import { isReservedSlug } from "@/lib/sites/address";
 import { siteTag } from "@/lib/sites/public";
+import { addSubdomain, removeCustomDomain, removeSubdomain } from "@/lib/vercel";
 
 type Errors = { ok: false; error: string };
 
@@ -31,6 +33,8 @@ export async function createClient(input: unknown): Promise<{ ok: true; clientId
   if (!parsed.success) return { ok: false, error: firstIssue(parsed.error) };
   try {
     const { clientId, password } = await createClientAccount(parsed.data);
+    await addSubdomain(parsed.data.slug);
+    updateTag(siteTag(parsed.data.slug));
     refresh();
     return { ok: true, clientId, email: parsed.data.email.toLowerCase(), password };
   } catch (error) {
@@ -57,8 +61,9 @@ export async function updateClient(id: string, input: unknown): Promise<{ ok: tr
   if (!parsed.success) return { ok: false, error: firstIssue(parsed.error) };
   const data = parsed.data;
   const db = getDb();
-  const before = await db.client.findUnique({ where: { id }, select: { slug: true } });
+  const before = await db.client.findUnique({ where: { id }, select: { slug: true, customDomain: true } });
   if (!before) return { ok: false, error: "This client no longer exists." };
+  if (data.slug !== before.slug && isReservedSlug(data.slug)) return { ok: false, error: "This web address is reserved." };
   try {
     await db.client.update({
       where: { id },
@@ -77,8 +82,12 @@ export async function updateClient(id: string, input: unknown): Promise<{ ok: tr
     if (isUniqueError(error, "slug")) return { ok: false, error: "Another client already uses this web address." };
     throw error;
   }
+  if (data.slug !== before.slug) await removeSubdomain(before.slug);
+  // Safe to repeat, so saving also retries an address that failed to register.
+  await addSubdomain(data.slug);
   updateTag(siteTag(before.slug));
   updateTag(siteTag(data.slug));
+  if (before.customDomain) updateTag(siteTag(before.customDomain));
   refresh();
   return { ok: true };
 }
@@ -179,6 +188,11 @@ export async function deleteClient(id: string) {
     db.client.delete({ where: { id } }),
     db.media.deleteMany({ where: { id: { in: [...mediaIds] } } }),
   ]);
+  await removeSubdomain(client.slug);
+  if (client.customDomain) {
+    await removeCustomDomain(client.customDomain);
+    updateTag(siteTag(client.customDomain));
+  }
   updateTag(siteTag(client.slug));
   redirect("/admin/clients");
 }

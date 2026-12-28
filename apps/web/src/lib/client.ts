@@ -24,6 +24,7 @@ export type ClientContext = {
     id: string;
     name: string;
     slug: string;
+    customDomain: string | null;
     plan: "TRIAL" | "STARTER" | "PRO" | "CUSTOM";
     trialEndsAt: Date;
     paidUntil: Date | null;
@@ -71,6 +72,7 @@ export const requireClient = cache(async (): Promise<ClientContext> => {
       id: client.id,
       name: client.name,
       slug: client.slug,
+      customDomain: client.customDomain,
       plan: client.plan,
       trialEndsAt: client.trialEndsAt,
       paidUntil: client.paidUntil,

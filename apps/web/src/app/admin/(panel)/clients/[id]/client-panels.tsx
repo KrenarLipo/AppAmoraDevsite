@@ -48,7 +48,7 @@ export function ClientEditForm({ clientId, initial }: { clientId: string; initia
           <input value={values.name} onChange={(e) => set({ name: e.target.value })} className={inputClass} />
         </label>
         <label className="flex flex-col gap-1.5 text-sm font-medium">
-          Website address (/s/…)
+          Website address (name part)
           <input value={values.slug} onChange={(e) => set({ slug: e.target.value.toLowerCase() })} className={inputClass} />
         </label>
         <label className="flex flex-col gap-1.5 text-sm font-medium">

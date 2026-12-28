@@ -62,7 +62,7 @@ const sq: LandingCopy = {
         },
         {
           "q": "A përfshihen domeni dhe hostimi?",
-          "a": "Hostimi përfshihet. Faqja nis në një adresë falas si emrijot.appamora.com. Nëse ke domenin tënd, ta dorëzojmë faqen e përfunduar për të."
+          "a": "Hostimi përfshihet. Faqja nis në një adresë falas si emrijot.appamora.com. Me Pro dhe Custom mund të lidhësh edhe domenin tënd."
         },
         {
           "q": "A mund ta tregoj portofolin tim?",
@@ -117,7 +117,7 @@ const sq: LandingCopy = {
         },
         {
           "q": "A përfshihen domeni dhe hostimi?",
-          "a": "Hostimi përfshihet. Faqja nis në një adresë falas si emrijot.appamora.com. Nëse ke domenin tënd, ta dorëzojmë faqen e përfunduar për të."
+          "a": "Hostimi përfshihet. Faqja nis në një adresë falas si emrijot.appamora.com. Me Pro dhe Custom mund të lidhësh edhe domenin tënd."
         },
         {
           "q": "A mund të rezervojnë klientët online?",
@@ -172,7 +172,7 @@ const sq: LandingCopy = {
         },
         {
           "q": "A përfshihen domeni dhe hostimi?",
-          "a": "Hostimi përfshihet. Faqja nis në një adresë falas si emrijot.appamora.com. Nëse ke domenin tënd, ta dorëzojmë faqen e përfunduar për të."
+          "a": "Hostimi përfshihet. Faqja nis në një adresë falas si emrijot.appamora.com. Me Pro dhe Custom mund të lidhësh edhe domenin tënd."
         },
         {
           "q": "A mund të rezervojnë klientët takim online?",
@@ -227,7 +227,7 @@ const sq: LandingCopy = {
         },
         {
           "q": "A përfshihen domeni dhe hostimi?",
-          "a": "Hostimi përfshihet. Faqja nis në një adresë falas si emrijot.appamora.com. Nëse ke domenin tënd, ta dorëzojmë faqen e përfunduar për të."
+          "a": "Hostimi përfshihet. Faqja nis në një adresë falas si emrijot.appamora.com. Me Pro dhe Custom mund të lidhësh edhe domenin tënd."
         },
         {
           "q": "A mund të publikoj artikuj ose njoftime ligjore?",
@@ -282,7 +282,7 @@ const sq: LandingCopy = {
         },
         {
           "q": "A përfshihen domeni dhe hostimi?",
-          "a": "Hostimi përfshihet. Faqja nis në një adresë falas si emrijot.appamora.com. Nëse ke domenin tënd, ta dorëzojmë faqen e përfunduar për të."
+          "a": "Hostimi përfshihet. Faqja nis në një adresë falas si emrijot.appamora.com. Me Pro dhe Custom mund të lidhësh edhe domenin tënd."
         },
         {
           "q": "A mund të paguajnë klientët online?",
@@ -337,7 +337,7 @@ const sq: LandingCopy = {
         },
         {
           "q": "A përfshihen domeni dhe hostimi?",
-          "a": "Hostimi përfshihet. Faqja nis në një adresë falas si emrijot.appamora.com. Nëse ke domenin tënd, ta dorëzojmë faqen e përfunduar për të."
+          "a": "Hostimi përfshihet. Faqja nis në një adresë falas si emrijot.appamora.com. Me Pro dhe Custom mund të lidhësh edhe domenin tënd."
         },
         {
           "q": "A mund të rezervojnë anëtarët klasa online?",

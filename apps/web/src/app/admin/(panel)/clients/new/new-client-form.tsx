@@ -1,5 +1,6 @@
 "use client";
 
+import { SITES_DOMAIN } from "@/lib/sites/address";
 import Link from "next/link";
 import { useState, useTransition } from "react";
 import { siteLanguageNames, siteLanguages, type SiteLanguage } from "@/lib/sites/languages";
@@ -92,7 +93,7 @@ export function NewClientForm({ trialDays }: { trialDays: number }) {
         <label className="flex flex-col gap-1.5 text-sm font-medium">
           Website address
           <div className="flex items-center rounded-[10px] border border-line-strong bg-cream focus-within:border-ink">
-            <span className="pl-3 text-sm text-muted">/s/</span>
+            <span className="pl-3 text-sm text-muted">{SITES_DOMAIN ? "https://" : "/s/"}</span>
             <input
               value={form.slug}
               onChange={(e) => {

@@ -10,6 +10,7 @@ const items = [
   { href: "/dashboard/home", label: "Home page" },
   { href: "/dashboard/pages", label: "Pages" },
   { href: "/dashboard/details", label: "Contact & languages" },
+  { href: "/dashboard/domain", label: "Domain" },
   { href: "/dashboard/messages", label: "Messages" },
   { href: "/dashboard/subscribers", label: "Subscribers" },
   { href: "/dashboard/billing", label: "Plan & billing" },

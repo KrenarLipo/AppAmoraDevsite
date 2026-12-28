@@ -50,7 +50,7 @@ const en = {
   // Questions on the home page (also FAQPage structured data). {starterPrice} and {proPrice} come from the settings.
   homeFaq: {
     title: "Questions about your website",
-    items: [{"q": "How much does a website cost?", "a": "Starter is {starterPrice} a month and Pro is {proPrice} a month. Both start with a 2-week free trial, and you only add payment details when the trial ends."}, {"q": "How long does it take to build my website?", "a": "Pick a template, add your name, logo, photos and contact details, and your site is ready to publish. Most owners have a first version the same day."}, {"q": "Can I edit the website myself?", "a": "Yes. You change text, photos, pages, colours and languages from a simple dashboard, without code. Every change shows on the site straight away."}, {"q": "Are a domain and hosting included?", "a": "Hosting is included. Your site starts on a free address like yourname.appamora.com. If you have your own domain, we deliver the finished site for it."}, {"q": "Can I create a website for free?", "a": "Yes, for 2 weeks. Create your website for free with one of the ready-made templates and try it without a card. When the trial ends, you continue on Starter for {starterPrice} a month or on Pro for {proPrice} a month."}, {"q": "Where are you based?", "a": "AppAmora is a website and software company in Tirana, Albania. We work with businesses across Albania, in Italy and in Europe, in English, Italian and Albanian."}, {"q": "Is the website good for SEO?", "a": "Every page has its own title, and your home page text becomes the description Google shows. Sites are fast, work well on phones and can be in several languages. For more visibility, our AI SEO service handles keywords and content."}],
+    items: [{"q": "How much does a website cost?", "a": "Starter is {starterPrice} a month and Pro is {proPrice} a month. Both start with a 2-week free trial, and you pay only if you continue after the trial."}, {"q": "How long does it take to build my website?", "a": "Pick a template, add your name, logo, photos and contact details, and your site is ready to publish. Most owners have a first version the same day."}, {"q": "Can I edit the website myself?", "a": "Yes. You change text, photos, pages, colours and languages from a simple dashboard, without code. Every change shows on the site straight away."}, {"q": "Are a domain and hosting included?", "a": "Hosting is included. Your site starts on a free address like yourname.appamora.com. If you have your own domain, we deliver the finished site for it."}, {"q": "Can I create a website for free?", "a": "Yes, for 2 weeks. Create your website for free with one of the ready-made templates and try it without a card. When the trial ends, you continue on Starter for {starterPrice} a month or on Pro for {proPrice} a month."}, {"q": "Where are you based?", "a": "AppAmora is a website and software company in Tirana, Albania. We work with businesses across Albania, in Italy and in Europe, in English, Italian and Albanian."}, {"q": "Is the website good for SEO?", "a": "Every page has its own title, and your home page text becomes the description Google shows. Sites are fast, work well on phones and can be in several languages. For more visibility, our AI SEO service handles keywords and content."}],
   },
   nav: {
     services: "Services",
@@ -74,7 +74,7 @@ const en = {
       "Build your website yourself with our ready-made templates, free for 2 weeks, or choose the custom package and we build it for you. We also develop AI agents that answer your customers, take bookings and handle repetitive work.",
     primaryCta: "Try it free for 2 weeks",
     secondaryCta: "Explore services",
-    perks: ["2 weeks free", "English · Italiano · Shqip", "Live in minutes"],
+    perks: ["2 weeks free", "English · Italiano · Shqip", "We set it up for you"],
     mock: {
       dashboard: "Dashboard",
       slideshow: "Slideshow",
@@ -223,7 +223,7 @@ const en = {
       { title: "5 languages", body: "EN, IT, SQ, DE, FR — two on Starter, all five on Pro." },
       { title: "Subscriber form", body: "Every sign-up lands in your dashboard list." },
       { title: "Colors & fonts", body: "Restyle the whole site from Settings." },
-      { title: "Your address", body: "A free subdomain, or we deliver the build to your domain." },
+      { title: "Your address", body: "A free subdomain, or your own domain on Pro and Custom." },
     ],
   },
   templates: {
@@ -240,6 +240,7 @@ const en = {
       "Every template comes with a slideshow, multilingual pages, a subscriber form and full control over colors and fonts. Pick one and make it yours.",
     comingSoon: "Pick the template you like and send us a request: we create your account and you start with 2 weeks free.",
     waitlist: "Request your website",
+    examples: { title: "See real examples", body: "Open them and click around, then pick yours.", samplesTitle: "Sample websites on our plans", plan: "{plan} plan", open: "Open website" },
   },
   steps: {
     eyebrow: "How it works",
@@ -247,8 +248,8 @@ const en = {
     stepLabel: "Step",
     items: [
       {
-        title: "Sign up & pick a template",
-        body: "Create your account with email or Google and choose the design that fits your business.",
+        title: "Pick a template & send a request",
+        body: "Choose the design that fits your business and tell us its name. We create your account and send you the login.",
       },
       {
         title: "Edit from your dashboard",
@@ -256,14 +257,14 @@ const en = {
       },
       {
         title: "Go live",
-        body: "Publish on yourname.appamora.com, or get the finished build for your own domain.",
+        body: "Publish on yourname.appamora.com. On Pro and Custom you can connect your own domain.",
       },
     ],
   },
   pricing: {
     eyebrow: "Pricing",
     title: "Website plans: try it free for 2 weeks.",
-    subtitle: "No card needed to start. You only add payment details when your trial ends.",
+    subtitle: "No card needed to start. You pay only if you continue after the trial, in cash for now; PayPal and card payments are coming soon.",
     perMonth: "per month",
     mostPopular: "Most popular",
     plans: {
@@ -290,7 +291,7 @@ const en = {
           "No AppAmora badge",
           "3 team logins",
           "Priority support + 1 hour of changes a month",
-          "Your own domain (soon)",
+          "Your own domain",
         ],
       },
       custom: {
@@ -299,7 +300,7 @@ const en = {
         price: "Custom",
         priceNote: "Price on request",
         cta: "Contact us",
-        features: ["Your website built for you", "Custom AI agent", "Custom software or online store", "AI SEO audit & plan", "Dedicated support"],
+        features: ["Your website built for you", "Your own domain", "Custom AI agent", "Custom software or online store", "AI SEO audit & plan", "Dedicated support"],
       },
     },
     faqTitle: "Questions",
@@ -310,15 +311,15 @@ const en = {
       },
       {
         q: "Do I need a card to start the trial?",
-        a: "No. You can use AppAmora for {trialDays} days without any payment details. We only ask for a card when the trial ends and you decide to continue.",
+        a: "No. You can use AppAmora for {trialDays} days without any payment details. You pay only when the trial ends and you decide to continue, in cash for now; PayPal and card payments are coming soon.",
       },
       {
         q: "What happens after the 2 weeks?",
-        a: "Your site stays saved. Add a payment method to keep it online on Starter ({starterPrice}/month) or upgrade to Pro ({proPrice}/month).",
+        a: "Your site stays saved. Pay for Starter ({starterPrice}/month) or Pro ({proPrice}/month) to keep it online. You can pay in cash today; PayPal and card are coming soon.",
       },
       {
         q: "Can I use my own domain?",
-        a: "Yes, on Pro. Starter sites live on a free yourname.appamora.com address.",
+        a: "Yes, on Pro and Custom. Every site also has a free yourname.appamora.com address. You buy the domain from any registrar and we connect it.",
       },
       {
         q: "Can I cancel anytime?",

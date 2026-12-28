@@ -21,7 +21,7 @@ Devi fornire informazioni corrette e custodire i tuoi dati di accesso. Sei respo
 
 ## 3. Piani, prova e pagamento
 
-- **Starter** include una **prova gratuita di {trialDays} giorni**. Non chiediamo la carta al momento della registrazione: la aggiungi solo alla fine della prova, se decidi di continuare. Starter costa poi **{starterPrice} al mese**.
+- **Starter** include una **prova gratuita di {trialDays} giorni**. Non chiediamo la carta al momento della registrazione: paghi solo alla fine della prova, se decidi di continuare; oggi il pagamento è in contanti, PayPal e carta arrivano presto. Starter costa poi **{starterPrice} al mese**.
 - **Pro** costa **{proPrice} al mese**.
 - I piani **Custom** hanno un prezzo su misura. [Contattaci](/contact) per un preventivo.
 
